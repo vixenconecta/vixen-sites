@@ -1,0 +1,112 @@
+{
+  "_leia": "Espelho do que a skill landing-cliente manda para o Super Admin (conector Vixen Super Admin, sempre com agente producao). 1ª versão: lead, diagnostico, briefing, pendencias, versao, reuniao, passagem e escritorio (passo 8 da SKILL.md, com os valores permitidos). Depois da venda: um item em 'rodadas' por versão nova. Site no domínio do cliente: 'entrega'. Em cada 'envio', a chamada recebe a data e a hora em que foi enviada; vazio = ainda não foi para o painel (envie na próxima vez que o conector estiver ligado).",
+  "lead": {
+    "id": null,
+    "etapa": null,
+    "ja_estava_no_painel": null,
+    "empresa": "",
+    "nicho": "",
+    "responsavel": "",
+    "cidade": "",
+    "instagram": "@",
+    "whatsapp": "+55 ",
+    "site": "",
+    "origem": "Instagram",
+    "notas": ""
+  },
+  "diagnostico": {
+    "sobre": "",
+    "temSite": "Não sei",
+    "siteUrl": "",
+    "siteMelhorias": "",
+    "temLP": "Não sei",
+    "temGMN": "Não sei",
+    "gmnNotas": "",
+    "temInstagram": "Sim",
+    "igMovimento": "",
+    "igSeguidores": "",
+    "ctas": "",
+    "produto": "Landing Page | Site Institucional | Catálogo Digital | Presença Digital Completa",
+    "temperatura": "",
+    "oportunidade": "",
+    "apresentar": ""
+  },
+  "briefing": {
+    "empresa": "",
+    "produtos": "",
+    "publico": "",
+    "referencias": "",
+    "identidade": "",
+    "materiais": "",
+    "notas": ""
+  },
+  "pendencias": [
+    {
+      "texto": "",
+      "categoria": "Contato | Imagens e logo | Textos e informações | Redes e links | Domínio e acessos | Dados da empresa | Aprovação | Outros",
+      "prioridade": "Bloqueia publicação | Importante | Desejável",
+      "onde": "",
+      "provisorio": "",
+      "mensagem": ""
+    }
+  ],
+  "versao": {
+    "status": "Em produção",
+    "url": "",
+    "notas": ""
+  },
+  "reuniao": {
+    "data": "",
+    "hora": "",
+    "canal": "",
+    "link": ""
+  },
+  "previa_url": "",
+  "passagem": {
+    "pedir": "Reunião agendada → Call com a Laís (1ª versão). Fechado · produção → Entregue (só na entrega final). Outras etapas: não pedir.",
+    "nota": ""
+  },
+  "escritorio": "",
+  "rodadas": [
+    {
+      "versao": 2,
+      "data": "",
+      "conta_como_ajuste": false,
+      "mudou": "",
+      "pendencias_aplicadas": [],
+      "envio": {
+        "registrar_versao": null,
+        "adicionar_pendencias": null,
+        "registrar_no_escritorio": null
+      }
+    }
+  ],
+  "entrega": {
+    "dominio": "",
+    "url": "",
+    "pasta": "../site-<slug>",
+    "data": "",
+    "garantia_ate": "",
+    "conferido": {
+      "saldo_pago": null,
+      "sem_bloqueio": null,
+      "versao_aprovada": null,
+      "dominio_contratado": null
+    },
+    "envio": {
+      "atualizar_lead": null,
+      "pedir_passagem": null,
+      "registrar_no_escritorio": null
+    }
+  },
+  "envio": {
+    "criar_leads": null,
+    "atualizar_lead": null,
+    "adicionar_pendencias": null,
+    "registrar_versao": null,
+    "agendar_reuniao": null,
+    "pedir_passagem": null,
+    "registrar_no_escritorio": null,
+    "previa_url": null
+  }
+}

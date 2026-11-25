@@ -1,0 +1,15 @@
+# Dados dos clientes (prints, briefing, roteiro, ficha do CRM): nunca vão para o GitHub
+clientes/*/_privado/
+
+# Senhas e configurações locais (o endereço do conector do Super Admin tem o MCP_TOKEN)
+.mcp.json
+.env
+.env.*
+.claude/settings.local.json
+
+# Sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini

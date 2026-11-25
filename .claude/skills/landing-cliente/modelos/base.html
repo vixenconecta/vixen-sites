@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>{{Nome do cliente}} · {{o que faz, em poucas palavras}}</title>
+<meta name="description" content="{{uma frase com a promessa e para quem é}}">
+<meta name="theme-color" content="{{--fundo}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family={{TITULO}}&family={{TEXTO}}&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · página de apresentação feita pela Vixen Conecta para a reunião com {{cliente}}.
+  Fonte do conteúdo: prints do Instagram @{{usuario}}.
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS: troque pelas cores e fontes do cliente (ver referencias/design-glass.md) ===== */
+:root{
+  --fundo:#0b0b0f; --marca:#1a1a24; --marca-2:#2a2a3a;
+  --acento:#e8c88f; --acento-2:#c99a52;
+  --texto:#f5f0e7; --texto-2:rgba(245,240,231,.76); --texto-3:rgba(245,240,231,.54);
+  --borda:rgba(255,255,255,.13);
+  --display:"{{Fonte do título}}", Georgia, serif;
+  --corpo:"{{Fonte do texto}}", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --raio:26px; --max:1160px;
+  --sombra:0 40px 80px -40px rgba(0,0,0,.85), 0 18px 36px -24px rgba(0,0,0,.6);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.04;letter-spacing:-.01em}
+h1{font-size:clamp(44px,7vw,92px)}
+h2{font-size:clamp(34px,5vw,62px)}
+h3{font-size:clamp(24px,2.4vw,30px);line-height:1.1}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+
+/* ===== 3. AMBIENTE (o que fica atrás do vidro) ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 85% at 50% -15%,var(--marca-2) 0%,var(--marca) 40%,var(--fundo) 78%)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:60vmax;height:60vmax;left:-22vmax;top:-6vmax;background:radial-gradient(circle,rgba(255,255,255,.12),transparent 62%)}
+.aurora.a2{width:48vmax;height:48vmax;right:-20vmax;top:30vh;background:radial-gradient(circle,rgba(232,200,143,.22),transparent 62%)}
+
+/* ===== 4. KIT: vidro, reflexo, botões, revelar ===== */
+.vidro{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.115),rgba(255,255,255,.035) 62%);border:1px solid var(--borda);border-radius:var(--raio);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(26,26,36,.95)}}
+.reflexo{--mx:50%;--my:0%;overflow:hidden}
+.reflexo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(232,200,143,.17),transparent 45%);opacity:0;transition:opacity .35s}
+.reflexo:hover::before{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:99px;border:0;font-family:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:linear-gradient(135deg,#fff3,transparent),var(--acento);color:#15110a;box-shadow:0 14px 30px -12px var(--acento)}
+.btn-acento:hover{transform:translateY(-2px)}
+.btn-vidro{background:rgba(255,255,255,.06);color:var(--texto);border:1px solid var(--borda);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-vidro:hover{background:rgba(255,255,255,.12)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(90px,12vw,150px) 0}
+.cab{max-width:760px;margin-bottom:56px}
+.cab .olho{margin-bottom:18px}
+.cab p{margin-top:20px;color:var(--texto-2);font-size:18.5px}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 14px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s}
+.topo.solido .barra{background:rgba(10,10,14,.58);border-color:var(--borda);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.menu{display:flex;align-items:center;gap:26px;font-size:14.5px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}
+.credito a{color:var(--acento)}
+
+/* ===== 6. SEÇÕES DO CLIENTE: escreva aqui (composição própria para cada cliente) ===== */
+
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+/* bloco "foto aqui": só na prévia; a versão final recusa (scripts/versao_final.py) */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed var(--borda);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#15110a;color:var(--acento);border:1px dashed var(--acento);font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a href="#inicio" style="text-decoration:none;font-family:var(--display);font-size:22px">{{Nome do cliente}}</a>
+    <nav class="menu" aria-label="Seções">
+      <!-- <a href="#secao">Seção</a> -->
+      <a class="btn btn-acento" href="{{LINK_WHATSAPP}}" target="_blank" rel="noopener">{{Ação curta}}</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <!-- olho · título (frase da bio) · subtítulo · botão principal + secundário · sinal de prova -->
+  </section>
+
+  <!-- seções escolhidas em referencias/estrutura-e-textos.md -->
+
+  <section class="secao final" id="final">
+    <!-- chamada final com o botão do WhatsApp -->
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>{{Nome do cliente}}<br><a href="https://www.instagram.com/{{usuario}}/" target="_blank" rel="noopener">@{{usuario}}</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="{{LINK_WHATSAPP}}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{{Ação curta}}</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temMouse = matchMedia('(hover: hover)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // revelar ao entrar na tela
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  // reflexo que segue o mouse
+  if (!calmo && temMouse) $$('.reflexo').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  // rolagem: topo sólido, WhatsApp flutuante e os efeitos do cliente
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo) return;
+    // efeitos ligados à rolagem do cliente entram aqui
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>
