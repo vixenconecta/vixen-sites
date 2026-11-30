@@ -208,6 +208,25 @@ html:not(.js) .filtros{display:none}
 @media (max-width:900px){.historia .wrap{grid-template-columns:1fr}.polaroids{min-height:420px;max-width:440px;width:100%;margin:0 auto}}
 @media (max-width:420px){.polaroids{min-height:360px}.polaroid.p2{top:120px}.fatos{grid-template-columns:1fr}}
 
+/* mentoria: faixa escura, o único bloco noturno da página */
+.mentoria{color:#f6efe6;background:radial-gradient(70% 90% at 85% 10%,rgba(196,106,63,.38),transparent 60%),radial-gradient(60% 80% at 5% 100%,rgba(159,195,207,.28),transparent 60%),var(--texto);border-radius:clamp(28px,5vw,56px);margin:0 clamp(8px,2vw,20px);overflow:hidden}
+.mentoria .ondas-fundo{position:absolute;inset:auto 0 0 0;width:100%;height:160px;color:#f0b58f;opacity:.18;pointer-events:none}
+.mentoria .ondas-fundo path{fill:none;stroke:currentColor;stroke-width:1.2}
+.mentoria .olho{color:#f0b58f}
+.mentoria .olho::before{filter:brightness(1.9) saturate(.6)}
+.mentoria h2 em{color:#f0b58f}
+.mentoria .cab p{color:rgba(246,239,230,.82)}
+.mentoria .grade-m{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative}
+.cartao-m{padding:28px 26px;border-radius:var(--raio);border:1px solid rgba(255,255,255,.14);background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.04) 62%);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 30px 60px -30px rgba(0,0,0,.6)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.cartao-m{background:#2a3a5e}}
+.cartao-m .num{font-family:var(--display);font-style:italic;font-size:44px;line-height:1;color:#f0b58f}
+.cartao-m h3{margin:14px 0 8px;color:#fff}
+.cartao-m p{color:rgba(246,239,230,.8);font-size:16px}
+.mentoria .acoes{margin-top:40px;position:relative}
+.mentoria .btn-vidro{background:rgba(255,255,255,.08);color:#f6efe6;border-color:rgba(255,255,255,.22)}
+.mentoria .btn-vidro:hover{background:rgba(255,255,255,.16)}
+@media (max-width:900px){.mentoria .grade-m{grid-template-columns:1fr}}
+
 /* agendar */
 .agendar .grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,48px);align-items:start}
 .passos{list-style:none;display:grid;gap:0;position:relative;counter-reset:p}
@@ -271,6 +290,7 @@ body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;bo
         <a href="#blog">Blog</a>
         <a href="#receitinhas">Receitinhas</a>
         <a href="#historia">Minha história</a>
+        <a href="#mentoria">Mentoria</a>
         <a href="#agendar">Agendar</a>
       </nav>
       <details class="menu-cel" id="menuCel">
@@ -279,6 +299,7 @@ body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;bo
           <a href="#blog">Blog</a>
           <a href="#receitinhas">Receitinhas</a>
           <a href="#historia">Minha história</a>
+          <a href="#mentoria">Mentoria</a>
           <a href="#agendar">Agendar consulta</a>
         </nav>
       </details>
@@ -541,6 +562,43 @@ body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;bo
           <li class="cartao revela"><b>+ de 8 países</b>com pacientes atendidos</li>
           <li class="cartao revela"><b>100% on-line</b>acompanhamento de onde você estiver</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENTORIA (destaque "Mentoria" do Instagram) -->
+  <section class="secao mentoria" id="mentoria">
+    <svg class="ondas-fundo" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40c100-30 200-30 300 0s200 30 300 0 200-30 300 0 200 30 300 0"/>
+      <path d="M0 80c100-30 200-30 300 0s200 30 300 0 200-30 300 0 200 30 300 0"/>
+      <path d="M0 120c100-30 200-30 300 0s200 30 300 0 200-30 300 0 200 30 300 0"/>
+    </svg>
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Mentoria</span>
+        <h2>Para ir mais fundo, <em>com acompanhamento de perto</em></h2>
+        <p class="confirmar" data-nota="Destaque “Mentoria”: confirmar o que é, para quem é (pacientes ou nutricionistas), formato, duração e se é em turma ou individual.">Além das consultas, eu conduzo uma mentoria: um acompanhamento mais próximo para quem quer entender de verdade a própria relação com a comida e construir uma rotina que dure.</p>
+      </div>
+      <div class="grade-m">
+        <article class="cartao-m revela">
+          <span class="num">01</span>
+          <h3>Para quem é</h3>
+          <p class="confirmar" data-nota="Público da mentoria: confirmar.">Para quem já cansou de dieta pronta e quer parar de recomeçar toda segunda-feira.</p>
+        </article>
+        <article class="cartao-m revela">
+          <span class="num">02</span>
+          <h3>Como funciona</h3>
+          <p class="confirmar" data-nota="Formato da mentoria (encontros, duração, turma ou individual): confirmar.">Encontros on-line e acompanhamento próximo entre eles, unindo nutrição comportamental e clínica.</p>
+        </article>
+        <article class="cartao-m revela">
+          <span class="num">03</span>
+          <h3>Vagas e valores</h3>
+          <p>Datas, vagas e valores são passados no WhatsApp. É só me chamar e perguntar.</p>
+        </article>
+      </div>
+      <div class="acoes revela">
+        <a class="btn btn-acento" href="https://wa.me/5551993333264?text=Oi%20Lu%C3%ADza%21%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20sobre%20a%20mentoria." target="_blank" rel="noopener">Quero saber da mentoria</a>
+        <a class="btn btn-vidro" href="https://www.instagram.com/nutriluarnold_/" target="_blank" rel="noopener">Ver o destaque no Instagram</a>
       </div>
     </div>
   </section>
