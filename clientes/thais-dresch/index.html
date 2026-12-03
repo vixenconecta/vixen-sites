@@ -16,6 +16,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <!--
   PROTÓTIPO · página de apresentação feita pela Vixen Conecta para a Thaís Dresch (v2).
+  v3: seções claras, botões 8px, textos na voz da Thaís, link da comunidade.
   v2: identidade nova da Thaís (preto, off-white, dourado fosco, grafite; Cormorant Garamond + Inter),
   tom de conversa em primeira pessoa, consultoria individual como oferta principal.
   Tudo que tem class="confirmar" ainda precisa ser validado com a cliente.
@@ -57,7 +58,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:500}
 .assinatura{font-family:var(--display);font-style:italic;font-size:clamp(26px,2.6vw,34px);color:var(--ouro);line-height:1.2}
 
 /* ---------- botões: chapados, sem brilho ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:2px;border:1px solid transparent;font-family:inherit;font-weight:500;font-size:15.5px;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:8px;border:1px solid transparent;font-family:inherit;font-weight:500;font-size:15.5px;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
 .btn svg{width:19px;height:19px;flex:none}
 .btn-claro{background:var(--claro);color:var(--fundo)}
 .btn-claro:hover{background:#fff}
@@ -168,7 +169,7 @@ html.js .revela.visivel{opacity:1;transform:none}
 .conteudo small{display:block;margin-top:2px;color:var(--texto-3);font-size:14px}
 .conteudo .seta{margin-left:auto;color:var(--texto-3)}
 .canais{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.canais a,.canais span{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--linha);text-decoration:none;font-size:15px;color:var(--texto-2)}
+.canais a,.canais span{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--linha);border-radius:8px;text-decoration:none;font-size:15px;color:var(--texto-2)}
 .canais a:hover{color:var(--claro);border-color:rgba(242,237,227,.35)}
 @media (max-width:560px){.conteudo{flex-wrap:wrap;gap:6px 16px}.conteudo .tipo{width:100%}}
 
@@ -201,6 +202,22 @@ html.js .revela.visivel{opacity:1;transform:none}
 .faq summary::after{content:"+";flex:none;font-family:var(--display);font-size:30px;line-height:1;color:var(--ouro);transition:transform .3s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding:0 0 24px;color:var(--texto-2);max-width:700px}
+
+/* ---------- seções claras (off-white, texto preto, detalhes dourados) ---------- */
+.secao.clara{
+  background:var(--claro);color:#141414;border-top-color:transparent;
+  --ouro:#9C8048; --texto-2:rgba(20,20,20,.78); --texto-3:rgba(20,20,20,.64);
+  --linha:rgba(20,20,20,.14); --linha-ouro:rgba(156,128,72,.6);
+}
+.secao.clara + .secao{border-top-color:transparent}
+.secao.clara .btn-claro{background:#141414;color:var(--claro)}
+.secao.clara .btn-claro:hover{background:#2A2A28}
+.secao.clara .vidro{background:#fff;border-color:var(--linha-ouro);-webkit-backdrop-filter:none;backdrop-filter:none}
+.secao.clara .principal .rotulo{color:#6E5A30}
+.secao.clara .nota-oferta a{color:#141414}
+
+/* foto que ainda vai chegar */
+.foto-aqui{display:grid;place-items:center;aspect-ratio:4/5;background:var(--grafite);border:1px dashed var(--linha-ouro);color:var(--texto-3);font-size:12px;letter-spacing:.16em;text-transform:uppercase;text-align:center;padding:12px}
 
 /* ---------- 12. chamada final ---------- */
 .final{text-align:center}
@@ -257,7 +274,7 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
     <div class="revela">
       <span class="olho">Treinamento mental para poker</span>
       <h1>Performance no poker <em>sem sacrificar</em> a sua vida.</h1>
-      <p class="sub">Eu ajudo jogadores de cash game e MTT a decidir melhor na mesa e a ter uma rotina que funcione fora dela. Sem fórmula pronta: a gente testa, ajusta e descobre o que funciona para você.</p>
+      <p class="sub">Eu trabalho com jogadores de MTT e de cash game a parte do jogo que o estudo técnico não cobre: as emoções, as decisões sob pressão e a rotina fora da mesa. Não tem fórmula pronta. A gente testa, ajusta e vê o que funciona para você.</p>
       <div class="acoes">
         <a class="btn btn-claro" href="https://calendar.app.google/ZnneTz6FtgGpFjXf7" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-agenda"/></svg>Agendar uma conversa</a>
         <a class="btn btn-linha" href="https://wa.me/5511995962116?text=Oi%20Tha%C3%ADs%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20queria%20tirar%20uma%20d%C3%BAvida%20sobre%20o%20treinamento%20mental." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Falar no WhatsApp</a>
@@ -274,26 +291,26 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
 <!-- 2. Dores -->
 <section class="secao" id="dores">
   <div class="wrap">
-    <div class="cab revela"><span class="olho">Talvez você esteja aqui porque</span><h2>Você estuda, joga bem e, mesmo assim, a cabeça <em>às vezes atrapalha.</em></h2></div>
+    <div class="cab revela"><span class="olho">Talvez você esteja aqui porque</span><h2>Você estuda, joga bem e, mesmo assim, tem dia que a cabeça <em>atrapalha</em>, né?</h2></div>
     <div class="itens revela">
-      <div class="item"><span class="n">01</span><h3>O downswing está pesando</h3><p>Três, quatro semanas no vermelho e você começa a duvidar de spots que sabe jogar. A confiança cai e as decisões vão junto.</p></div>
-      <div class="item"><span class="n">02</span><h3>Uma mão ruim vira uma sessão ruim</h3><p>Levou um bad beat e, quando percebe, está forçando jogadas para recuperar. Isso acontece com todo mundo, e dá para treinar.</p></div>
-      <div class="item"><span class="n">03</span><h3>A rotina ficou toda em volta do jogo</h3><p>Sessão até tarde, sono bagunçado, estudo que fica para depois. O poker foi ocupando o espaço do resto.</p></div>
-      <div class="item"><span class="n">04</span><h3>Você sabe o que fazer, mas não consegue manter</h3><p>Começa a semana com um plano de estudo e de grind, e na quinta já saiu dele. Falta constância, não conhecimento.</p></div>
+      <div class="item"><span class="n">01</span><h3>O downswing está pesando</h3><p>Você sabe que é variância. Mas depois de algumas semanas no vermelho, começa a duvidar de spots que sabe jogar. Não é que você desaprendeu. É que a emoção está entrando na decisão.</p></div>
+      <div class="item"><span class="n">02</span><h3>Um bad beat vira uma sessão ruim</h3><p>Levou um bad beat e, quando percebe, está forçando jogada para recuperar. Isso acontece com todo mundo. E dá para treinar o jeito como você volta para o seu jogo.</p></div>
+      <div class="item"><span class="n">03</span><h3>A rotina ficou toda em volta do poker</h3><p>Sessão até tarde, sono bagunçado, estudo que fica para depois. Aos poucos, o poker foi ocupando o espaço de todo o resto.</p></div>
+      <div class="item"><span class="n">04</span><h3>Você sabe o que fazer, mas não consegue manter</h3><p>Começa a semana com um plano de estudo e de grind e, na quinta, já saiu dele. Muitas vezes não falta conhecimento. Falta um jeito de manter que caiba na sua vida.</p></div>
     </div>
   </div>
 </section>
 
 <!-- 3. Variância -->
-<section class="secao variancia" id="variancia">
+<section class="secao clara variancia" id="variancia">
   <div class="wrap">
     <div class="revela">
       <span class="olho">Antes de tudo</span>
       <p class="citacao" style="margin-top:24px">Poker tem variância. E não existe fórmula única.</p>
     </div>
     <div class="revela">
-      <p class="corpo" style="margin-top:0">Você pode tomar a decisão certa e perder a mão. Pode fazer tudo direito num mês e o resultado não vir. Por isso eu não prometo resultado.</p>
-      <p class="corpo">O que a gente faz é olhar para o que está no seu controle: as suas decisões, a sua rotina, o jeito como você reage quando as coisas não saem como esperado. A gente testa, ajusta e vê o que funciona para você, porque o que funciona para um jogador nem sempre funciona para outro.</p>
+      <p class="corpo" style="margin-top:0">Você pode tomar a melhor decisão que dava naquele momento e perder a mão. Pode fazer tudo direito num mês e o resultado não vir. Por isso eu não prometo resultado.</p>
+      <p class="corpo">O que eu faço é te ajudar a olhar para o que está no seu controle: as suas decisões, a sua rotina e o jeito como você reage quando as coisas não saem como você queria. E o que funciona para um jogador nem sempre funciona para outro, então a gente vai testando.</p>
     </div>
   </div>
 </section>
@@ -301,11 +318,11 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
 <!-- 4. O que a gente trabalha -->
 <section class="secao" id="trabalho">
   <div class="wrap">
-    <div class="cab revela"><span class="olho">Como eu trabalho</span><h2>Três coisas que a gente <em>trabalha juntos.</em></h2><p class="corpo">É a parte que o estudo técnico não cobre. Pense no dia a dia: você pode saber a estratégia de cor e, mesmo assim, jogar pior quando está cansado, irritado ou com medo de perder.</p></div>
+    <div class="cab revela"><span class="olho">Como eu trabalho</span><h2>O que a gente <em>trabalha junto</em></h2><p class="corpo">Pensa assim: você pode saber a estratégia de cor e, mesmo assim, jogar pior quando está cansado, irritado ou com medo de perder. Na mesa, razão e emoção jogam juntas. Essa é a parte que o estudo técnico não cobre.</p></div>
     <div class="itens tres revela">
-      <div class="item"><span class="n">01</span><h3>Clareza mental</h3><p>Perceber o que tira você do seu melhor jogo, como cansaço, tilt ou pressa, e voltar para ele mais rápido, mão após mão.</p></div>
-      <div class="item"><span class="n">02</span><h3>Rotina</h3><p>Sessão, estudo, descanso e vida pessoal no mesmo planejamento. Um planejamento que você consegue seguir de verdade, não um ideal.</p></div>
-      <div class="item"><span class="n">03</span><h3>Autoconhecimento</h3><p>Conhecer os seus gatilhos e padrões para decidir melhor, na mesa e fora dela.</p></div>
+      <div class="item"><span class="n">01</span><h3>Emoções no jogo</h3><p>Perceber o que você está sentindo, entender o que isso está te dizendo e decidir o que fazer com isso. Tilt, ansiedade na reta final, medo de errar.</p></div>
+      <div class="item"><span class="n">02</span><h3>Clareza nas decisões</h3><p>Perceber o que tira você do seu melhor jogo, como cansaço, tilt ou pressa, e voltar para ele mais rápido.</p></div>
+      <div class="item"><span class="n">03</span><h3>Rotina</h3><p>Sessão, estudo, descanso e vida pessoal no mesmo planejamento. Um planejamento que você consegue seguir de verdade, não um ideal.</p></div>
     </div>
   </div>
 </section>
@@ -315,12 +332,12 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
   <div class="wrap duas">
     <div class="fotos revela">
       <figure><img src="img/thais-vida.webp" alt="Thaís Dresch em um momento de lazer, longe da mesa" loading="lazy"><figcaption>A vida fora da mesa</figcaption></figure>
-      <figure><img src="img/thais-pet.webp" alt="" loading="lazy"><figcaption>Quem espera em casa</figcaption></figure>
+      <figure><div class="foto-aqui confirmar" data-nota="Trocar pela foto da Thaís jogando um evento live (WSOP), que ela vai mandar." role="img" aria-label="Foto da Thaís jogando um evento live">foto do evento live</div><figcaption>Num evento live</figcaption></figure>
     </div>
     <div class="revela">
       <span class="olho">Sem sacrificar a sua vida</span>
-      <h2>O jogo forte vem de <em>uma vida que funciona.</em></h2>
-      <p class="corpo">Jogar bem não precisa vir junto com noite mal dormida, vida social no zero e cabeça no poker o dia inteiro. Quando o resto está organizado, fica mais fácil decidir bem na mesa.</p>
+      <h2>Dá para jogar bem e ter uma <em>vida fora do poker</em>.</h2>
+      <p class="corpo">Jogar bem não precisa vir junto com noite mal dormida, vida social no zero e cabeça no poker o dia inteiro. Quando o resto está organizado, fica mais fácil decidir bem na mesa, e curtir o processo, não só os meses bons.</p>
       <ul class="lista">
         <li>Sono, estudo e sessão no mesmo planejamento.</li>
         <li>Espaço para viagens, família e descanso.</li>
@@ -331,15 +348,15 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
 </section>
 
 <!-- 6. Formatos -->
-<section class="secao" id="formatos">
+<section class="secao clara" id="formatos">
   <div class="wrap">
-    <div class="cab revela"><span class="olho">Formatos</span><h2>Do um a um <em>ao time inteiro.</em></h2></div>
+    <div class="cab revela"><span class="olho">Formatos</span><h2>Formas de <em>trabalhar junto</em></h2></div>
     <div class="ofertas revela">
       <article class="principal vidro">
         <span class="rotulo">Principal</span>
         <h3>Consultoria individual</h3>
-        <p>A gente trabalha a partir do seu jogo e da sua rotina, online, em português ou em inglês. Para jogadores de cash game e de MTT, inclusive high stakes.</p>
-        <p class="confirmar" data-nota="Falta saber como é a consultoria: frequência e duração dos encontros e por quanto tempo costuma durar." style="margin-top:12px">O formato e a frequência dos encontros a gente define na primeira conversa.</p>
+        <p>A gente parte do seu jogo e da sua rotina. É online, em português ou em inglês, para cash game e MTT, inclusive high stakes.</p>
+        <p style="margin-top:12px">O formato e a frequência dos encontros a gente combina na primeira conversa.</p>
         <div class="acoes">
           <a class="btn btn-claro" href="https://calendar.app.google/ZnneTz6FtgGpFjXf7" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-agenda"/></svg>Agendar uma conversa</a>
         </div>
@@ -356,15 +373,15 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
 </section>
 
 <!-- 7. Comunidade -->
-<section class="secao" id="comunidade" style="padding-top:0;border-top:0">
+<section class="secao" id="comunidade">
   <div class="wrap">
     <div class="comunidade vidro revela">
       <div>
-        <span class="olho">Comunidade gratuita</span>
+        <span class="olho">Comunidade gratuita no Discord</span>
         <h3 style="margin-top:16px">Poker Mental Lab</h3>
-        <p>Se você quer começar sem compromisso, entra na comunidade. É gratuita e é um bom jeito de conhecer como eu trabalho.</p>
+        <p>Se você quer começar sem compromisso, vem para a comunidade. É gratuita, fica no Discord e reúne jogadores trocando sobre a parte mental do jogo. É um bom jeito de conhecer como eu trabalho.</p>
       </div>
-      <a class="btn btn-linha confirmar" data-nota="Trocar pelo link do formulário da comunidade Poker Mental Lab (por enquanto vai para o WhatsApp)." href="https://wa.me/5511995962116?text=Oi%20Tha%C3%ADs%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20entrar%20na%20comunidade%20Poker%20Mental%20Lab." target="_blank" rel="noopener">Quero entrar na comunidade</a>
+      <a class="btn btn-linha" href="https://forms.gle/s7HUfbtZGAD3TXRU9" target="_blank" rel="noopener">Entrar na comunidade</a>
     </div>
   </div>
 </section>
@@ -375,13 +392,13 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
     <div class="cab revela"><span class="olho">Na mídia e nas redes</span><h2>Para conhecer <em>antes de conversar.</em></h2></div>
     <div class="conteudos revela">
       <a class="conteudo" href="https://mundopoker.com.br/mundo-poker-doc/downswing-o-lado-invisivel-do-poker-psicologa-e-mental-coach-abordam-sobre-os-impactos-emocionais-da-downswing/" target="_blank" rel="noopener"><span class="tipo">Mundo Poker</span><span><strong>Matéria sobre os impactos emocionais do downswing</strong><small>No site do Mundo Poker</small></span><span class="seta" aria-hidden="true">↗</span></a>
-      <a class="conteudo" href="https://www.instagram.com/thaisdresch/" target="_blank" rel="noopener"><span class="tipo">Vídeo</span><span><strong>A jogada mais lucrativa do cash game</strong><small>Com o Luiz Paulo (@luizpaulo_usapoker)</small></span><span class="seta" aria-hidden="true">↗</span></a>
-      <a class="conteudo" href="https://www.instagram.com/thaisdresch/" target="_blank" rel="noopener"><span class="tipo">Vídeo</span><span><strong>A habilidade mais importante no poker</strong><small>No Instagram</small></span><span class="seta" aria-hidden="true">↗</span></a>
+      <a class="conteudo confirmar" data-nota="Trocar pelo link deste vídeo (a Thaís vai mandar); por enquanto vai para o perfil." href="https://www.instagram.com/thaisdresch/" target="_blank" rel="noopener"><span class="tipo">Vídeo</span><span><strong>A jogada mais lucrativa do cash game</strong><small>Com o Luiz Paulo (@luizpaulo_usapoker)</small></span><span class="seta" aria-hidden="true">↗</span></a>
+      <a class="conteudo confirmar" data-nota="Trocar pelo link deste vídeo (a Thaís vai mandar); por enquanto vai para o perfil." href="https://www.instagram.com/thaisdresch/" target="_blank" rel="noopener"><span class="tipo">Vídeo</span><span><strong>A habilidade mais importante no poker</strong><small>No Instagram</small></span><span class="seta" aria-hidden="true">↗</span></a>
     </div>
     <div class="canais revela">
       <a href="https://www.instagram.com/thaisdresch/" target="_blank" rel="noopener">Instagram · @thaisdresch</a>
       <a href="https://www.youtube.com/@thaisdresch" target="_blank" rel="noopener">YouTube · @thaisdresch</a>
-      <span class="confirmar" data-nota="Falta o link do Discord.">Discord</span>
+      <a href="https://forms.gle/s7HUfbtZGAD3TXRU9" target="_blank" rel="noopener">Discord</a>
     </div>
   </div>
 </section>
@@ -396,9 +413,9 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
       <p class="linha-nome">Treinamento mental para poker</p>
       <p class="corpo">Sou treinadora mental de jogadores de poker. Trabalho com quem joga MTT e cash game, inclusive high stakes, sempre online. Moro em Ljubljana e atendo em português e em inglês.</p>
       <ul class="fatos">
-        <li><b>2017</b><span>Professora de yôga e com treinamentos de mindfulness.</span></li>
-        <li><b>2018</b><span>Comecei a trabalhar como treinadora mental de jogadores de poker.</span></li>
-        <li><b>Estudo</b><span>Especialização em treinamento mental de atletas e em neurociência do comportamento.</span></li>
+        <li><b>2017</b><span>Comecei a dar aulas de yôga e de mindfulness.</span></li>
+        <li><b>2018</b><span>No fim do ano, comecei a trabalhar com jogadores de poker como treinadora mental.</span></li>
+        <li><b>Estudo</b><span>Especialização em treinamento mental de atletas (2020) e em neurociência do comportamento (2022).</span></li>
       </ul>
       <p class="assinatura">Decida bem e curta o processo!</p>
     </div>
@@ -411,14 +428,14 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
     <div class="cab revela"><span class="olho">Como funciona</span><h2>Começa com <em>uma conversa.</em></h2></div>
     <ol class="etapas revela">
       <li class="etapa"><div><h3>Você agenda um horário</h3><p>Escolhe o melhor dia na <a href="https://calendar.app.google/ZnneTz6FtgGpFjXf7" target="_blank" rel="noopener">minha agenda</a>. Se preferir, me chama antes no WhatsApp.</p></div></li>
-      <li class="etapa"><div><h3>A gente conversa</h3><p>Antes de fechar qualquer coisa, você me conta em que momento está no jogo e o que quer mudar. Eu explico como trabalho e vemos juntos se faz sentido.</p></div></li>
+      <li class="etapa"><div><h3>A gente bate um papo</h3><p>Você me conta em que momento está no jogo e o que quer mudar. Eu explico como trabalho e a gente vê junto se faz sentido. Sem compromisso.</p></div></li>
       <li class="etapa"><div><h3>A gente testa e ajusta</h3><p>Partimos da sua rotina e do seu jogo. O que funcionar, a gente mantém; o que não funcionar, a gente troca. Sem receita pronta.</p></div></li>
     </ol>
   </div>
 </section>
 
 <!-- 11. Dúvidas -->
-<section class="secao" id="duvidas">
+<section class="secao clara" id="duvidas">
   <div class="wrap">
     <div class="cab centro revela"><span class="olho">Dúvidas</span><h2>Antes de <em>agendar.</em></h2></div>
     <div class="faq revela">
@@ -455,7 +472,7 @@ body.revisao .confirmar{outline:1.5px dashed var(--ouro);outline-offset:4px;curs
       <nav aria-label="Redes e contato">
         <a href="https://www.instagram.com/thaisdresch/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.youtube.com/@thaisdresch" target="_blank" rel="noopener">YouTube</a>
-        <span class="confirmar" data-nota="Falta o link do Discord.">Discord</span>
+        <a href="https://forms.gle/s7HUfbtZGAD3TXRU9" target="_blank" rel="noopener">Discord</a>
         <a href="https://wa.me/5511995962116?text=Oi%20Tha%C3%ADs%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20queria%20tirar%20uma%20d%C3%BAvida%20sobre%20o%20treinamento%20mental." target="_blank" rel="noopener">WhatsApp</a>
       </nav>
     </div>
