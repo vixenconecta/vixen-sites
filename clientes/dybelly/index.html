@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Dybelly · Biquínis, moda praia e fitness em Florianópolis</title>
+<meta name="description" content="Catálogo Dybelly: biquínis, maiôs, saídas de praia e moda fitness do P ao Plus Size. Loja no centro de Florianópolis e envio para todo o Brasil.">
+<meta name="theme-color" content="#ae0303">
+<meta property="og:title" content="Dybelly · Moda Praia e Fitness">
+<meta property="og:description" content="Para mulheres incríveis e reais. Do P ao Plus Size.">
+<meta property="og:image" content="img/capa-piscina.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%23ae0303'/%3E%3Ctext x='50' y='65' font-family='Georgia,serif' font-size='42' text-anchor='middle' fill='%23ffffff'%3EDB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · catálogo de apresentação feito pela Vixen Conecta para a reunião com a Dybelly.
+  Fonte: meucatalogopro.com/dybellyoficial e Instagram @dybelly.oficial (10/12/2026).
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+:root{
+  --vermelho:#ae0303; --vinho:#7c0202; --areia:#fbf6f1; --areia-2:#f2e7dc; --branco:#fff;
+  --texto:#251413; --texto-2:#6a504c; --borda:#eaded3;
+  --display:"Cormorant Garamond", Georgia, serif;
+  --corpo:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--areia);color:var(--texto);font-family:var(--corpo);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+main{overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(14px,4vw,28px)}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.02}
+h1{font-size:clamp(48px,7.4vw,92px)}
+h2{font-size:clamp(36px,5vw,56px)}
+h3{font-size:clamp(28px,3.4vw,38px)}
+h1 em,h2 em{font-style:italic;font-weight:500}
+.olho{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:99px;border:1.5px solid transparent;font:800 15px var(--corpo);text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-cheio{background:var(--vermelho);color:#fff}
+.btn-claro{background:#fff;color:var(--vermelho)}
+.btn-linha{border-color:rgba(255,255,255,.65);color:#fff}
+:focus-visible{outline:3px solid #e8a23a;outline-offset:3px}
+
+/* topo */
+.topo{background:var(--vermelho);color:#fff}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:84px}
+.marca img{height:66px;width:auto}
+.menu{display:flex;align-items:center;gap:28px;font-weight:600;font-size:14.5px}
+.menu a{text-decoration:none}
+.menu .btn{min-height:48px;padding:0 20px}
+@media (max-width:760px){.menu a:not(.btn){display:none}}
+
+/* capa */
+.capa{background:var(--vermelho);color:#fff;position:relative}
+.capa .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding-top:30px;padding-bottom:96px}
+.capa .olho{opacity:.9}
+.capa h1{margin:14px 0 18px}
+.capa p.sub{font-size:18px;max-width:42ch;opacity:.95}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.nota{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:14.5px;font-weight:600}
+.nota b{color:#ffd778;letter-spacing:.1em}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.fotos img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 18px 18px}
+.fotos img+img{margin-top:54px}
+.onda{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:52px;fill:var(--areia)}
+@media (max-width:860px){
+  .capa .wrap{grid-template-columns:1fr;gap:34px;padding-top:12px;padding-bottom:76px}
+  .fotos img+img{margin-top:34px}
+}
+
+/* faixa */
+.faixa{overflow:hidden;background:var(--areia);border-bottom:1px solid var(--borda)}
+.faixa div{display:flex;width:max-content;gap:26px;padding:14px 0;animation:corre 38s linear infinite;font:italic 500 22px var(--display);color:var(--vermelho);white-space:nowrap}
+.faixa b{font-weight:400}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+.secao{padding:clamp(54px,8vw,96px) 0}
+.cab{text-align:center;max-width:640px;margin:0 auto 34px}
+.cab .olho{color:var(--vermelho);display:block;margin-bottom:10px}
+.cab p{color:var(--texto-2);margin-top:12px}
+
+/* atalhos */
+.atalhos{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.atalho{position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--vinho)}
+.atalho img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;transition:transform .5s}
+.atalho:hover img{transform:scale(1.05)}
+.atalho span{position:absolute;inset:auto 0 0;padding:40px 10px 12px;background:linear-gradient(transparent,rgba(40,0,0,.82));font:600 22px/1.1 var(--display);text-align:center}
+@media (max-width:900px){.atalhos{grid-template-columns:repeat(3,1fr);gap:8px}.atalho span{font-size:18px}}
+
+/* catálogo */
+.catalogo{padding-top:0}
+.filtros{position:sticky;top:0;z-index:20;background:rgba(251,246,241,.96);border-bottom:1px solid var(--borda);margin-bottom:34px}
+.filtros .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.filtros .wrap::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:48px;padding:0 18px;border-radius:99px;border:1.5px solid var(--borda);background:#fff;color:var(--texto);font:700 14px var(--corpo);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--vermelho);border-color:var(--vermelho);color:#fff}
+html:not(.js) .filtros{display:none}
+.grupo{margin-bottom:64px;scroll-margin-top:84px}
+.grupo[hidden]{display:none}
+.grupo-cab{margin-bottom:20px}
+.grupo-cab p{color:var(--texto-2);font-size:15px;margin-top:4px}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 18px}
+@media (max-width:980px){.grade{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}}
+.produto{display:flex;flex-direction:column;min-width:0}
+.foto{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--areia-2);margin-bottom:12px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.foto .f2{opacity:0}
+.foto.vira .f2{opacity:1}
+@media (hover:hover){.foto:hover .f2{opacity:1}}
+.troca{position:absolute;right:4px;bottom:4px;width:48px;height:48px;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px}
+.troca::before{content:"";position:absolute;width:38px;height:22px;border-radius:99px;background:rgba(37,20,19,.55)}
+.troca i{position:relative;width:7px;height:7px;border-radius:50%;background:#fff}
+.troca i+i,.troca[aria-pressed="true"] i{opacity:.45}
+.troca[aria-pressed="true"] i+i{opacity:1}
+html:not(.js) .troca{display:none}
+.selo{position:absolute;left:8px;top:8px;background:#fff;color:var(--vermelho);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:5px 9px;border-radius:99px}
+.produto h4{font-size:15px;font-weight:700;line-height:1.3;min-height:2.6em}
+.preco{font-size:21px;font-weight:800;color:var(--vermelho);margin-top:4px}
+.parcela{font-size:13px;color:var(--texto-2)}
+.tam{display:block;margin:8px 0}
+.tam select{width:100%;height:48px;border-radius:12px;border:1.5px solid var(--borda);background:#fff;color:var(--texto);padding:0 10px;font:600 13.5px var(--corpo)}
+.tam.unico{height:48px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:var(--areia-2);font-size:13.5px;font-weight:600}
+.pedir{width:100%;min-height:48px;padding:0 8px;font-size:13.5px;background:var(--vermelho);color:#fff;margin-top:auto}
+
+/* como comprar */
+.como{background:var(--areia-2)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:p;list-style:none}
+.passos li{background:#fff;border-radius:18px;padding:24px}
+.passos li::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--vermelho);color:#fff;font-weight:800;margin-bottom:14px}
+.passos h3{font-size:27px;margin-bottom:6px}
+.passos p{color:var(--texto-2);font-size:15px}
+@media (max-width:760px){.passos{grid-template-columns:1fr}}
+
+/* loja */
+.loja .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.loja .olho{color:var(--vermelho)}
+.loja h2{margin:10px 0 16px}
+.loja address{font-style:normal;font-size:19px;font-weight:600}
+.loja p{color:var(--texto-2);margin-top:10px}
+.loja .botoes .btn-linha{border-color:var(--vermelho);color:var(--vermelho)}
+.estrelas{background:#fff;border:1px solid var(--borda);border-radius:200px 200px 22px 22px;text-align:center;padding:64px 24px 46px}
+.estrelas strong{display:block;font:600 92px/1 var(--display);color:var(--vermelho)}
+.estrelas b{display:block;color:#a86a00;font-size:24px;letter-spacing:.16em;margin:6px 0}
+@media (max-width:760px){.loja .wrap{grid-template-columns:1fr}}
+
+.final{background:var(--vermelho);color:#fff;text-align:center}
+.final img{height:130px;width:auto;margin:0 auto 22px}
+.final p{margin:12px auto 0;max-width:40ch}
+.final .botoes{justify-content:center}
+
+.rodape{background:var(--vinho);color:#fff;padding:34px 0 100px;font-size:14px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+.zap{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;width:60px;height:60px;border-radius:50%;background:#1fae54;display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.4)}
+.zap svg{width:31px;height:31px;fill:#fff}
+
+body.revisao .confirmar{outline:2px dashed #e8a23a;outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:14px;bottom:14px;z-index:60;max-width:calc(100vw - 100px);padding:10px 14px;border-radius:12px;background:#251413;color:#ffd778;font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo-branco.webp" alt="Dybelly Moda Praia e Fitness" width="335" height="200"></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#como">Como comprar</a>
+      <a href="#loja">Loja física</a>
+      <a class="btn btn-claro" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%20ajuda%20para%20escolher." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="capa" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="olho">Moda praia e fitness · Florianópolis</span>
+        <h1>Para mulheres <em>incríveis e reais</em></h1>
+        <p class="sub">Biquínis, maiôs, saídas de praia e moda fitness do P ao Plus Size, com preço de fábrica. Escolha a peça e peça pelo WhatsApp.</p>
+        <div class="botoes">
+          <a class="btn btn-claro" href="#catalogo">Ver o catálogo</a>
+          <a class="btn btn-linha" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%20ajuda%20para%20escolher." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+        <div class="nota"><b aria-hidden="true">★★★★★</b> 4,9 em 31 avaliações no Google</div>
+      </div>
+      <div class="fotos">
+        <img src="img/capa-piscina.webp" alt="Biquíni de oncinha na beira da piscina" width="750" height="1000">
+        <img src="img/capa-plus.webp" alt="Biquíni plus size estampado de folhagem na praia" width="750" height="1000">
+      </div>
+    </div>
+    <svg class="onda" viewBox="0 0 1200 52" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C180 62 380 52 600 30S1010 0 1200 22V52H0Z"/></svg>
+  </section>
+
+  <div class="faixa" aria-hidden="true"><div><span>Para mulheres incríveis e reais</span><b>♡</b><span>Do P ao Plus Size</span><b>♡</b><span>Preço de fábrica</span><b>♡</b><span>Enviamos para todo o Brasil</span><b>♡</b><span>Para mulheres incríveis e reais</span><b>♡</b><span>Do P ao Plus Size</span><b>♡</b><span>Preço de fábrica</span><b>♡</b><span>Enviamos para todo o Brasil</span><b>♡</b></div></div>
+
+  <section class="secao">
+    <div class="wrap">
+      <div class="cab"><span class="olho">Categorias</span><h2>O que você <em>procura?</em></h2></div>
+      <div class="atalhos"><a class="atalho" href="#cat-cima" data-f="cima"><img src="img/capa-rosa.webp" alt="" loading="lazy" width="300" height="400"><span>Biquínis</span></a><a class="atalho" href="#cat-maios" data-f="maios"><img src="img/maio-cruzado-1.webp" alt="" loading="lazy" width="300" height="400"><span>Maiôs</span></a><a class="atalho" href="#cat-saidas" data-f="saidas"><img src="img/capa-saida.webp" alt="" loading="lazy" width="300" height="400"><span>Saídas de praia</span></a><a class="atalho" href="#cat-fitness" data-f="fitness"><img src="img/capa-fitness.webp" alt="" loading="lazy" width="300" height="400"><span>Fitness</span></a><a class="atalho" href="#cat-pijamas" data-f="pijamas"><img src="img/short-doll-1.webp" alt="" loading="lazy" width="300" height="400"><span>Pijamas</span></a><a class="atalho" href="#cat-casual" data-f="casual"><img src="img/vestido-longo-1.webp" alt="" loading="lazy" width="300" height="400"><span>Casual</span></a></div>
+    </div>
+  </section>
+
+  <section class="secao catalogo" id="catalogo">
+    <div class="wrap"><div class="cab"><span class="olho">Catálogo</span><h2>Coleção de <em>verão</em></h2><p class="confirmar" data-nota="Preços, tamanhos e estoque copiados do catálogo atual em 10/12. Confirmar se estão em dia.">Escolha o tamanho e toque em pedir: a mensagem já vai pronta com o nome da peça.</p></div></div>
+    <div class="filtros" id="filtros"><div class="wrap" role="group" aria-label="Filtrar por categoria"><button type="button" class="chip" data-f="todos" aria-pressed="true">Tudo</button><button type="button" class="chip" data-f="cima" aria-pressed="false">Partes de cima</button><button type="button" class="chip" data-f="calcinhas" aria-pressed="false">Calcinhas</button><button type="button" class="chip" data-f="maios" aria-pressed="false">Maiôs</button><button type="button" class="chip" data-f="saidas" aria-pressed="false">Saídas e acessórios</button><button type="button" class="chip" data-f="fitness" aria-pressed="false">Fitness</button><button type="button" class="chip" data-f="pijamas" aria-pressed="false">Pijamas</button><button type="button" class="chip" data-f="casual" aria-pressed="false">Casual</button></div></div>
+    <div class="wrap">
+<div class="grupo" id="cat-cima" data-grupo="cima"><div class="grupo-cab"><h3>Biquínis · partes de cima</h3><p class="confirmar" data-nota="Confirmar que parte de cima e calcinha são vendidas separadas">O preço é só da parte de cima.</p></div><div class="grade"><article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-regulagem-1.webp" alt="Busto com regulagem" width="480" height="640"><img class="f2" src="img/busto-regulagem-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto com regulagem" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto com regulagem</h4>
+  <p class="preco">R$ 99,00</p>
+  <p class="parcela confirmar" data-nota="O catálogo atual mostra 5x de R$ 99,00 numa peça de R$ 99,00. Confirmar a parcela certa.">parcelas no WhatsApp</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto com regulagem</span><select><option value="">Tamanho: P ao G3</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>EX</option><option>G2</option><option>G3</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20com%20regulagem%20%28R%24%2099%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto com regulagem (R$ 99)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-biquini-1.webp" alt="Busto de biquíni" width="480" height="640"><img class="f2" src="img/busto-biquini-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto de biquíni" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto de biquíni</h4>
+  <p class="preco">R$ 99,00</p>
+  <p class="parcela">ou 5x de R$ 19,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto de biquíni</span><select><option value="">Tamanho: P ao G3</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>EX</option><option>G2</option><option>G3</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20de%20biqu%C3%ADni%20%28R%24%2099%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto de biquíni (R$ 99)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-bojo-fixo-1.webp" alt="Busto bojo fixo com regulagem" width="480" height="640"><img class="f2" src="img/busto-bojo-fixo-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto bojo fixo com regulagem" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto bojo fixo com regulagem</h4>
+  <p class="preco">R$ 99,00</p>
+  <p class="parcela">ou 5x de R$ 19,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto bojo fixo com regulagem</span><select><option value="">Tamanho: P ao G3</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>G2</option><option>G3</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20bojo%20fixo%20com%20regulagem%20%28R%24%2099%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto bojo fixo com regulagem (R$ 99)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-tqc-estampado-1.webp" alt="Busto tomara que caia estampado" width="480" height="640"><img class="f2" src="img/busto-tqc-estampado-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto tomara que caia estampado" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto tomara que caia estampado</h4>
+  <p class="preco">R$ 107,00</p>
+  <p class="parcela">ou 5x de R$ 21,40</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto tomara que caia estampado</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20tomara%20que%20caia%20estampado%20%28R%24%20107%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto tomara que caia estampado (R$ 107)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-bojo-amarrar-1.webp" alt="Busto com bojo de amarrar" width="480" height="640" loading="lazy"></div>
+  <h4>Busto com bojo de amarrar</h4>
+  <p class="preco">R$ 79,00</p>
+  <p class="parcela">ou 5x de R$ 15,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto com bojo de amarrar</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20com%20bojo%20de%20amarrar%20%28R%24%2079%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto com bojo de amarrar (R$ 79)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-sustentacao-1.webp" alt="Busto sustentação de amarrar" width="480" height="640" loading="lazy"><img class="f2" src="img/busto-sustentacao-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto sustentação de amarrar" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto sustentação de amarrar</h4>
+  <p class="preco">R$ 75,00</p>
+  <p class="parcela">ou 5x de R$ 15,00</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto sustentação de amarrar</span><select><option value="">Tamanho: M ao GG</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20sustenta%C3%A7%C3%A3o%20de%20amarrar%20%28R%24%2075%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto sustentação de amarrar (R$ 75)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-cortininha-fixo-1.webp" alt="Busto cortininha fixo" width="480" height="640" loading="lazy"><img class="f2" src="img/busto-cortininha-fixo-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto cortininha fixo" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto cortininha fixo</h4>
+  <p class="preco">R$ 69,00</p>
+  <p class="parcela">ou 5x de R$ 13,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto cortininha fixo</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20cortininha%20fixo%20%28R%24%2069%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto cortininha fixo (R$ 69)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-cortininha-1.webp" alt="Busto cortininha" width="480" height="640" loading="lazy"><img class="f2" src="img/busto-cortininha-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto cortininha" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto cortininha</h4>
+  <p class="preco">R$ 49,00</p>
+  <p class="parcela">&nbsp;</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto cortininha</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20cortininha%20%28R%24%2049%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto cortininha (R$ 49)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-tqc-alcas-1.webp" alt="Busto tomara que caia com alças" width="480" height="640" loading="lazy"><img class="f2" src="img/busto-tqc-alcas-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto tomara que caia com alças" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto tomara que caia com alças</h4>
+  <p class="preco">R$ 49,00</p>
+  <p class="parcela">ou 5x de R$ 9,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto tomara que caia com alças</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20tomara%20que%20caia%20com%20al%C3%A7as%20%28R%24%2049%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto tomara que caia com alças (R$ 49)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="cima">
+  <div class="foto"><img class="f1" src="img/busto-com-bojo-1.webp" alt="Busto com bojo" width="480" height="640" loading="lazy"><img class="f2" src="img/busto-com-bojo-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Busto com bojo" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Busto com bojo</h4>
+  <p class="preco">R$ 49,00</p>
+  <p class="parcela">ou 5x de R$ 9,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Busto com bojo</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Busto%20com%20bojo%20%28R%24%2049%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Busto com bojo (R$ 49)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article></div></div>
+<div class="grupo" id="cat-calcinhas" data-grupo="calcinhas"><div class="grupo-cab"><h3>Biquínis · calcinhas</h3><p class="confirmar" data-nota="Confirmar que parte de cima e calcinha são vendidas separadas">O preço é só da calcinha.</p></div><div class="grade"><article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/hot-pant-drapeada-1.webp" alt="Hot pant drapeada" width="480" height="640" loading="lazy"><img class="f2" src="img/hot-pant-drapeada-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Hot pant drapeada" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Hot pant drapeada</h4>
+  <p class="preco">R$ 69,00</p>
+  <p class="parcela">ou 5x de R$ 13,79</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Hot pant drapeada</span><select><option value="">Tamanho: P ao G2</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>G2</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Hot%20pant%20drapeada%20%28R%24%2069%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Hot pant drapeada (R$ 69)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/hot-pant-barra-1.webp" alt="Hot pant com barra" width="480" height="640" loading="lazy"><img class="f2" src="img/hot-pant-barra-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Hot pant com barra" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Hot pant com barra</h4>
+  <p class="preco">R$ 69,00</p>
+  <p class="parcela">ou 5x de R$ 13,79</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Hot pant com barra</span><select><option value="">Tamanho: P ao G2</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>G2</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Hot%20pant%20com%20barra%20%28R%24%2069%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Hot pant com barra (R$ 69)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/asa-delta-estampada-1.webp" alt="Asa delta estampada" width="480" height="640" loading="lazy"><img class="f2" src="img/asa-delta-estampada-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Asa delta estampada" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Asa delta estampada</h4>
+  <p class="preco">R$ 67,00</p>
+  <p class="parcela">ou 5x de R$ 13,39</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Asa delta estampada</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Asa%20delta%20estampada%20%28R%24%2067%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Asa delta estampada (R$ 67)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/fio-duplo-amarrar-1.webp" alt="Fio duplo de amarrar" width="480" height="640" loading="lazy"><img class="f2" src="img/fio-duplo-amarrar-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Fio duplo de amarrar" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Fio duplo de amarrar</h4>
+  <p class="preco">R$ 59,00</p>
+  <p class="parcela">ou 5x de R$ 11,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Fio duplo de amarrar</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Fio%20duplo%20de%20amarrar%20%28R%24%2059%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Fio duplo de amarrar (R$ 59)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/fio-duplo-regulagem-1.webp" alt="Fio duplo com regulagem" width="480" height="640" loading="lazy"><img class="f2" src="img/fio-duplo-regulagem-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Fio duplo com regulagem" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Fio duplo com regulagem</h4>
+  <p class="preco">R$ 59,00</p>
+  <p class="parcela">ou 5x de R$ 11,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Fio duplo com regulagem</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Fio%20duplo%20com%20regulagem%20%28R%24%2059%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Fio duplo com regulagem (R$ 59)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/bicolor-asa-delta-1.webp" alt="Asa delta bicolor fio duplo" width="480" height="640" loading="lazy"><img class="f2" src="img/bicolor-asa-delta-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Asa delta bicolor fio duplo" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Asa delta bicolor fio duplo</h4>
+  <p class="preco">R$ 59,00</p>
+  <p class="parcela">ou 5x de R$ 11,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Asa delta bicolor fio duplo</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Asa%20delta%20bicolor%20fio%20duplo%20%28R%24%2059%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Asa delta bicolor fio duplo (R$ 59)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/asa-delta-fio-duplo-1.webp" alt="Asa delta fio duplo" width="480" height="640" loading="lazy"><img class="f2" src="img/asa-delta-fio-duplo-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Asa delta fio duplo" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Asa delta fio duplo</h4>
+  <p class="preco">R$ 59,00</p>
+  <p class="parcela">ou 5x de R$ 11,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Asa delta fio duplo</span><select><option value="">Tamanho: M ao GG</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Asa%20delta%20fio%20duplo%20%28R%24%2059%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Asa delta fio duplo (R$ 59)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/fita-fio-duplo-1.webp" alt="Fita fio duplo" width="480" height="640" loading="lazy"><img class="f2" src="img/fita-fio-duplo-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Fita fio duplo" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Fita fio duplo</h4>
+  <p class="preco">R$ 59,00</p>
+  <p class="parcela">ou 5x de R$ 11,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Fita fio duplo</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Fita%20fio%20duplo%20%28R%24%2059%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Fita fio duplo (R$ 59)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/borboleta-1.webp" alt="Borboleta tradicional" width="480" height="640" loading="lazy"><img class="f2" src="img/borboleta-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Borboleta tradicional" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Borboleta tradicional</h4>
+  <p class="preco">R$ 59,00</p>
+  <p class="parcela">ou 5x de R$ 11,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Borboleta tradicional</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Borboleta%20tradicional%20%28R%24%2059%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Borboleta tradicional (R$ 59)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/borboleta-estampada-1.webp" alt="Borboleta estampada" width="480" height="640" loading="lazy"><img class="f2" src="img/borboleta-estampada-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Borboleta estampada" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Borboleta estampada</h4>
+  <p class="preco">R$ 39,00</p>
+  <p class="parcela">ou 5x de R$ 7,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Borboleta estampada</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Borboleta%20estampada%20%28R%24%2039%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Borboleta estampada (R$ 39)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="calcinhas">
+  <div class="foto"><img class="f1" src="img/calcinha-tradicional-1.webp" alt="Calcinha tradicional" width="480" height="640" loading="lazy"><img class="f2" src="img/calcinha-tradicional-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Calcinha tradicional" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Calcinha tradicional</h4>
+  <p class="preco">R$ 39,00</p>
+  <p class="parcela">ou 5x de R$ 7,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Calcinha tradicional</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Calcinha%20tradicional%20%28R%24%2039%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Calcinha tradicional (R$ 39)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article></div></div>
+<div class="grupo" id="cat-maios" data-grupo="maios"><div class="grupo-cab"><h3>Maiôs</h3><p>Do body cavado ao maiô vestido.</p></div><div class="grade"><article class="produto" data-cat="maios">
+  <div class="foto"><img class="f1" src="img/maio-vestido-1.webp" alt="Maiô vestido" width="480" height="640" loading="lazy"><img class="f2" src="img/maio-vestido-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Maiô vestido" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Maiô vestido</h4>
+  <p class="preco">R$ 180,00</p>
+  <p class="parcela">ou 5x de R$ 36,00</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Maiô vestido</span><select><option value="">Tamanho: G ao G1</option><option>G</option><option>GG</option><option>G1</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Mai%C3%B4%20vestido%20%28R%24%20180%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Maiô vestido (R$ 180)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="maios">
+  <div class="foto"><img class="f1" src="img/maio-body-cavado-1.webp" alt="Maiô body cavado fio duplo" width="480" height="640" loading="lazy"><img class="f2" src="img/maio-body-cavado-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Maiô body cavado fio duplo" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Maiô body cavado fio duplo</h4>
+  <p class="preco">R$ 179,00</p>
+  <p class="parcela">ou 5x de R$ 35,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Maiô body cavado fio duplo</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Mai%C3%B4%20body%20cavado%20fio%20duplo%20%28R%24%20179%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Maiô body cavado fio duplo (R$ 179)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="maios">
+  <div class="foto"><img class="f1" src="img/maio-body-1.webp" alt="Maiô body" width="480" height="640" loading="lazy"><img class="f2" src="img/maio-body-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Maiô body" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Maiô body</h4>
+  <p class="preco">R$ 165,00</p>
+  <p class="parcela">ou 5x de R$ 33,00</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Maiô body</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Mai%C3%B4%20body%20%28R%24%20165%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Maiô body (R$ 165)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="maios">
+  <div class="foto"><img class="f1" src="img/maio-cruzado-1.webp" alt="Maiô cruzado estampado" width="480" height="640" loading="lazy"><img class="f2" src="img/maio-cruzado-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Maiô cruzado estampado" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Maiô cruzado estampado</h4>
+  <p class="preco">R$ 165,00</p>
+  <p class="parcela">ou 5x de R$ 33,00</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Maiô cruzado estampado</span><select><option value="">Tamanho: M ao G4</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>G2</option><option>G3</option><option>G4</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Mai%C3%B4%20cruzado%20estampado%20%28R%24%20165%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Maiô cruzado estampado (R$ 165)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="maios">
+  <div class="foto"><img class="f1" src="img/maio-promocional-1.webp" alt="Maiô promocional" width="480" height="640" loading="lazy"><img class="f2" src="img/maio-promocional-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Maiô promocional" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Maiô promocional</h4>
+  <p class="preco">R$ 125,00</p>
+  <p class="parcela">ou 5x de R$ 25,00</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Maiô promocional</span><select><option value="">Tamanho: P ao G4</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>G2</option><option>G3</option><option>G4</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Mai%C3%B4%20promocional%20%28R%24%20125%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Maiô promocional (R$ 125)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article></div></div>
+<div class="grupo" id="cat-saidas" data-grupo="saidas"><div class="grupo-cab"><h3>Saídas de praia e acessórios</h3><p>Chemises, cangas, bolsas e o que completa o look.</p></div><div class="grade"><article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/calca-pantalona-1.webp" alt="Calça pantalona saída de praia" width="480" height="640" loading="lazy"><img class="f2" src="img/calca-pantalona-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Calça pantalona saída de praia" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Calça pantalona saída de praia</h4>
+  <p class="preco">R$ 159,00</p>
+  <p class="parcela">ou 5x de R$ 31,78</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Calça pantalona saída de praia</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Cal%C3%A7a%20pantalona%20sa%C3%ADda%20de%20praia%20%28R%24%20159%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Calça pantalona saída de praia (R$ 159)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/bolsa-grande-1.webp" alt="Bolsa de praia" width="480" height="640" loading="lazy"><img class="f2" src="img/bolsa-grande-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Bolsa de praia" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Bolsa de praia</h4>
+  <p class="preco">R$ 155,00</p>
+  <p class="parcela">ou 5x de R$ 31,00</p>
+  <p class="tam unico">Tamanho único</p>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Bolsa%20de%20praia%20%28R%24%20155%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Bolsa de praia (R$ 155)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/chemise-unico-1.webp" alt="Chemise tamanho único" width="480" height="640" loading="lazy"><img class="f2" src="img/chemise-unico-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Chemise tamanho único" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Chemise tamanho único</h4>
+  <p class="preco">R$ 146,00</p>
+  <p class="parcela">ou 5x de R$ 29,20</p>
+  <p class="tam unico">Tamanho único</p>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Chemise%20tamanho%20%C3%BAnico%20%28R%24%20146%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Chemise tamanho único (R$ 146)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/saida-praia-1.webp" alt="Saída de praia" width="480" height="640" loading="lazy"><img class="f2" src="img/saida-praia-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Saída de praia" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Saída de praia</h4>
+  <p class="preco">R$ 145,00</p>
+  <p class="parcela">ou 5x de R$ 29,00</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Saída de praia</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Sa%C3%ADda%20de%20praia%20%28R%24%20145%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Saída de praia (R$ 145)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/chemise-saida-1.webp" alt="Chemise saída de praia" width="480" height="640" loading="lazy"><img class="f2" src="img/chemise-saida-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Chemise saída de praia" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Chemise saída de praia</h4>
+  <p class="preco">R$ 109,00</p>
+  <p class="parcela">ou 5x de R$ 21,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Chemise saída de praia</span><select><option value="">Tamanho: P ao EX</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>EX</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Chemise%20sa%C3%ADda%20de%20praia%20%28R%24%20109%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Chemise saída de praia (R$ 109)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/chemise-1.webp" alt="Chemise" width="480" height="640" loading="lazy"><img class="f2" src="img/chemise-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Chemise" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Chemise</h4>
+  <p class="preco">R$ 109,00</p>
+  <p class="parcela">ou 5x de R$ 21,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Chemise</span><select><option value="">Tamanho: P ao EX</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>EX</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Chemise%20%28R%24%20109%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Chemise (R$ 109)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/saida-praia-unica-1.webp" alt="Saída de praia tamanho único" width="480" height="640" loading="lazy"><img class="f2" src="img/saida-praia-unica-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Saída de praia tamanho único" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Saída de praia tamanho único</h4>
+  <p class="preco">R$ 99,00</p>
+  <p class="parcela">ou 5x de R$ 19,80</p>
+  <p class="tam unico">Tamanho único</p>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Sa%C3%ADda%20de%20praia%20tamanho%20%C3%BAnico%20%28R%24%2099%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Saída de praia tamanho único (R$ 99)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/short-saida-1.webp" alt="Short saída de praia" width="480" height="640" loading="lazy"><img class="f2" src="img/short-saida-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Short saída de praia" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Short saída de praia</h4>
+  <p class="preco">R$ 69,00</p>
+  <p class="parcela">ou 5x de R$ 13,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Short saída de praia</span><select><option value="">Tamanho: P ao G3</option><option>P</option><option>M</option><option>G</option><option>GG</option><option>G1</option><option>G2</option><option>G3</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Short%20sa%C3%ADda%20de%20praia%20%28R%24%2069%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Short saída de praia (R$ 69)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/bolsa-1.webp" alt="Bolsa de praia compacta" width="480" height="640" loading="lazy"><img class="f2" src="img/bolsa-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Bolsa de praia compacta" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Bolsa de praia compacta</h4>
+  <p class="preco">R$ 69,00</p>
+  <p class="parcela">ou 5x de R$ 13,80</p>
+  <p class="tam unico">Tamanho único</p>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Bolsa%20de%20praia%20compacta%20%28R%24%2069%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Bolsa de praia compacta (R$ 69)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="saidas">
+  <div class="foto"><img class="f1" src="img/canga-1.webp" alt="Canga promocional" width="480" height="640" loading="lazy"><img class="f2" src="img/canga-2.webp" alt="" width="480" height="640" loading="lazy"><span class="selo">Últimas unidades</span><button type="button" class="troca" aria-label="Ver outra foto de Canga promocional" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Canga promocional</h4>
+  <p class="preco">R$ 35,00</p>
+  <p class="parcela">&nbsp;</p>
+  <p class="tam unico">Tamanho único</p>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Canga%20promocional%20%28R%24%2035%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Canga promocional (R$ 35)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article></div></div>
+<div class="grupo" id="cat-fitness" data-grupo="fitness"><div class="grupo-cab"><h3>Moda fitness</h3><p>Mais peças fitness na loja e no WhatsApp.</p></div><div class="grade"><article class="produto" data-cat="fitness">
+  <div class="foto"><img class="f1" src="img/short-fitness-1.webp" alt="Short fitness" width="480" height="640" loading="lazy"><img class="f2" src="img/short-fitness-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Short fitness" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Short fitness</h4>
+  <p class="preco">R$ 69,00</p>
+  <p class="parcela">ou 5x de R$ 13,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Short fitness</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Short%20fitness%20%28R%24%2069%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Short fitness (R$ 69)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article></div></div>
+<div class="grupo" id="cat-pijamas" data-grupo="pijamas"><div class="grupo-cab"><h3>Pijamas</h3><p>Conforto para ficar em casa.</p></div><div class="grade"><article class="produto" data-cat="pijamas">
+  <div class="foto"><img class="f1" src="img/camisola-1.webp" alt="Camisola liganete" width="480" height="640" loading="lazy"></div>
+  <h4>Camisola liganete</h4>
+  <p class="preco">R$ 39,00</p>
+  <p class="parcela">ou 5x de R$ 7,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Camisola liganete</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Camisola%20liganete%20%28R%24%2039%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Camisola liganete (R$ 39)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="pijamas">
+  <div class="foto"><img class="f1" src="img/short-doll-1.webp" alt="Short doll liganete" width="480" height="640" loading="lazy"><img class="f2" src="img/short-doll-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Short doll liganete" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Short doll liganete</h4>
+  <p class="preco">R$ 39,00</p>
+  <p class="parcela">ou 5x de R$ 7,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Short doll liganete</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Short%20doll%20liganete%20%28R%24%2039%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Short doll liganete (R$ 39)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article></div></div>
+<div class="grupo" id="cat-casual" data-grupo="casual"><div class="grupo-cab"><h3>Moda casual</h3><p>Para o resto do dia.</p></div><div class="grade"><article class="produto" data-cat="casual">
+  <div class="foto"><img class="f1" src="img/vestido-longo-1.webp" alt="Vestido longo" width="480" height="640" loading="lazy"><img class="f2" src="img/vestido-longo-2.webp" alt="" width="480" height="640" loading="lazy"><span class="selo">Últimas unidades</span><button type="button" class="troca" aria-label="Ver outra foto de Vestido longo" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Vestido longo</h4>
+  <p class="preco">R$ 199,00</p>
+  <p class="parcela">ou 5x de R$ 39,80</p>
+  <p class="tam unico">Tamanho único</p>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Vestido%20longo%20%28R%24%20199%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Vestido longo (R$ 199)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article>
+<article class="produto" data-cat="casual">
+  <div class="foto"><img class="f1" src="img/blusa-canelada-1.webp" alt="Blusa canelada" width="480" height="640" loading="lazy"><img class="f2" src="img/blusa-canelada-2.webp" alt="" width="480" height="640" loading="lazy"><button type="button" class="troca" aria-label="Ver outra foto de Blusa canelada" aria-pressed="false"><i></i><i></i></button></div>
+  <h4>Blusa canelada</h4>
+  <p class="preco">R$ 59,00</p>
+  <p class="parcela">ou 5x de R$ 11,80</p>
+  <label class="tam"><span class="so-leitor">Tamanho de Blusa canelada</span><select><option value="">Tamanho: P ao GG</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label>
+  <a class="btn pedir" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%3A%20Blusa%20canelada%20%28R%24%2059%29." data-msg="Oi, Dybelly! Vim pelo catálogo e quero: Blusa canelada (R$ 59)." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</article></div></div>
+    </div>
+  </section>
+
+  <section class="secao como" id="como">
+    <div class="wrap">
+      <div class="cab"><span class="olho">Como comprar</span><h2>Simples assim</h2></div>
+      <ol class="passos">
+        <li><h3>Escolha a peça</h3><p>Veja as fotos, o preço e os tamanhos no catálogo.</p></li>
+        <li><h3>Peça no WhatsApp</h3><p>A mensagem já chega com a peça e o tamanho que você escolheu.</p></li>
+        <li><h3>Receba ou retire</h3><p class="confirmar" data-nota="Confirmar prazos, frete, formas de pagamento e se dá para retirar na loja">Enviamos para todo o Brasil. Se preferir, combine de passar na loja no centro de Floripa.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="secao loja" id="loja">
+    <div class="wrap">
+      <div>
+        <span class="olho">Loja física</span>
+        <h2>Vem provar <em>no Centro</em></h2>
+        <address>R. Jerônimo Coelho, 345, Loja 3<br>Centro · Florianópolis/SC</address>
+        <p class="confirmar" data-nota="Confirmar o horário de funcionamento para colocar aqui">Chame no WhatsApp para saber o horário de hoje.</p>
+        <div class="botoes">
+          <a class="btn btn-cheio" href="https://maps.google.com/?q=Dybelly+R.+Jer%C3%B4nimo+Coelho+345+Florian%C3%B3polis" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-linha" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%20visitar%20a%20loja.%20Qual%20o%20hor%C3%A1rio%20de%20hoje%3F" target="_blank" rel="noopener">Perguntar o horário</a>
+        </div>
+      </div>
+      <div class="estrelas"><strong>4,9</strong><b aria-hidden="true">★★★★★</b><span>31 avaliações no Google</span></div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final">
+    <div class="wrap">
+      <img src="img/logo-branco.webp" alt="" width="335" height="200" loading="lazy">
+      <h2>Não achou o seu <em>tamanho?</em></h2>
+      <p>Chame a gente. Ajudamos você a escolher a peça certa.</p>
+      <div class="botoes"><a class="btn btn-claro" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%20ajuda%20para%20escolher." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>Dybelly · Moda Praia e Fitness<br><a href="https://www.instagram.com/dybelly.oficial/" target="_blank" rel="noopener">@dybelly.oficial</a> · (48) 99156-2277</div>
+    <div>Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5548991562277?text=Oi%2C%20Dybelly%21%20Vim%20pelo%20cat%C3%A1logo%20e%20quero%20ajuda%20para%20escolher." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.4z"/></svg></a>
+
+<script>
+(function () {
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  function filtrar(f) {
+    $$('.chip').forEach(function (c) {
+      var on = c.dataset.f === f;
+      c.setAttribute('aria-pressed', on);
+      if (on) c.parentNode.scrollLeft = c.offsetLeft - 20;
+    });
+    $$('.grupo').forEach(function (g) {
+      // "Biquínis" no atalho mostra partes de cima e calcinhas
+      var g_ = g.dataset.grupo;
+      g.hidden = !(f === 'todos' || g_ === f);
+    });
+  }
+  $$('.chip').forEach(function (c) {
+    c.addEventListener('click', function () {
+      filtrar(c.dataset.f);
+      var t = document.getElementById('filtros');
+      var alvo = document.querySelector('.grupo:not([hidden])');
+      if (alvo && t.getBoundingClientRect().top <= 1) alvo.scrollIntoView();
+    });
+  });
+  $$('.atalho').forEach(function (a) {
+    a.addEventListener('click', function () { filtrar('todos'); });
+  });
+
+  $$('.troca').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = b.parentNode.classList.toggle('vira');
+      b.setAttribute('aria-pressed', on);
+    });
+  });
+
+  $$('.produto select').forEach(function (s) {
+    var link = s.closest('.produto').querySelector('.pedir');
+    function atualizar() {
+      var msg = link.dataset.msg + (s.value ? ' Tamanho ' + s.value + '.' : '');
+      link.href = 'https://wa.me/5548991562277?text=' + encodeURIComponent(msg);
+    }
+    s.addEventListener('change', atualizar);
+    atualizar();
+  });
+})();
+</script>
+</body>
+</html>
