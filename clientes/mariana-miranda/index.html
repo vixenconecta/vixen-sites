@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Mariana Miranda · Assessoria e Cerimonial de Casamentos e 15 anos em Florianópolis</title>
+<meta name="description" content="Assessoria e cerimonial de casamentos e 15 anos em Florianópolis. Cuidamos de cada detalhe para você viver o seu evento sem estresse. Peça o Mapa do Evento Inesquecível.">
+<meta name="theme-color" content="#faf6f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23faf6f0'/%3E%3Ctext x='50' y='66' font-family='Georgia,serif' font-size='46' text-anchor='middle' fill='%239a5a52'%3EMM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · página de apresentação feita pela Vixen Conecta para Mariana Miranda Assessoria e Cerimonial.
+  Fonte: perfil público do Instagram @marimiranda_cerimonial e ficha do Google (diagnóstico no Super Admin).
+  Tudo com class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS ===== */
+:root{
+  --fundo:#faf6f0; --papel:#fffdf9; --areia:#efe5d8; --rose:#ead6cf;
+  --acento:#9a5a52; --acento-2:#b9786d; --verde:#5d6b55;
+  --texto:#2d2422; --texto-2:#5a4d49; --texto-3:#7a6c67;
+  --borda:rgba(45,36,34,.12);
+  --display:"Cormorant Garamond", Georgia, serif;
+  --corpo:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --raio:18px; --max:1140px;
+  --sombra:0 30px 60px -36px rgba(90,60,50,.35);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.05;letter-spacing:-.005em}
+h2{font-size:clamp(38px,5.2vw,64px)}
+h3{font-size:clamp(26px,2.6vw,32px);line-height:1.1}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--acento)}
+.olho{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--acento)}
+
+/* ===== 3. AMBIENTE ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(70% 50% at 100% 0%,#f3e4dc 0%,transparent 70%),radial-gradient(60% 50% at 0% 100%,#efe8dc 0%,transparent 70%),var(--fundo)}
+
+/* ===== 4. KIT ===== */
+.vidro{position:relative;background:linear-gradient(150deg,rgba(255,255,255,.85),rgba(255,253,249,.6));border:1px solid var(--borda);border-radius:var(--raio);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:var(--papel)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:8px;border:0;font-family:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn-acento{background:var(--acento);color:#fff}
+.btn-acento:hover{transform:translateY(-2px);background:#844a43}
+.btn-linha{background:transparent;color:var(--texto);border:1px solid rgba(45,36,34,.3)}
+.btn-linha:hover{background:var(--papel)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(80px,10vw,128px) 0}
+.cab{max-width:720px;margin-bottom:50px}
+.cab .olho{margin-bottom:16px}
+.cab p{margin-top:18px;color:var(--texto-2);font-size:18px}
+.foto{border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra)}
+.foto img{width:100%;height:100%;object-fit:cover}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s,box-shadow .35s}
+.topo.solido{background:rgba(250,246,240,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--borda)}
+.topo .barra{max-width:var(--max);margin:0 auto;height:70px;padding:0 clamp(16px,4vw,24px);display:flex;align-items:center;justify-content:space-between;gap:14px}
+.marca{text-decoration:none;font-family:var(--display);font-size:25px;font-weight:600;letter-spacing:.02em;line-height:1}
+.marca small{display:block;font-family:var(--corpo);font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--acento);margin-top:4px}
+.menu{display:flex;align-items:center;gap:26px;font-size:14.5px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu .btn{min-height:46px;padding:0 18px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+.marca,.menu .btn{white-space:nowrap}
+@media (max-width:480px){.marca{font-size:21px}.marca small{font-size:9.5px;letter-spacing:.16em}.menu .btn{padding:0 14px;font-size:13.5px}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.zap .btn{box-shadow:0 14px 30px -12px rgba(154,90,82,.6)}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{color:var(--texto-2)}
+.credito a{color:var(--acento)}
+
+/* ===== 6. SEÇÕES DA MARIANA ===== */
+/* motivo: o "mapa do evento", uma rota pontilhada que se desenha ligando as etapas */
+.hero{padding:130px 0 80px;min-height:100svh;display:grid;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,86px);margin-top:18px}
+.hero .sub{max-width:520px;margin-top:22px;font-size:19px;color:var(--texto-2)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero .nota-g{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:14.5px;color:var(--texto-2)}
+.hero .nota-g b{font-family:var(--display);font-size:30px;font-weight:600;color:var(--texto)}
+.hero .nota-g span.estrelas{color:var(--acento-2);letter-spacing:.15em}
+.hero-fotos{position:relative;aspect-ratio:4/5;max-width:470px;justify-self:end;width:100%}
+.hero-fotos .f1{position:absolute;inset:0 18% 14% 0}
+.hero-fotos .f2{position:absolute;right:0;bottom:0;width:48%;aspect-ratio:1/1.05;border:6px solid var(--fundo)}
+.hero-fotos .selo{position:absolute;left:-14px;bottom:6%;padding:14px 18px;font-size:14px;line-height:1.35;max-width:220px}
+.hero-fotos .selo b{display:block;font-family:var(--display);font-size:21px;font-weight:600}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-fotos{justify-self:center;max-width:420px}.hero{padding-top:100px;min-height:0}.hero-fotos .selo{left:0}}
+
+.servicos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.servico{display:grid;grid-template-columns:42% 1fr;overflow:hidden}
+.servico .foto{border-radius:0;box-shadow:none;min-height:280px}
+.servico .txt{padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;justify-content:center}
+.servico p{margin-top:10px;color:var(--texto-2);font-size:16px}
+.tambem{margin-top:22px;color:var(--texto-2);font-size:16px}
+.tambem b{color:var(--texto)}
+@media (max-width:900px){.servicos{grid-template-columns:1fr}}
+@media (max-width:520px){.servico{grid-template-columns:1fr}.servico .foto{min-height:0;aspect-ratio:4/3}}
+
+.rota{position:relative;padding-top:56px}
+.rota ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.rota svg{position:absolute;top:0;left:0;width:100%;height:56px;overflow:visible}
+.rota path{fill:none;stroke:var(--acento-2);stroke-width:2;stroke-dasharray:2 9;stroke-linecap:round}
+.rota li{position:relative;padding:28px 24px 26px}
+.rota li::before{content:"";position:absolute;top:-38px;left:24px;width:14px;height:14px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--acento);box-shadow:0 0 0 6px var(--fundo)}
+.rota .n{font-family:var(--display);font-style:italic;font-size:22px;color:var(--acento)}
+.rota h3{margin-top:4px}
+.rota p{margin-top:8px;color:var(--texto-2);font-size:15.5px}
+html.js .rota path{stroke-dashoffset:600;transition:stroke-dashoffset 2.4s ease}
+html.js .rota.visivel path{stroke-dashoffset:0}
+@media (max-width:900px){.rota{padding-top:0}.rota ol{grid-template-columns:1fr 1fr}.rota svg{display:none}.rota li::before{top:22px;left:auto;right:22px}}
+@media (max-width:520px){.rota ol{grid-template-columns:1fr}}
+
+.mapa{display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden;background:var(--texto);color:#f7efe8;border-radius:var(--raio)}
+.mapa .foto{border-radius:0;box-shadow:none;min-height:320px}
+.mapa .txt{padding:clamp(30px,5vw,60px)}
+.mapa .olho{color:#e5b8ae}
+.mapa h2{margin-top:14px;color:#fff}
+.mapa h2 em{color:#e5b8ae}
+.mapa p{margin-top:16px;color:rgba(247,239,232,.82);font-size:17.5px;max-width:480px}
+.mapa .btn{margin-top:28px;background:#f7efe8;color:var(--texto)}
+.mapa .btn:hover{background:#fff}
+@media (max-width:800px){.mapa{grid-template-columns:1fr}.mapa .foto{aspect-ratio:4/3;min-height:0}}
+
+.sobre .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:center}
+.sobre .foto{aspect-ratio:1/0.95}
+.sobre p{margin-top:16px;color:var(--texto-2);font-size:18px}
+@media (max-width:800px){.sobre .wrap{grid-template-columns:1fr}}
+
+.prova{text-align:center;padding:clamp(34px,5vw,56px)}
+.prova .nota{font-family:var(--display);font-size:clamp(74px,9vw,110px);font-weight:500;line-height:.9;color:var(--acento)}
+.prova .estrelas{color:var(--acento-2);letter-spacing:.25em;font-size:20px;margin-top:8px}
+.prova p{margin:18px auto 0;max-width:520px;color:var(--texto-2);font-size:18px}
+.prova .btn{margin-top:24px}
+
+.final{text-align:center}
+.final h2{max-width:780px;margin:14px auto 0}
+.final p{max-width:520px;margin:20px auto 0;color:var(--texto-2);font-size:18px}
+.final .acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--areia),var(--rose));border:1px dashed var(--borda);color:var(--texto-3);font:600 .78rem/1 var(--corpo);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:var(--texto);color:#fff;font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+  html.js .rota path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio" aria-label="Mariana Miranda, voltar ao início">Mariana Miranda<small>Assessoria e Cerimonial</small></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#eventos">Eventos</a>
+      <a href="#como">Como funciona</a>
+      <a href="#mapa">Mapa do Evento</a>
+      <a href="#sobre">Sobre</a>
+      <a class="btn btn-acento" href="https://wa.me/5548996915210?text=Oi%2C%20Mariana%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20da%20assessoria%20para%20o%20meu%20evento." target="_blank" rel="noopener">Falar com a Mariana</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="olho revela">Casamentos e 15 anos · Florianópolis</span>
+        <h1 class="revela">Cuidamos de cada detalhe para você viver o seu evento <em>sem estresse</em></h1>
+        <p class="sub revela">Assessoria e cerimonial para casamentos e 15 anos: do planejamento ao último convidado indo embora, alguém de confiança cuidando de tudo.</p>
+        <div class="acoes revela">
+          <a class="btn btn-acento" href="https://wa.me/5548996915210?text=Oi%2C%20Mariana%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20da%20assessoria%20para%20o%20meu%20evento." target="_blank" rel="noopener">Falar sobre o meu evento</a>
+          <a class="btn btn-linha" href="#mapa">Receber o Mapa do Evento</a>
+        </div>
+        <div class="nota-g revela"><b>5,0</b><span><span class="estrelas" aria-hidden="true">★★★★★</span><br>no Google</span></div>
+      </div>
+      <div class="hero-fotos revela">
+        <figure class="foto f1"><img src="img/mariana-com-noiva.webp" alt="Mariana Miranda abraçada a uma noiva no dia do casamento" width="247" height="298"></figure>
+        <figure class="foto f2"><img src="img/mariana-entrada-noiva.webp" alt="Noiva aparecendo na porta da igreja para a entrada" width="247" height="285"></figure>
+        <div class="selo vidro"><b>Agenda aberta</b><span class="confirmar" data-nota="Confirmar para quais anos a agenda está aberta">para os próximos eventos</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="eventos">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho revela">Eventos</span>
+        <h2 class="revela">Dois sonhos, <em>o mesmo cuidado</em></h2>
+      </div>
+      <div class="servicos">
+        <article class="servico vidro revela">
+          <figure class="foto"><img src="img/mariana-noiva-renda.webp" alt="Noiva de vestido de renda no jardim" loading="lazy" width="247" height="298"></figure>
+          <div class="txt"><h3>Casamentos</h3><p class="confirmar" data-nota="Confirmar os formatos: assessoria completa, do dia, cerimonial">Assessoria no planejamento e cerimonial no grande dia, para os noivos só viverem o momento.</p></div>
+        </article>
+        <article class="servico vidro revela">
+          <figure class="foto"><img src="img/mariana-pai-da-noiva.webp" alt="Pai emocionado ao ver a filha pronta" loading="lazy" width="247" height="309"></figure>
+          <div class="txt"><h3>15 anos</h3><p>Da valsa à entrada, cada momento conduzido com carinho para a debutante e a família.</p></div>
+        </article>
+      </div>
+      <p class="tambem revela">Também acompanho <b>batizados</b> e <b>chás</b>. Me conta o seu evento.</p>
+    </div>
+  </section>
+
+  <section class="secao" id="como">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho revela">Como funciona</span>
+        <h2 class="revela">O caminho até <em>o grande dia</em></h2>
+      </div>
+      <div class="rota revela">
+        <svg viewBox="0 0 1000 56" preserveAspectRatio="none" aria-hidden="true"><path d="M30 40 C 150 0, 250 0, 280 40 S 450 70, 530 40 S 720 0, 780 40 S 940 60, 990 30"/></svg>
+        <ol>
+        <li class="vidro"><span class="n">01</span><h3>Primeira conversa</h3><p>Você me conta a data, o local e como imagina o evento.</p></li>
+        <li class="vidro"><span class="n">02</span><h3>Planejamento</h3><p class="confirmar" data-nota="Confirmar como é o acompanhamento (reuniões, cronograma, fornecedores)">A gente organiza cronograma, fornecedores e cada detalhe junto.</p></li>
+        <li class="vidro"><span class="n">03</span><h3>O grande dia</h3><p>Eu conduzo o cerimonial e resolvo os imprevistos antes de chegarem até você.</p></li>
+        <li class="vidro"><span class="n">04</span><h3>Você só vive</h3><p>Sem olhar o relógio nem correr atrás de fornecedor: é só aproveitar.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="mapa">
+    <div class="wrap">
+      <div class="mapa revela">
+        <figure class="foto"><img src="img/mariana-entrada-noiva.webp" alt="" loading="lazy" width="247" height="285"></figure>
+        <div class="txt">
+          <span class="olho">Material gratuito</span>
+          <h2>Mapa do Evento <em>Inesquecível</em></h2>
+          <p class="confirmar" data-nota="Confirmar o que o Mapa do Evento traz (checklist, cronograma, etapas)">Um guia para você enxergar o caminho do seu evento, do primeiro passo ao grande dia. Peça pelo WhatsApp que eu te envio.</p>
+          <a class="btn" href="https://wa.me/5548996915210?text=Oi%2C%20Mariana%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20receber%20o%20Mapa%20do%20Evento%20Inesquec%C3%ADvel." target="_blank" rel="noopener">Quero o Mapa do Evento</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao sobre" id="sobre">
+    <div class="wrap">
+      <figure class="foto revela"><img src="img/mariana-ajustando-vestido.webp" alt="Mariana ajeitando o vestido da noiva" loading="lazy" width="247" height="234"></figure>
+      <div>
+        <span class="olho revela">Sobre</span>
+        <h2 class="revela">Prazer, <em>Mariana Miranda</em></h2>
+        <p class="revela">Sou assessora e cerimonialista de casamentos e 15 anos em Florianópolis. Meu trabalho é cuidar do que ninguém vê para que você viva tudo o que importa.</p>
+        <p class="revela confirmar" data-nota="Confirmar tempo de experiência ou formação, se ela quiser citar">Do ajuste do vestido ao último convidado, estou ali do seu lado.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="avaliacoes">
+    <div class="wrap">
+      <div class="prova vidro revela">
+        <div class="nota">5,0</div>
+        <div class="estrelas" aria-hidden="true">★★★★★</div>
+        <p>Todas as avaliações no Google falam do mesmo: o cuidado em cada detalhe.</p>
+        <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&amp;query=Mariana%20Miranda%20Assessoria%20e%20Cerimonial%20Florian%C3%B3polis" target="_blank" rel="noopener">Ler as avaliações</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final">
+    <div class="wrap">
+      <span class="olho revela">Vamos conversar</span>
+      <h2 class="revela">Seu evento merece ser vivido, <em>não administrado</em></h2>
+      <p class="revela">Me conta a data e o local que eu te explico como posso cuidar de tudo.</p>
+      <div class="acoes revela">
+        <a class="btn btn-acento" href="https://wa.me/5548996915210?text=Oi%2C%20Mariana%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20da%20assessoria%20para%20o%20meu%20evento." target="_blank" rel="noopener">Falar com a Mariana</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>Mariana Miranda Assessoria e Cerimonial · <span class="confirmar" data-nota="Ficha do Google: Armação/Pântano do Sul. Confirmar se atende em toda a Grande Florianópolis">Florianópolis/SC</span><br><a href="https://www.instagram.com/marimiranda_cerimonial/" target="_blank" rel="noopener">@marimiranda_cerimonial</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5548996915210?text=Oi%2C%20Mariana%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20da%20assessoria%20para%20o%20meu%20evento." target="_blank" rel="noopener" aria-label="Falar com a Mariana pelo WhatsApp">Falar com a Mariana</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // revela ao rolar; na seção "Como funciona" a rota pontilhada se desenha
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('visivel');
+      obs.unobserve(e.target);
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 30);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>
