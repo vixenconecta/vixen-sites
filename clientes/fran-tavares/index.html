@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>I am Fran Tavares · Moda feminina em Laguna</title>
+<meta name="description" content="Looks para mulheres que querem se sentir bem vestidas. Moda, acessórios e calçados com curadoria e atendimento personalizado, em Laguna/SC.">
+<meta name="theme-color" content="#f6eee6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%239a4626'/%3E%3Ctext x='50' y='65' font-family='Georgia,serif' font-size='44' text-anchor='middle' fill='%23f6eee6'%3EFT%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="I am Fran Tavares · Moda feminina em Laguna">
+<meta property="og:description" content="Veja os looks da vitrine e peça pelo WhatsApp.">
+<meta property="og:image" content="img/fran-sacolas.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · catálogo de apresentação feito pela Vixen Conecta para a reunião com a I am Fran Tavares.
+  Fonte do conteúdo: Instagram @iam.frantavaresfashion, página de links ft-moda-glow.lovable.app
+  e o diagnóstico do lead no Super Admin.
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS: creme, cobre e dourado da marca FT ===== */
+:root{
+  --fundo:#f6eee6; --marca:#f1e3d6; --marca-2:#e9cfbb;
+  --acento:#9a4626; --acento-2:#b8893a;
+  --texto:#2a1b14; --texto-2:rgba(42,27,20,.8); --texto-3:rgba(42,27,20,.7);
+  --borda:rgba(154,70,38,.16);
+  --display:"Cormorant Garamond", Georgia, serif;
+  --corpo:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --raio:26px; --max:1160px;
+  --sombra:0 30px 60px -30px rgba(90,45,25,.35), 0 12px 26px -18px rgba(90,45,25,.25);
+  --arco:999px 999px var(--raio) var(--raio);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.02;letter-spacing:-.01em}
+h1{font-size:clamp(46px,7.2vw,96px)}
+h2{font-size:clamp(36px,5vw,64px)}
+h3{font-size:clamp(24px,2.4vw,30px);line-height:1.1}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.brilho{width:14px;height:14px;flex:none;fill:var(--acento-2)}
+
+/* ===== 3. AMBIENTE ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 50% -10%,#fbf5ef 0%,var(--fundo) 45%,var(--marca) 100%)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:62vmax;height:62vmax;left:-24vmax;top:-10vmax;background:radial-gradient(circle,rgba(233,190,160,.55),transparent 62%)}
+.aurora.a2{width:50vmax;height:50vmax;right:-20vmax;top:35vh;background:radial-gradient(circle,rgba(212,170,95,.35),transparent 62%)}
+.aurora.a3{width:44vmax;height:44vmax;left:10vw;bottom:-22vmax;background:radial-gradient(circle,rgba(190,110,80,.25),transparent 62%)}
+.grao{position:absolute;inset:0;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+
+/* ===== 4. KIT: vidro claro, reflexo, botões, revelar ===== */
+.vidro{position:relative;border-radius:var(--raio);border:1px solid rgba(255,255,255,.75);background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);box-shadow:inset 0 1px 0 #fff,var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(253,248,243,.96)}}
+.reflexo{--mx:50%;--my:0%;overflow:hidden}
+.reflexo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(212,160,90,.22),transparent 45%);opacity:0;transition:opacity .35s}
+.reflexo:hover::before{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:99px;border:0;font-family:inherit;font-weight:500;font-size:16px;letter-spacing:.01em;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:linear-gradient(135deg,rgba(255,255,255,.18),transparent),var(--acento);color:#fff8f2;box-shadow:0 14px 30px -14px var(--acento)}
+.btn-acento:hover{transform:translateY(-2px)}
+.btn-vidro{background:rgba(255,255,255,.55);color:var(--texto);border:1px solid var(--borda);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-vidro:hover{background:rgba(255,255,255,.85)}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(84px,11vw,140px) 0}
+.cab{max-width:760px;margin-bottom:50px}
+.cab .olho{margin-bottom:18px}
+.cab p{margin-top:20px;color:var(--texto-2);font-size:18.5px}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s}
+.topo.solido .barra{background:rgba(251,245,239,.72);border-color:var(--borda);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-size:23px;font-weight:600;white-space:nowrap}
+.marca i{font-style:italic;color:var(--acento)}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu a:not(.btn):hover{color:var(--acento)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+@media (max-width:380px){.marca{font-size:20px}.menu .btn{padding:0 16px}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}
+.rodape strong{font-family:var(--display);font-size:22px;font-weight:600;color:var(--texto)}
+.credito a{color:var(--acento)}
+
+/* ===== 6. SEÇÕES DA FRAN ===== */
+/* moldura em arco (o arco dourado do provador e do laço da loja) */
+.arco{position:relative;border-radius:var(--arco);overflow:hidden;background:var(--marca-2)}
+.arco img{width:100%;height:100%;object-fit:cover}
+.arco::after{content:"";position:absolute;inset:8px;border-radius:var(--arco);border:1px solid rgba(255,240,215,.75);pointer-events:none}
+html.js .abre img{clip-path:inset(100% 0 0 0 round 999px 999px 26px 26px);transition:clip-path 1.3s cubic-bezier(.2,.75,.15,1) .15s}
+html.js .abre.visivel img{clip-path:inset(0 0 0 0 round 999px 999px 26px 26px)}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:118px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(36px,6vw,80px);align-items:center}
+.hero h1{margin:22px 0 24px}
+.hero .sub{max-width:520px;font-size:19px;color:var(--texto-2)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.sinais{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;font-size:14.5px;color:var(--texto-2)}
+.sinais span{display:inline-flex;align-items:center;gap:8px}
+.hero-foto{position:relative;justify-self:center;width:min(100%,430px)}
+.hero-foto .arco{aspect-ratio:450/690}
+.hero-foto .ficha{position:absolute;padding:14px 18px;border-radius:18px;font-size:14.5px;line-height:1.35;max-width:220px}
+.hero-foto .ficha b{display:block;font-family:var(--display);font-size:22px;font-weight:600;color:var(--acento)}
+.hero-foto .f1{left:-34px;bottom:56px}
+.hero-foto .f2{right:-44px;top:26px}
+.cintila{position:absolute;width:26px;height:26px;fill:var(--acento-2);animation:cintila 3.6s ease-in-out infinite}
+.cintila.c1{left:-18px;top:16%}.cintila.c2{right:6%;top:-10px;width:18px;height:18px;animation-delay:1.2s}.cintila.c3{right:-28px;bottom:26%;width:20px;height:20px;animation-delay:2.1s}
+@keyframes cintila{0%,100%{transform:scale(.6) rotate(0);opacity:.35}50%{transform:scale(1) rotate(45deg);opacity:1}}
+@media (max-width:900px){
+  .hero{min-height:auto;padding-top:104px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-foto{width:min(88%,380px)}
+  .hero-foto .f1{left:-16px;bottom:40px}.hero-foto .f2{left:-16px;right:auto;top:auto;bottom:-30px;max-width:190px}
+  .hero-foto .f1{left:auto;right:-12px;bottom:auto;top:46%}
+}
+
+/* faixa */
+.faixa{position:relative;overflow:hidden;white-space:nowrap;padding:18px 0;border-block:1px solid var(--borda);background:rgba(255,255,255,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.faixa-trilho{display:inline-flex;animation:faixa 42s linear infinite}
+.faixa-trilho span{display:inline-flex;align-items:center;gap:26px;padding-right:26px;font-family:var(--display);font-style:italic;font-size:clamp(22px,2.4vw,30px)}
+@keyframes faixa{to{transform:translateX(-50%)}}
+
+/* vitrine: a arara */
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:46px}
+.filtros button{min-height:48px;padding:0 22px;border-radius:99px;border:1px solid var(--borda);background:rgba(255,255,255,.55);color:var(--texto);font:500 15px/1 var(--corpo);cursor:pointer;transition:background .25s,color .25s}
+.filtros button[aria-pressed="true"]{background:var(--texto);color:#fbf5ef;border-color:var(--texto)}
+.arara{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:56px 28px;padding-top:26px}
+.arara::before{content:"";position:absolute;left:-2%;right:-2%;top:0;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--acento-2) 8%,#d9b46a 50%,var(--acento-2) 92%,transparent)}
+.peca{position:relative;transform-origin:50% -26px}
+.peca::before{content:"";position:absolute;left:50%;top:-27px;width:22px;height:26px;margin-left:-11px;border:2px solid var(--acento-2);border-bottom:0;border-radius:12px 12px 0 0}
+html.js .peca.revela{opacity:0;transform:rotate(-5deg) translateY(-10px);transition:opacity .8s ease,transform 1.4s cubic-bezier(.3,1.6,.4,1)}
+html.js .peca.revela.visivel{opacity:1;transform:none}
+.peca:hover .peca-foto img{transform:scale(1.04)}
+.peca-cartao{padding:10px 10px 20px;border-radius:30px}
+.peca-foto{aspect-ratio:3/4;border-radius:22px;overflow:hidden;background:var(--marca-2)}
+.peca-foto img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.peca-info{padding:18px 10px 0}
+.peca-info .cat{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.peca-info h3{margin:8px 0 6px}
+.peca-info p{font-size:15px;color:var(--texto-2)}
+.peca .btn{width:100%;margin-top:16px;min-height:50px;font-size:15px}
+.peca[hidden]{display:none}
+.nota-vitrine{margin-top:44px;font-size:15.5px;color:var(--texto-2);text-align:center}
+@media (max-width:900px){.arara{grid-template-columns:repeat(2,1fr);gap:50px 16px}.peca-info h3{font-size:22px}}
+@media (max-width:560px){.arara{grid-template-columns:1fr;max-width:400px;margin:0 auto}}
+
+/* datas */
+.datas{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:clamp(28px,4vw,48px);border-radius:34px;overflow:hidden}
+.datas h2{font-size:clamp(32px,4.2vw,52px)}
+.datas p{margin-top:14px;color:var(--texto-2);max-width:560px}
+@media (max-width:760px){.datas{grid-template-columns:1fr}}
+
+/* como comprar */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:p}
+.passo{padding:30px 28px 32px}
+.passo .num{font-family:var(--display);font-style:italic;font-size:54px;line-height:1;color:var(--acento-2)}
+.passo h3{margin:16px 0 10px}
+.passo p{color:var(--texto-2);font-size:16px}
+@media (max-width:860px){.passos{grid-template-columns:1fr}}
+
+/* atendimento */
+.equipe{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,70px);align-items:center}
+.equipe .arco{aspect-ratio:3/4;max-width:420px}
+.pessoas{display:grid;gap:14px;margin-top:34px}
+.pessoa{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 16px 16px 24px;text-decoration:none;border-radius:22px;transition:transform .3s}
+.pessoa:hover{transform:translateX(6px)}
+.pessoa b{display:block;font-family:var(--display);font-size:27px;font-weight:600;line-height:1.1}
+.pessoa small{color:var(--texto-2);font-size:14.5px}
+.pessoa .ir{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--acento);color:#fff8f2;flex:none}
+.pessoa .ir svg{width:20px;height:20px;fill:currentColor}
+.coloracao{margin-top:22px;padding:20px 24px;border-radius:22px;border:1px dashed var(--acento-2);font-size:15.5px;color:var(--texto-2)}
+.coloracao a{color:var(--acento);font-weight:500}
+@media (max-width:860px){.equipe{grid-template-columns:1fr}.equipe .arco{margin:0 auto;width:80%}}
+
+/* a loja */
+.loja{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,70px);align-items:center}
+.loja-cartao{padding:clamp(28px,4vw,44px)}
+.loja-cartao address{font-style:normal;font-size:19px;margin:18px 0 6px}
+.loja-cartao .nota{display:flex;align-items:center;gap:14px;margin-top:26px;padding-top:24px;border-top:1px solid var(--borda)}
+.loja-cartao .nota b{font-family:var(--display);font-size:46px;font-weight:600;line-height:1;color:var(--acento)}
+.loja-cartao .nota span{font-size:15px;color:var(--texto-2)}
+.loja-cartao .acoes{margin-top:28px}
+.loja .arco{aspect-ratio:3/4;max-width:400px;justify-self:center;width:100%}
+@media (max-width:860px){.loja{grid-template-columns:1fr}.loja .arco{order:-1;width:78%}}
+
+/* final */
+.final{text-align:center}
+.final .vidro{max-width:860px;margin:0 auto;padding:clamp(44px,7vw,80px) clamp(22px,5vw,60px)}
+.final h2{margin:18px 0 18px}
+.final p{color:var(--texto-2);max-width:540px;margin:0 auto}
+.final .acoes{justify-content:center}
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed var(--borda);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#2a1b14;color:#f3d9b5;border:1px dashed #f3d9b5;font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+  html.js .abre img{clip-path:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="estrela" viewBox="0 0 24 24"><path d="M12 0c.7 6.4 5 11 12 12-7 1-11.3 5.6-12 12-.7-6.4-5-11-12-12 7-1 11.3-5.6 12-12z"/></symbol>
+  <symbol id="zap-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+  <symbol id="seta" viewBox="0 0 24 24"><path d="M13.2 5.3 20 12l-6.8 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></symbol>
+</svg>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="grao"></div></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio">I am <i>Fran Tavares</i></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#vitrine">Vitrine</a>
+      <a href="#como-comprar">Como comprar</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#loja">A loja</a>
+      <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20ver%20os%20looks." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="olho revela"><svg class="brilho"><use href="#estrela"/></svg>Moda feminina · Laguna/SC</span>
+        <h1 class="revela">Se for pra brilhar, que seja com a <em>FT</em></h1>
+        <p class="sub revela">Looks para mulheres que querem se sentir bem vestidas. Roupas, acessórios e calçados escolhidos a dedo, com atendimento de quem conhece você pelo nome.</p>
+        <div class="acoes revela">
+          <a class="btn btn-acento" href="#vitrine">Ver a vitrine</a>
+          <a class="btn btn-vidro" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20ajuda%20para%20escolher%20um%20look." target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Chamar no WhatsApp</a>
+        </div>
+        <div class="sinais revela">
+          <span><svg class="brilho"><use href="#estrela"/></svg>Curadoria e atendimento personalizado</span>
+          <span class="confirmar" data-nota="Confirmar com a Fran: a loja está aberta desde 2015? (veio do diagnóstico)"><svg class="brilho"><use href="#estrela"/></svg>Desde 2015 em Laguna</span>
+        </div>
+      </div>
+      <div class="hero-foto revela">
+        <div class="arco abre"><img src="img/fran-sacolas.webp" width="450" height="770" alt="Cliente sorrindo na loja com sacolas da I am Fran Tavares, com o logo FT dourado na parede"></div>
+        <svg class="cintila c1" aria-hidden="true"><use href="#estrela"/></svg>
+        <svg class="cintila c2" aria-hidden="true"><use href="#estrela"/></svg>
+        <svg class="cintila c3" aria-hidden="true"><use href="#estrela"/></svg>
+        <div class="ficha f1 vidro confirmar" data-nota="Nota e número de avaliações do Google no dia do diagnóstico (25/11/2026). Conferir antes de publicar."><b>4,8 no Google</b>21 avaliações de clientes</div>
+        <div class="ficha f2 vidro"><b>3 atendentes</b>Fran, Ana e Jana no WhatsApp</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true"><div class="faixa-trilho">
+    <span>Roupas <svg class="brilho"><use href="#estrela"/></svg> Acessórios <svg class="brilho"><use href="#estrela"/></svg> Calçados <svg class="brilho"><use href="#estrela"/></svg> Bolsas <svg class="brilho"><use href="#estrela"/></svg> Curadoria <svg class="brilho"><use href="#estrela"/></svg> Provador <svg class="brilho"><use href="#estrela"/></svg> Atendimento personalizado <svg class="brilho"><use href="#estrela"/></svg></span>
+    <span>Roupas <svg class="brilho"><use href="#estrela"/></svg> Acessórios <svg class="brilho"><use href="#estrela"/></svg> Calçados <svg class="brilho"><use href="#estrela"/></svg> Bolsas <svg class="brilho"><use href="#estrela"/></svg> Curadoria <svg class="brilho"><use href="#estrela"/></svg> Provador <svg class="brilho"><use href="#estrela"/></svg> Atendimento personalizado <svg class="brilho"><use href="#estrela"/></svg></span>
+  </div></div>
+
+  <section class="secao" id="vitrine">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho revela"><svg class="brilho"><use href="#estrela"/></svg>Vitrine</span>
+        <h2 class="revela">Escolha o look. <em>A gente separa pra você.</em></h2>
+        <p class="revela">Algumas peças que passaram pela arara da loja. Gostou de alguma? Toque em "Pedir" e a mensagem já chega dizendo qual é.</p>
+      </div>
+
+      <div class="filtros revela" role="group" aria-label="Filtrar a vitrine">
+        <button type="button" data-filtro="todos" aria-pressed="true">Tudo</button>
+        <button type="button" data-filtro="roupas" aria-pressed="false">Roupas</button>
+        <button type="button" data-filtro="acessorios" aria-pressed="false">Acessórios e bolsas</button>
+      </div>
+
+      <div class="arara" id="arara">
+        <article class="peca revela" data-cat="roupas">
+          <div class="peca-cartao vidro reflexo">
+            <div class="peca-foto"><img src="img/fran-look-couro.webp" width="450" height="600" alt="Look com camisa branca, colete preto de zíper com cinto e saia preta"></div>
+            <div class="peca-info">
+              <span class="cat">Roupas · inverno</span>
+              <h3 class="confirmar" data-nota="Nome da peça e se ainda está disponível">Camisa branca e colete preto</h3>
+              <p>Camisa clássica com colete de zíper e cinto marcando a cintura.</p>
+              <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20o%20look%20camisa%20branca%20com%20colete%20preto.%20Tem%20no%20meu%20tamanho%3F" target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Pedir este look</a>
+            </div>
+          </div>
+        </article>
+        <article class="peca revela" data-cat="roupas">
+          <div class="peca-cartao vidro reflexo">
+            <div class="peca-foto"><img src="img/fran-renda-jeans.webp" width="450" height="600" alt="Blusa preta de renda com barra assimétrica e calça jeans clara"></div>
+            <div class="peca-info">
+              <span class="cat">Roupas</span>
+              <h3 class="confirmar" data-nota="Nome da peça e se ainda está disponível">Blusa de renda preta</h3>
+              <p>Renda com barra assimétrica, com jeans claro e scarpin.</p>
+              <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20a%20blusa%20de%20renda%20preta.%20Tem%20no%20meu%20tamanho%3F" target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Pedir esta peça</a>
+            </div>
+          </div>
+        </article>
+        <article class="peca revela" data-cat="roupas">
+          <div class="peca-cartao vidro reflexo">
+            <div class="peca-foto"><img src="img/fran-cetim.webp" width="450" height="600" alt="Regata de cetim cor de caramelo com decote de renda e colares dourados"></div>
+            <div class="peca-info">
+              <span class="cat">Roupas</span>
+              <h3 class="confirmar" data-nota="Nome da peça e se ainda está disponível">Regata de cetim com renda</h3>
+              <p>Cetim caramelo com renda no decote. Vai do dia à noite.</p>
+              <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20a%20regata%20de%20cetim%20com%20renda.%20Tem%20no%20meu%20tamanho%3F" target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Pedir esta peça</a>
+            </div>
+          </div>
+        </article>
+        <article class="peca revela" data-cat="roupas">
+          <div class="peca-cartao vidro reflexo">
+            <div class="peca-foto"><img src="img/fran-conjunto.webp" width="450" height="600" alt="Conjunto estampado tomara que caia em tons de azul e rosa"></div>
+            <div class="peca-info">
+              <span class="cat confirmar" data-nota="Nos posts aparecem as placas FT Essencial e FT Move: são linhas da loja? Se forem, vale usar o nome aqui">Roupas · verão</span>
+              <h3 class="confirmar" data-nota="Nome da peça e se ainda está disponível">Conjunto estampado</h3>
+              <p>Top tomara que caia e calça fluida na mesma estampa.</p>
+              <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20o%20conjunto%20estampado.%20Tem%20no%20meu%20tamanho%3F" target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Pedir este conjunto</a>
+            </div>
+          </div>
+        </article>
+        <article class="peca revela" data-cat="acessorios">
+          <div class="peca-cartao vidro reflexo">
+            <div class="peca-foto"><img src="img/fran-bolsa.webp" width="450" height="600" alt="Bolsa de ombro com estampa geométrica marrom e alças com corrente dourada"></div>
+            <div class="peca-info">
+              <span class="cat">Bolsas</span>
+              <h3 class="confirmar" data-nota="Nome/marca da bolsa e se ainda está disponível">Bolsa estampada</h3>
+              <p>Bolsa de ombro com detalhes em corrente dourada.</p>
+              <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20a%20bolsa%20estampada.%20Ainda%20tem%3F" target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Pedir esta bolsa</a>
+            </div>
+          </div>
+        </article>
+        <article class="peca revela" data-cat="acessorios">
+          <div class="peca-cartao vidro reflexo">
+            <div class="peca-foto"><img src="img/fran-acessorios.webp" width="450" height="600" alt="Mãos com anéis e pulseiras douradas, brinco ear cuff e óculos de armação transparente"></div>
+            <div class="peca-info">
+              <span class="cat">Acessórios</span>
+              <h3 class="confirmar" data-nota="Confirmar se a loja vende os anéis, pulseiras, brincos e óculos da foto">Dourados para todo dia</h3>
+              <p>Anéis, pulseiras e brincos para fechar o look.</p>
+              <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20ver%20os%20acess%C3%B3rios%20dourados." target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Ver acessórios</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="nota-vitrine revela">As peças mudam toda semana. Tamanhos, cores e valores são passados no WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="secao" style="padding-top:0">
+    <div class="wrap">
+      <div class="datas vidro reflexo revela">
+        <div>
+          <span class="olho"><svg class="brilho"><use href="#estrela"/></svg>Natal e Réveillon</span>
+          <h2>Uma seleção de looks <em>só pra você</em></h2>
+          <p class="confirmar" data-nota="Confirmar se a loja monta seleções para as festas e se já chegaram as peças de fim de ano">Conte a ocasião e o seu estilo. A gente separa as opções e manda as fotos no WhatsApp.</p>
+        </div>
+        <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20ver%20looks%20para%20o%20Natal%20e%20o%20R%C3%A9veillon." target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Quero minha seleção</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="como-comprar" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho revela"><svg class="brilho"><use href="#estrela"/></svg>Como comprar</span>
+        <h2 class="revela">Do Instagram para o <em>seu armário</em></h2>
+      </div>
+      <div class="passos">
+        <div class="passo vidro revela"><div class="num">1</div><h3>Escolha</h3><p>Veja a vitrine ou os destaques do Instagram e separe o que gostou.</p></div>
+        <div class="passo vidro revela"><div class="num">2</div><h3>Chame no WhatsApp</h3><p>Fale com a Fran, a Ana ou a Jana. Elas confirmam o tamanho e ajudam a montar o look.</p></div>
+        <div class="passo vidro revela"><div class="num">3</div><h3>Prove ou receba</h3><p class="confirmar" data-nota="Confirmar se a loja faz entrega ou envio, para onde, e se separa peças para provar">Venha provar na loja, em Laguna, ou combine a entrega na conversa.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="atendimento" style="padding-top:0">
+    <div class="wrap equipe">
+      <div class="arco abre revela"><img src="img/fran-provador.webp" width="450" height="600" alt="Duas atendentes no provador da loja mostrando uma blusa estampada e um casaco xadrez" loading="lazy"></div>
+      <div>
+        <span class="olho revela"><svg class="brilho"><use href="#estrela"/></svg>Atendimento</span>
+        <h2 class="revela" style="margin-top:18px">Escolha <em>quem te atende</em></h2>
+        <p class="revela" style="margin-top:18px;color:var(--texto-2);font-size:18px">Atendimento personalizado de verdade: cada uma tem o próprio WhatsApp. Chame quem você já conhece ou quem estiver livre.</p>
+        <div class="pessoas">
+          <a class="pessoa vidro revela" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20ajuda%20para%20escolher%20um%20look." target="_blank" rel="noopener"><span><b>Fran Tavares</b><small>Dúvidas e vendas</small></span><span class="ir" aria-hidden="true"><svg><use href="#zap-ico"/></svg></span></a>
+          <a class="pessoa vidro revela" href="https://wa.me/5548988485308?text=Oi%20Ana%21%20Vim%20pela%20p%C3%A1gina%20da%20I%20am%20Fran%20Tavares%20e%20quero%20ajuda%20para%20escolher%20um%20look." target="_blank" rel="noopener"><span><b>Ana</b><small>Atendimento e vendas</small></span><span class="ir" aria-hidden="true"><svg><use href="#zap-ico"/></svg></span></a>
+          <a class="pessoa vidro revela" href="https://wa.me/5548974006593?text=Oi%20Jana%21%20Vim%20pela%20p%C3%A1gina%20da%20I%20am%20Fran%20Tavares%20e%20quero%20ajuda%20para%20escolher%20um%20look." target="_blank" rel="noopener"><span><b>Jana</b><small>Atendimento e vendas</small></span><span class="ir" aria-hidden="true"><svg><use href="#zap-ico"/></svg></span></a>
+        </div>
+        <p class="coloracao revela"><svg class="brilho" style="display:inline;vertical-align:-2px;margin-right:6px"><use href="#estrela"/></svg>A Fran também faz <strong>análise de coloração pessoal</strong>, para você descobrir as cores que mais combinam com você. <a href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20saber%20da%20an%C3%A1lise%20de%20colora%C3%A7%C3%A3o%20pessoal." target="_blank" rel="noopener">Perguntar sobre a coloração</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="loja" style="padding-top:0">
+    <div class="wrap loja">
+      <div class="loja-cartao vidro reflexo revela">
+        <span class="olho"><svg class="brilho"><use href="#estrela"/></svg>A loja</span>
+        <h2 style="margin-top:18px">Venha <em>provar</em> em Laguna</h2>
+        <address class="confirmar" data-nota="Endereço do Google (diagnóstico). Conferir com a Fran">Av. Getúlio Vargas, 198 · Magalhães<br>Laguna/SC</address>
+        <p style="color:var(--texto-2)">Provador, arara cheia e alguém para te ajudar a escolher. Pergunte o horário no WhatsApp antes de vir.</p>
+        <div class="nota confirmar" data-nota="Nota e número de avaliações do Google no dia do diagnóstico (25/11/2026)"><b>4,8</b><span>de nota no Google,<br>com 21 avaliações de clientes</span></div>
+        <div class="acoes">
+          <a class="btn btn-acento" href="https://maps.google.com/?q=I%20am%20Fran%20Tavares%2C%20Av.%20Get%C3%BAlio%20Vargas%2C%20198%2C%20Laguna%20SC" target="_blank" rel="noopener">Abrir no mapa<svg><use href="#seta"/></svg></a>
+          <a class="btn btn-vidro" href="https://www.instagram.com/iam.frantavaresfashion/" target="_blank" rel="noopener">Ver no Instagram</a>
+        </div>
+      </div>
+      <div class="arco abre revela"><img src="img/fran-loja.webp" width="450" height="600" alt="Interior da loja com laço dourado de veludo na parede e conjunto estampado" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final" style="padding-top:0">
+    <div class="wrap">
+      <div class="vidro reflexo revela">
+        <span class="olho"><svg class="brilho"><use href="#estrela"/></svg>Seu próximo look</span>
+        <h2>Bora <em>brilhar</em>?</h2>
+        <p>Mande uma mensagem dizendo a ocasião e o seu estilo. A gente responde com opções separadas pra você.</p>
+        <div class="acoes">
+          <a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20ajuda%20para%20escolher%20um%20look." target="_blank" rel="noopener"><svg><use href="#zap-ico"/></svg>Chamar no WhatsApp</a>
+          <a class="btn btn-vidro" href="#vitrine">Voltar para a vitrine</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div><strong>I am Fran Tavares</strong><br>Moda feminina · Laguna/SC<br><a href="https://www.instagram.com/iam.frantavaresfashion/" target="_blank" rel="noopener">@iam.frantavaresfashion</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5548999535479?text=Oi%20Fran%21%20Vim%20pela%20p%C3%A1gina%20da%20loja%20e%20quero%20ver%20os%20looks." target="_blank" rel="noopener" aria-label="Pedir no WhatsApp"><svg><use href="#zap-ico"/></svg>Pedir no WhatsApp</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temMouse = matchMedia('(hover: hover)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // revelar ao entrar na tela (inclui as molduras em arco que se abrem)
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela, .abre').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (el.classList.contains('peca') ? (i % 3) * 120 : (i % 4) * 70) + 'ms';
+    obs.observe(el);
+  });
+
+  // filtro da vitrine: sem JavaScript, tudo aparece
+  var botoes = $$('.filtros button');
+  botoes.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.filtro;
+      botoes.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      $$('#arara .peca').forEach(function (p) {
+        var mostra = f === 'todos' || p.dataset.cat === f;
+        p.hidden = !mostra;
+        if (mostra) p.classList.add('visivel');
+      });
+    });
+  });
+
+  // reflexo que segue o mouse
+  if (!calmo && temMouse) $$('.reflexo').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  // rolagem: topo sólido, WhatsApp flutuante e a foto do topo com profundidade
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), pedido = false;
+  var fichas = $$('.hero-foto .ficha');
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo || y > h) return;
+    fichas.forEach(function (f, i) { f.style.transform = 'translateY(' + (y * (i ? -0.08 : 0.06)).toFixed(1) + 'px)'; });
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>

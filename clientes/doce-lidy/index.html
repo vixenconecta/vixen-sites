@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Doce Lidy Confeitaria · bolos, doces e salgados em Brusque</title>
+<meta name="description" content="Cardápio da Doce Lidy: bolos decorados, bolo de pote, salgados fritos e kits de festa sob encomenda em Brusque e região. Peça pelo WhatsApp.">
+<meta name="theme-color" content="#FBF3E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%23C2366A'/%3E%3Ctext x='50' y='64' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23FBF3E8'%3EDL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@300;400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · catálogo digital feito pela Vixen Conecta para apresentar à Doce Lidy Confeitaria.
+  Fonte do conteúdo: Instagram @doce_lidy_confeitaria e a ficha do Google (diagnóstico de 01/12/2026).
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS · cores tiradas do logo (creme, papel kraft, fita rosa) ===== */
+:root{
+  --fundo:#FBF3E8; --marca:#F4E4D1; --marca-2:#EBCFB2;
+  --acento:#C2366A; --acento-2:#9E2453;
+  --texto:#3A2417; --texto-2:rgba(58,36,23,.80); --texto-3:rgba(58,36,23,.62);
+  --borda:rgba(255,255,255,.75); --linha:rgba(58,36,23,.12);
+  --display:"Young Serif", Georgia, serif;
+  --corpo:"Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --raio:26px; --max:1160px;
+  --sombra:0 30px 60px -30px rgba(90,50,30,.35), 0 12px 24px -18px rgba(90,50,30,.25);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;letter-spacing:-.01em}
+h1{font-size:clamp(42px,6.4vw,84px)}
+h2{font-size:clamp(32px,4.6vw,56px)}
+h3{font-size:clamp(21px,2vw,25px);line-height:1.15}
+h1 em,h2 em,h3 em{font-style:normal;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--acento-2)}
+section[id]{scroll-margin-top:90px}
+
+/* ===== 3. AMBIENTE ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 50% -10%,#fff8ef 0%,var(--fundo) 55%,var(--marca) 100%)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:62vmax;height:62vmax;right:-24vmax;top:-14vmax;background:radial-gradient(circle,rgba(194,54,106,.20),transparent 62%)}
+.aurora.a2{width:50vmax;height:50vmax;left:-22vmax;top:40vh;background:radial-gradient(circle,rgba(224,98,43,.16),transparent 62%)}
+
+/* ===== 4. KIT ===== */
+.vidro{position:relative;border-radius:var(--raio);border:1px solid var(--borda);background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);box-shadow:inset 0 1px 0 #fff,var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(255,250,244,.96)}}
+.reflexo{--mx:50%;--my:0%;overflow:hidden}
+.reflexo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(194,54,106,.10),transparent 45%);opacity:0;transition:opacity .35s}
+.reflexo:hover::before{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:99px;border:0;font-family:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:var(--acento);color:#fff;box-shadow:0 14px 28px -14px var(--acento)}
+.btn-acento:hover{transform:translateY(-2px);background:var(--acento-2)}
+.btn-vidro{background:rgba(255,255,255,.55);color:var(--texto);border:1px solid rgba(58,36,23,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-vidro:hover{background:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(80px,10vw,130px) 0}
+.cab{max-width:720px;margin-bottom:48px}
+.cab .olho{margin-bottom:16px}
+.cab p{margin-top:18px;color:var(--texto-2);font-size:18.5px}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 8px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s,box-shadow .35s}
+.topo.solido .barra{background:rgba(255,250,244,.72);border-color:var(--borda);box-shadow:var(--sombra);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-size:20px}
+.marca img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu a:not(.btn):hover{color:var(--acento)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:15px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+@media (max-width:380px){.marca span{display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--linha);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}
+.credito a{color:var(--acento)}
+
+/* ===== 6. SEÇÕES DA DOCE LIDY ===== */
+/* motivo: a renda recortada do logo (borda de papel rendado, como a de baixo do bolo) */
+.renda{display:block;width:100%;height:18px;color:var(--marca);background:
+  radial-gradient(circle at 12px -2px,transparent 12px,currentColor 12.5px) 0 0/24px 18px repeat-x}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center;width:100%}
+.hero h1{margin:18px 0 20px}
+.hero .sub{font-size:clamp(18px,1.6vw,20px);color:var(--texto-2);max-width:520px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.provas{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:15px;color:var(--texto-2)}
+.provas span{display:inline-flex;align-items:center;gap:8px}
+.provas b{color:var(--texto);font-weight:600}
+.estrela{color:#D98A1E}
+
+.prato{position:relative;width:min(100%,520px);aspect-ratio:1;margin:0 auto}
+.prato .doily{position:absolute;inset:0;width:100%;height:100%;color:#fff;filter:drop-shadow(0 30px 40px rgba(90,50,30,.22));will-change:transform}
+.prato .foto{position:absolute;inset:11%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 8px #fff,0 0 0 9px rgba(194,54,106,.25)}
+.prato .foto img{width:100%;height:100%;object-fit:cover}
+.ficha{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:18px;font-size:14.5px;font-weight:600;line-height:1.25;will-change:transform}
+.ficha i{font-style:normal;font-size:20px}
+.ficha small{display:block;font-weight:400;color:var(--texto-3);font-size:12.5px}
+.ficha.f1{left:-4%;top:12%}
+.ficha.f2{right:-6%;top:46%}
+.ficha.f3{left:4%;bottom:4%}
+@media (max-width:900px){
+  .hero{min-height:auto;padding:110px 0 50px}
+  .hero .wrap{grid-template-columns:1fr}
+  .prato{width:min(88%,420px)}
+  .ficha{font-size:13px;padding:10px 12px}
+  .ficha.f1{left:-6%}.ficha.f2{right:-8%}
+}
+
+/* faixa infinita */
+.faixa{position:relative;background:var(--acento);color:#fff;padding:16px 0;overflow:hidden}
+.faixa .trilho{display:flex;gap:38px;width:max-content;font-family:var(--display);font-size:clamp(20px,2.4vw,28px);white-space:nowrap}
+.faixa .trilho span::after{content:"✿";margin-left:38px;opacity:.65;font-size:.8em}
+html.js .faixa .trilho{animation:corre 38s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* natal */
+.natal{padding:clamp(56px,7vw,90px) 0 0}
+.natal .caixa{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px;padding:clamp(26px,4vw,44px)}
+.natal h2{font-size:clamp(28px,3.6vw,42px)}
+.natal p{color:var(--texto-2);margin-top:10px;max-width:560px}
+
+/* cardápio */
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.filtros button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid rgba(58,36,23,.18);background:rgba(255,255,255,.6);color:var(--texto);font:600 15px/1 var(--corpo);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.filtros button:hover{border-color:var(--acento)}
+.filtros button[aria-pressed="true"]{background:var(--texto);border-color:var(--texto);color:#fff}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.produto{display:flex;flex-direction:column;border-radius:var(--raio);background:rgba(255,255,255,.78);border:1px solid #fff;box-shadow:var(--sombra);overflow:hidden;transition:transform .3s}
+.produto:hover{transform:translateY(-4px)}
+.produto[hidden]{display:none}
+.produto .ft{position:relative;aspect-ratio:1;overflow:hidden;background:var(--marca)}
+.produto .ft img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.produto:hover .ft img{transform:scale(1.05)}
+.produto .ft .foto-aqui{aspect-ratio:auto;height:100%;min-height:0;border-radius:0;border:0}
+.produto .cat{position:absolute;left:12px;top:12px;padding:6px 11px;border-radius:99px;background:rgba(255,250,244,.9);font:500 11.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--acento-2)}
+.produto .tx{display:flex;flex-direction:column;gap:8px;padding:20px 20px 22px;flex:1}
+.produto p{color:var(--texto-2);font-size:15.5px;line-height:1.5;flex:1}
+.produto .btn{margin-top:10px;min-height:48px;font-size:15px;width:100%}
+.aviso-preco{margin-top:28px;color:var(--texto-3);font-size:15px}
+
+/* como pedir */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:p}
+.passo{padding:30px 26px}
+.passo h3::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--acento);color:#fff;font-family:var(--display);font-size:22px;margin-bottom:18px}
+.passo p{color:var(--texto-2);margin-top:10px}
+@media (max-width:800px){.passos{grid-template-columns:1fr}}
+
+/* galeria polaroid */
+.mural{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;padding:10px 0}
+.polaroid{background:#fff;padding:10px 10px 14px;border-radius:6px;box-shadow:var(--sombra);width:min(42vw,230px);transform:rotate(var(--r,0deg));transition:transform .4s}
+.polaroid:hover{transform:rotate(0) scale(1.04)}
+.polaroid img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.polaroid figcaption{font-family:var(--display);text-align:center;margin-top:10px;font-size:16px;color:var(--texto-2)}
+
+/* onde estamos */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.onde .vidro{padding:clamp(26px,4vw,40px)}
+.onde h3{margin-bottom:12px}
+.onde p{color:var(--texto-2)}
+.onde .btn{margin-top:22px}
+.nota-google{display:flex;align-items:baseline;gap:12px;margin:6px 0 4px}
+.nota-google strong{font-family:var(--display);font-size:56px;font-weight:400;line-height:1;color:var(--texto)}
+@media (max-width:800px){.onde{grid-template-columns:1fr}}
+
+/* final */
+.final{text-align:center}
+.final .caixa{padding:clamp(40px,7vw,80px) clamp(20px,5vw,60px);max-width:860px;margin:0 auto}
+.final .logo-final{width:110px;height:110px;border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 6px #fff,var(--sombra)}
+.final p{color:var(--texto-2);margin:16px auto 30px;max-width:520px;font-size:18.5px}
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed rgba(58,36,23,.25);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#fff;color:var(--acento-2);border:1px dashed var(--acento);font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio"><img src="img/doce-lidy-logo.webp" alt="" width="46" height="46"><span>Doce Lidy</span></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#como-pedir">Como pedir</a>
+      <a href="#onde">Onde estamos</a>
+      <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Fazer pedido</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div class="revela">
+        <span class="olho">Confeitaria em Brusque · SC</span>
+        <h1>Bolos, doces e salgados feitos com <em>carinho</em></h1>
+        <p class="sub">Encomendas para festas e momentos especiais. Entrega rápida em Brusque e região.</p>
+        <div class="acoes">
+          <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Fazer meu pedido</a>
+          <a class="btn btn-vidro" href="#cardapio">Ver o cardápio</a>
+        </div>
+        <div class="provas">
+          <span class="confirmar" data-nota="Nota e número de avaliações da ficha do Google em 01/12/2026. Conferir antes de publicar."><b class="estrela" aria-hidden="true">★★★★★</b> <b>5,0</b> no Google · 22 avaliações</span>
+          <span class="confirmar" data-nota="Horário da ficha do Google: até 23h, e 23h30 na sexta e no sábado. Confirmar com a Lidy.">Aberto até <b>23h</b></span>
+        </div>
+      </div>
+
+      <div class="prato revela" id="prato">
+        <svg class="doily" id="doily" viewBox="0 0 200 200" aria-hidden="true"><g fill="currentColor"><circle cx="190.00" cy="100.00" r="10.5"/><circle cx="188.03" cy="118.71" r="10.5"/><circle cx="182.22" cy="136.61" r="10.5"/><circle cx="172.81" cy="152.90" r="10.5"/><circle cx="160.22" cy="166.88" r="10.5"/><circle cx="145.00" cy="177.94" r="10.5"/><circle cx="127.81" cy="185.60" r="10.5"/><circle cx="109.41" cy="189.51" r="10.5"/><circle cx="90.59" cy="189.51" r="10.5"/><circle cx="72.19" cy="185.60" r="10.5"/><circle cx="55.00" cy="177.94" r="10.5"/><circle cx="39.78" cy="166.88" r="10.5"/><circle cx="27.19" cy="152.90" r="10.5"/><circle cx="17.78" cy="136.61" r="10.5"/><circle cx="11.97" cy="118.71" r="10.5"/><circle cx="10.00" cy="100.00" r="10.5"/><circle cx="11.97" cy="81.29" r="10.5"/><circle cx="17.78" cy="63.39" r="10.5"/><circle cx="27.19" cy="47.10" r="10.5"/><circle cx="39.78" cy="33.12" r="10.5"/><circle cx="55.00" cy="22.06" r="10.5"/><circle cx="72.19" cy="14.40" r="10.5"/><circle cx="90.59" cy="10.49" r="10.5"/><circle cx="109.41" cy="10.49" r="10.5"/><circle cx="127.81" cy="14.40" r="10.5"/><circle cx="145.00" cy="22.06" r="10.5"/><circle cx="160.22" cy="33.12" r="10.5"/><circle cx="172.81" cy="47.10" r="10.5"/><circle cx="182.22" cy="63.39" r="10.5"/><circle cx="188.03" cy="81.29" r="10.5"/><circle cx="100" cy="100" r="90"/></g><g fill="#EBCFB2" opacity=".7"><circle cx="191.50" cy="109.62" r="2.2"/><circle cx="187.50" cy="128.43" r="2.2"/><circle cx="179.67" cy="146.00" r="2.2"/><circle cx="168.37" cy="161.56" r="2.2"/><circle cx="154.08" cy="174.43" r="2.2"/><circle cx="137.42" cy="184.05" r="2.2"/><circle cx="119.13" cy="189.99" r="2.2"/><circle cx="100.00" cy="192.00" r="2.2"/><circle cx="80.87" cy="189.99" r="2.2"/><circle cx="62.58" cy="184.05" r="2.2"/><circle cx="45.92" cy="174.43" r="2.2"/><circle cx="31.63" cy="161.56" r="2.2"/><circle cx="20.33" cy="146.00" r="2.2"/><circle cx="12.50" cy="128.43" r="2.2"/><circle cx="8.50" cy="109.62" r="2.2"/><circle cx="8.50" cy="90.38" r="2.2"/><circle cx="12.50" cy="71.57" r="2.2"/><circle cx="20.33" cy="54.00" r="2.2"/><circle cx="31.63" cy="38.44" r="2.2"/><circle cx="45.92" cy="25.57" r="2.2"/><circle cx="62.58" cy="15.95" r="2.2"/><circle cx="80.87" cy="10.01" r="2.2"/><circle cx="100.00" cy="8.00" r="2.2"/><circle cx="119.13" cy="10.01" r="2.2"/><circle cx="137.42" cy="15.95" r="2.2"/><circle cx="154.08" cy="25.57" r="2.2"/><circle cx="168.37" cy="38.44" r="2.2"/><circle cx="179.67" cy="54.00" r="2.2"/><circle cx="187.50" cy="71.57" r="2.2"/><circle cx="191.50" cy="90.38" r="2.2"/><circle cx="184.00" cy="100.00" r="1.6"/><circle cx="182.16" cy="117.46" r="1.6"/><circle cx="176.74" cy="134.17" r="1.6"/><circle cx="167.96" cy="149.37" r="1.6"/><circle cx="156.21" cy="162.42" r="1.6"/><circle cx="142.00" cy="172.75" r="1.6"/><circle cx="125.96" cy="179.89" r="1.6"/><circle cx="108.78" cy="183.54" r="1.6"/><circle cx="91.22" cy="183.54" r="1.6"/><circle cx="74.04" cy="179.89" r="1.6"/><circle cx="58.00" cy="172.75" r="1.6"/><circle cx="43.79" cy="162.42" r="1.6"/><circle cx="32.04" cy="149.37" r="1.6"/><circle cx="23.26" cy="134.17" r="1.6"/><circle cx="17.84" cy="117.46" r="1.6"/><circle cx="16.00" cy="100.00" r="1.6"/><circle cx="17.84" cy="82.54" r="1.6"/><circle cx="23.26" cy="65.83" r="1.6"/><circle cx="32.04" cy="50.63" r="1.6"/><circle cx="43.79" cy="37.58" r="1.6"/><circle cx="58.00" cy="27.25" r="1.6"/><circle cx="74.04" cy="20.11" r="1.6"/><circle cx="91.22" cy="16.46" r="1.6"/><circle cx="108.78" cy="16.46" r="1.6"/><circle cx="125.96" cy="20.11" r="1.6"/><circle cx="142.00" cy="27.25" r="1.6"/><circle cx="156.21" cy="37.58" r="1.6"/><circle cx="167.96" cy="50.63" r="1.6"/><circle cx="176.74" cy="65.83" r="1.6"/><circle cx="182.16" cy="82.54" r="1.6"/></g><circle cx="100" cy="100" r="80" fill="none" stroke="#EBCFB2" stroke-width=".8" stroke-dasharray="2 3"/></svg>
+        <div class="foto"><img src="img/doce-lidy-salgados-e-bolo.webp" alt="Bandeja de salgados fritos ao lado de um bolo rosa com chantilly" width="600" height="600"></div>
+        <div class="ficha vidro f1" data-prof="0.6"><i aria-hidden="true">🍰</i><span>Bolos decorados<small>do seu jeito</small></span></div>
+        <div class="ficha vidro f2 confirmar" data-prof="-0.5" data-nota="O diagnóstico diz que os salgados são fritos na hora. Confirmar."><i aria-hidden="true">🥟</i><span>Salgados<small>fritos na hora</small></span></div>
+        <div class="ficha vidro f3" data-prof="0.4"><i aria-hidden="true">🎉</i><span>Kits de festa<small>bolo, doces e salgados</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true">
+    <div class="trilho">
+      <span>Bolos decorados</span><span>Bolo de pote</span><span>Salgados fritos</span><span>Docinhos</span><span>Kits de festa</span><span>Bolos caseiros</span>
+      <span>Bolos decorados</span><span>Bolo de pote</span><span>Salgados fritos</span><span>Docinhos</span><span>Kits de festa</span><span>Bolos caseiros</span>
+    </div>
+  </div>
+
+  <section class="natal" aria-labelledby="t-natal">
+    <div class="wrap">
+      <div class="caixa vidro reflexo revela">
+        <div>
+          <span class="olho">Fim de ano</span>
+          <h2 id="t-natal" class="confirmar" data-nota="Confirmar se a Lidy está aceitando encomendas de Natal e Ano Novo e até quando.">Encomendas de <em>Natal</em> e Ano Novo</h2>
+          <p>Bolo para a ceia, salgados para a confraternização, doces para presentear. Garanta a sua data com antecedência.</p>
+        </div>
+        <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20encomendar%20para%20o%20Natal." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Reservar minha data</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Cardápio</span>
+        <h2 id="t-cardapio">Escolha, chame e a Lidy <em>prepara</em></h2>
+        <p>Cada item tem o próprio botão: a mensagem já chega no WhatsApp com o que você quer.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar o cardápio" id="filtros" hidden>
+        <button type="button" data-f="todos" aria-pressed="true">Tudo</button>
+        <button type="button" data-f="bolos" aria-pressed="false">Bolos decorados</button>
+        <button type="button" data-f="caseiros" aria-pressed="false">Caseiros e pote</button>
+        <button type="button" data-f="salgados" aria-pressed="false">Salgados</button>
+        <button type="button" data-f="festa" aria-pressed="false">Festa</button>
+      </div>
+
+      <div class="grade" id="grade">
+        <article class="produto revela" data-cat="bolos">
+          <div class="ft"><img src="img/doce-lidy-bolo-girassol.webp" alt="Bolo branco visto de cima com rosas cor-de-rosa e um girassol de chantilly" width="337" height="337"><span class="cat">Bolos</span></div>
+          <div class="tx">
+            <h3>Bolo com flores</h3>
+            <p>Rosas e girassol feitos no bico, em chantilly. As cores combinam com a sua festa.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20o%20bolo%20decorado%20com%20flores." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="produto revela" data-cat="bolos">
+          <div class="ft"><img src="img/doce-lidy-bolo-raposa.webp" alt="Bolo em formato de rosto de raposa, com cobertura laranja e flores brancas" width="500" height="500"><span class="cat">Temáticos</span></div>
+          <div class="tx">
+            <h3>Bolo temático infantil</h3>
+            <p>Do bichinho preferido ao tema da festa: você conta a ideia e o bolo sai do jeito que a criança sonhou.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20tem%C3%A1tico%20infantil." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="produto revela" data-cat="bolos">
+          <div class="ft"><img src="img/doce-lidy-bolo-40.webp" alt="Bolo branco com detalhes dourados, borboletas e um sapato de salto no topo" width="600" height="600"><span class="cat">Aniversário</span></div>
+          <div class="tx">
+            <h3>Bolo com topo personalizado</h3>
+            <p>Para aniversário de adulto: acabamento delicado, detalhes dourados e topo com o nome ou a idade.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20com%20topo%20personalizado." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="produto revela" data-cat="bolos">
+          <div class="ft"><img src="img/doce-lidy-bolo-futebol.webp" alt="Bolo branco e azul decorado com bolas de futebol" width="337" height="298" loading="lazy"><span class="cat">Temáticos</span></div>
+          <div class="tx">
+            <h3>Bolo de futebol</h3>
+            <p>Nas cores do time, com bolas e chuteiras. Faz sucesso com a criançada e com os adultos também.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20tem%C3%A1tico%20de%20futebol." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="produto revela" data-cat="caseiros">
+          <div class="ft"><div class="foto-aqui" role="img" aria-label="Foto do bolo de pote da Doce Lidy">foto aqui</div><span class="cat">Pote</span></div>
+          <div class="tx">
+            <h3>Bolo de pote</h3>
+            <p class="confirmar" data-nota="Confirmar sabores e se tem pronta-entrega (destaque 'pote' do Instagram).">Camadas de bolo e recheio no potinho, para a sobremesa ou para presentear. Pergunte os sabores do dia.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20o%20bolo%20de%20pote." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="produto revela" data-cat="caseiros">
+          <div class="ft"><div class="foto-aqui" role="img" aria-label="Foto do bolo colonial caseiro da Doce Lidy">foto aqui</div><span class="cat">Caseiros</span></div>
+          <div class="tx">
+            <h3>Bolo colonial caseiro</h3>
+            <p class="confirmar" data-nota="Bolo colonial aparece nas novidades da ficha do Google (22/10). Confirmar se continua no cardápio e quais outros caseiros tem.">Bolo simples, do jeito de casa, para o café da tarde.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20o%20bolo%20colonial%20caseiro." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="produto revela" data-cat="salgados">
+          <div class="ft"><img src="img/doce-lidy-salgados.webp" alt="Bandeja de salgadinhos fritos e dourados" width="330" height="330" loading="lazy"><span class="cat">Salgados</span></div>
+          <div class="tx">
+            <h3>Salgados fritos</h3>
+            <p class="confirmar" data-nota="Confirmar a lista de salgados e se vende por cento.">Sequinhos e dourados, do jeito que festa pede. Pergunte os sabores e as quantidades.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20os%20salgados%20fritos." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="produto revela" data-cat="festa">
+          <div class="ft"><img src="img/doce-lidy-kit-festa.webp" alt="Mesa de festa com bolo de melancia, bandeja de salgados e bandeja de docinhos coloridos" width="600" height="600" loading="lazy"><span class="cat">Festa</span></div>
+          <div class="tx">
+            <h3>Kit festa</h3>
+            <p class="confirmar" data-nota="Confirmar se monta kit (bolo + salgados + doces) e para quantas pessoas.">Bolo, salgados e docinhos combinando com o tema. Você diz quantas pessoas e a Lidy monta.</p>
+            <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20kit%20festa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir no WhatsApp</a>
+          </div>
+        </article>
+      </div>
+      <p class="aviso-preco revela">Valores, sabores e datas disponíveis são passados no WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="secao" id="como-pedir" aria-labelledby="t-pedir" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Como pedir</span>
+        <h2 id="t-pedir">Três passos até a sua <em>mesa</em></h2>
+      </div>
+      <div class="passos">
+        <div class="passo vidro reflexo revela"><h3>Escolha no cardápio</h3><p>Veja as fotos e toque no botão do que você quer.</p></div>
+        <div class="passo vidro reflexo revela"><h3>Conte a data e a ideia</h3><p>No WhatsApp, diga o dia, o tema e para quantas pessoas. A Lidy passa o valor.</p></div>
+        <div class="passo vidro reflexo revela"><h3>Retire ou receba</h3><p class="confirmar" data-nota="Confirmar se tem retirada no local e como funciona a entrega (bairros, taxa).">Retirada no Azambuja ou entrega rápida em Brusque e região.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-mural" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="olho">Saiu da cozinha da Lidy</span>
+        <h2 id="t-mural">Cada festa, um bolo <em>diferente</em></h2>
+      </div>
+      <div class="mural revela">
+        <figure class="polaroid" style="--r:-4deg"><img src="img/doce-lidy-bolo-raposa.webp" alt="Bolo de raposinha" loading="lazy" width="500" height="500"><figcaption>raposinha</figcaption></figure>
+        <figure class="polaroid" style="--r:3deg"><img src="img/doce-lidy-kit-festa.webp" alt="Mesa de festa com tema de melancia" loading="lazy" width="600" height="600"><figcaption>festa da melancia</figcaption></figure>
+        <figure class="polaroid" style="--r:-2deg"><img src="img/doce-lidy-bolo-girassol.webp" alt="Bolo de flores" loading="lazy" width="337" height="337"><figcaption>rosas e girassol</figcaption></figure>
+        <figure class="polaroid" style="--r:4deg"><img src="img/doce-lidy-bolo-40.webp" alt="Bolo de aniversário com sapato dourado" loading="lazy" width="600" height="600"><figcaption>de repente 40</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="onde" aria-labelledby="t-onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Onde estamos</span>
+        <h2 id="t-onde">Aqui no <em>Azambuja</em>, em Brusque</h2>
+      </div>
+      <div class="onde">
+        <div class="vidro reflexo revela">
+          <h3>Endereço e horário</h3>
+          <p class="confirmar" data-nota="Bairro e horário vêm da ficha do Google. Confirmar o endereço completo e se atende no local.">Bairro Azambuja, Brusque/SC.<br>Aberto até 23h; sexta e sábado até 23h30.</p>
+          <a class="btn btn-vidro" href="https://maps.google.com/?q=Doce+Lidy+Confeitaria+Brusque" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+        <div class="vidro reflexo revela">
+          <h3>Quem já provou</h3>
+          <div class="nota-google confirmar" data-nota="Nota e número de avaliações em 01/12/2026. Atualizar antes de publicar."><strong>5,0</strong><span><b class="estrela" aria-hidden="true">★★★★★</b><br>22 avaliações no Google</span></div>
+          <p>Leia o que os clientes contam sobre os bolos e os salgados.</p>
+          <a class="btn btn-vidro" href="https://maps.google.com/?q=Doce+Lidy+Confeitaria+Brusque" target="_blank" rel="noopener">Ver avaliações</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <span class="renda" aria-hidden="true"></span>
+  <section class="secao final" id="final" style="background:var(--marca)">
+    <div class="wrap">
+      <div class="caixa vidro revela">
+        <img class="logo-final" src="img/doce-lidy-logo.webp" alt="Logo da Doce Lidy Confeitaria" width="110" height="110" loading="lazy">
+        <h2>Tem festa chegando? <em>Chama a Lidy</em></h2>
+        <p>Conta a data e a ideia. Ela responde com sabores e valores.</p>
+        <a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Fazer meu pedido no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape" style="background:var(--marca)">
+  <div class="wrap">
+    <div>Doce Lidy Confeitaria · Brusque/SC<br><a href="https://www.instagram.com/doce_lidy_confeitaria/" target="_blank" rel="noopener">@doce_lidy_confeitaria</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5547988568358?text=Oi%20Lidy%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener" aria-label="Fazer pedido no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Pedir</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temMouse = matchMedia('(hover: hover)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // filtro do cardápio (sem JavaScript, tudo aparece e os botões ficam escondidos)
+  var filtros = $('#filtros');
+  if (filtros) {
+    filtros.hidden = false;
+    var botoes = $$('#filtros button'), produtos = $$('#grade .produto');
+    botoes.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.dataset.f;
+        botoes.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        produtos.forEach(function (p) {
+          p.hidden = !(f === 'todos' || p.dataset.cat === f);
+          if (!p.hidden) p.classList.add('visivel');
+        });
+      });
+    });
+  }
+
+  // revelar ao entrar na tela
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  // reflexo que segue o mouse
+  if (!calmo && temMouse) $$('.reflexo').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  // efeito principal: a renda do prato gira com a rolagem e as fichas flutuam com o mouse
+  var doily = $('#doily'), fichas = $$('.ficha'), mx = 0, my = 0;
+  if (!calmo && temMouse) addEventListener('pointermove', function (e) {
+    mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; agendar();
+  }, { passive: true });
+
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo) return;
+    if (y < h * 1.5) {
+      doily.style.transform = 'rotate(' + (y * 0.12) + 'deg)';
+      fichas.forEach(function (f) {
+        var p = parseFloat(f.dataset.prof) || 0;
+        f.style.transform = 'translate3d(' + (mx * 26 * p) + 'px,' + (my * 26 * p - y * 0.08 * p) + 'px,0)';
+      });
+    }
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>

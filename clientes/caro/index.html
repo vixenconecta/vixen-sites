@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>CARÔ · Moda praia e fitness em Tubarão</title>
+<meta name="description" content="Biquínis e roupas fitness de produção própria desde 2017. Monte o seu biquíni e faça o pedido pelo WhatsApp.">
+<meta name="theme-color" content="#fbf8f3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%231d6b67'/%3E%3Ctext x='50' y='69' font-family='Didot,Georgia,serif' font-size='56' text-anchor='middle' fill='%23fbf8f3'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=Jost:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · catálogo de apresentação feito pela Vixen Conecta para a reunião com a CARÔ.
+  Fonte do conteúdo: prints do Instagram @caropraiaefitness e o diagnóstico do lead no Super Admin.
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS ===== */
+:root{
+  --fundo:#fbf8f3; --marca:#e7f4f2; --marca-2:#bfe3df;
+  --acento:#1d6b67; --acento-2:#9fd8d4; --areia:#f1e7d8;
+  --texto:#1b2423; --texto-2:rgba(27,36,35,.78); --texto-3:rgba(27,36,35,.6);
+  --borda:rgba(29,107,103,.16);
+  --display:"Bodoni Moda", Georgia, serif;
+  --corpo:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --raio:28px; --max:1180px;
+  --sombra:0 30px 60px -30px rgba(29,70,66,.35), 0 12px 24px -18px rgba(29,70,66,.25);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17.5px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,28px)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h1{font-size:clamp(46px,7.4vw,98px)}
+h2{font-size:clamp(34px,5vw,60px)}
+h3{font-size:clamp(22px,2.2vw,28px);line-height:1.15}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.olho::before{content:"";width:16px;height:9px;background:currentColor;clip-path:polygon(0 100%,50% 0,100% 100%,82% 100%,50% 36%,18% 100%)}
+section[id]{scroll-margin-top:90px}
+
+/* ===== 3. AMBIENTE ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#fdfbf7,var(--fundo) 40%,#f7f0e6)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:62vmax;height:62vmax;right:-24vmax;top:-18vmax;background:radial-gradient(circle,rgba(159,216,212,.55),transparent 62%)}
+.aurora.a2{width:50vmax;height:50vmax;left:-22vmax;top:45vh;background:radial-gradient(circle,rgba(241,214,190,.55),transparent 62%)}
+.aurora.a3{width:40vmax;height:40vmax;right:-10vmax;bottom:-16vmax;background:radial-gradient(circle,rgba(159,216,212,.4),transparent 62%)}
+
+/* ===== 4. KIT ===== */
+.vidro{position:relative;border-radius:var(--raio);border:1px solid rgba(255,255,255,.75);background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);box-shadow:inset 0 1px 0 #fff,var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(255,255,255,.94)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;border:0;font-family:inherit;font-weight:500;font-size:16px;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:var(--acento);color:#fff;box-shadow:0 14px 30px -14px var(--acento)}
+.btn-acento:hover{transform:translateY(-2px);background:#175a57}
+.btn-vidro{background:rgba(255,255,255,.6);color:var(--texto);border:1px solid var(--borda);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-vidro:hover{background:#fff}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible,.opcao input:focus-visible+span{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(80px,11vw,140px) 0}
+.cab{max-width:720px;margin-bottom:48px}
+.cab .olho{margin-bottom:18px}
+.cab p{margin-top:18px;color:var(--texto-2);font-size:18.5px}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s,box-shadow .35s}
+.topo.solido .barra{background:rgba(251,248,243,.72);border-color:var(--borda);box-shadow:0 10px 30px -20px rgba(29,70,66,.4);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.marca{text-decoration:none;font-family:var(--corpo);font-weight:300;font-size:25px;letter-spacing:.2em;color:var(--acento)}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu a:not(.btn):hover{color:var(--acento)}
+.menu .btn{min-height:48px;padding:0 20px;font-size:15px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}
+.credito a{color:var(--acento)}
+
+/* ===== 6. SEÇÕES DA CARÔ ===== */
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;width:100%}
+.hero h1 em,.final h2 em{white-space:nowrap}
+.hero p.sub{margin-top:24px;max-width:500px;font-size:19.5px;color:var(--texto-2)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.prova{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14.5px;color:var(--texto-3)}
+.prova span{display:inline-flex;align-items:center;gap:8px}
+.prova span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acento-2)}
+.colagem{position:relative;height:min(620px,70vh);min-height:440px}
+.colagem figure{position:absolute;border-radius:24px;overflow:hidden;border:6px solid #fff;box-shadow:var(--sombra);will-change:transform}
+.colagem img{width:100%;height:100%;object-fit:cover}
+.colagem .f1{width:56%;aspect-ratio:216/295;left:4%;top:4%;--r:-4deg;transform:rotate(var(--r))}
+.colagem .f2{width:52%;aspect-ratio:216/250;right:2%;top:34%;--r:5deg;transform:rotate(var(--r))}
+.selo{position:absolute;left:0;bottom:2%;padding:16px 20px;border-radius:22px;max-width:230px;font-size:14.5px;line-height:1.4}
+.selo b{display:block;font-family:var(--display);font-weight:500;font-size:22px;color:var(--acento)}
+.circunflexo{position:absolute;right:6%;top:-2%;width:120px;color:var(--acento-2);opacity:.9}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .colagem{height:auto;min-height:0;aspect-ratio:1/1.02;max-width:520px;width:100%;margin:10px auto 0}
+}
+
+/* faixa */
+.faixa{border-block:1px solid var(--borda);background:rgba(255,255,255,.5);overflow:hidden;padding:18px 0}
+.faixa .trilho{display:flex;gap:44px;width:max-content;animation:corre 38s linear infinite;font-family:var(--display);font-style:italic;font-size:clamp(20px,2.4vw,28px);color:var(--acento);white-space:nowrap}
+.faixa .trilho span{display:inline-flex;align-items:center;gap:44px}
+.faixa .trilho span::after{content:"Ô";font-style:normal;font-family:var(--corpo);font-weight:300;font-size:.8em;color:var(--acento-2)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* vitrine */
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filtros button{min-height:48px;padding:0 22px;border-radius:99px;border:1px solid var(--borda);background:rgba(255,255,255,.6);font:500 15px/1 var(--corpo);color:var(--texto-2);cursor:pointer;transition:background .25s,color .25s}
+.filtros button[aria-pressed="true"]{background:var(--acento);border-color:var(--acento);color:#fff}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media (max-width:1000px){.grade{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.grade{grid-template-columns:1fr}}
+.produto{display:flex;flex-direction:column;border-radius:var(--raio);background:#fff;border:1px solid var(--borda);overflow:hidden;box-shadow:var(--sombra);transition:transform .35s}
+.produto:hover{transform:translateY(-4px)}
+.produto .foto{aspect-ratio:4/5;overflow:hidden;background:var(--marca)}
+.produto .foto img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.produto:hover .foto img{transform:scale(1.04)}
+.produto .info{display:flex;flex-direction:column;gap:8px;padding:20px 20px 22px;flex:1}
+.produto .cat{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.produto p{font-size:15.5px;color:var(--texto-2);flex:1}
+.produto .btn{margin-top:8px;min-height:48px;font-size:15px;width:100%}
+.produto.mais{background:var(--acento);color:#fff;border-color:transparent}
+.produto.mais .cat,.produto.mais p{color:rgba(255,255,255,.86)}
+.produto.mais h3 em{color:var(--acento-2)}
+.produto.mais .btn{background:#fff;color:var(--acento)}
+.nota-vitrine{margin-top:22px;font-size:15px;color:var(--texto-3)}
+
+/* monte o seu */
+.monte{background:linear-gradient(180deg,transparent,rgba(191,227,223,.35) 20%,rgba(191,227,223,.35) 80%,transparent)}
+.monte .caixa{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+@media (max-width:900px){.monte .caixa{grid-template-columns:1fr}}
+.passos{padding:clamp(22px,3.4vw,36px);display:grid;gap:28px}
+.passo legend{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;font-family:var(--display);font-size:22px}
+.passo legend span{font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--acento)}
+fieldset{border:0;min-width:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:10px}
+.opcao{position:relative;cursor:pointer}
+.opcao input{position:absolute;opacity:0;width:1px;height:1px}
+.opcao span{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:99px;border:1px solid var(--borda);background:#fff;font-size:15.5px;transition:background .2s,color .2s,border-color .2s}
+.opcao input:checked+span{background:var(--acento);color:#fff;border-color:var(--acento)}
+.opcoes.tam .opcao span{min-width:56px;justify-content:center;padding:0 14px}
+.resumo{position:sticky;top:96px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:18px;text-align:center}
+.boneco{width:100%;max-width:260px;margin:0 auto;aspect-ratio:1/1.05}
+.boneco .peca{fill:var(--acento);transition:opacity .45s,transform .55s cubic-bezier(.2,.8,.2,1);transform-box:fill-box;transform-origin:center}
+.boneco .peca.off{opacity:0;transform:translateY(-14px) scale(.92)}
+.boneco .peca.baixo.off{transform:translateY(14px) scale(.92)}
+.boneco .peca.vaga{fill:none;stroke:var(--acento);stroke-width:2;stroke-dasharray:6 6}
+.boneco .corpo{fill:var(--areia)}
+.resumo .linha{font-size:16px;color:var(--texto-2)}
+.resumo .linha b{color:var(--texto);font-weight:600}
+.resumo .btn{width:100%}
+.resumo small{font-size:13.5px;color:var(--texto-3)}
+
+/* diferenciais */
+.feito .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+@media (max-width:860px){.feito .wrap{grid-template-columns:1fr}}
+.feito figure{border-radius:var(--raio);overflow:hidden;border:6px solid #fff;box-shadow:var(--sombra);max-width:440px;transform:rotate(-2deg)}
+.feito figure img{width:100%;aspect-ratio:216/297;object-fit:cover}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+@media (max-width:520px){.lista{grid-template-columns:1fr}}
+.lista li{list-style:none;padding:20px;border-radius:22px}
+.lista b{display:block;font-family:var(--display);font-weight:500;font-size:21px;margin-bottom:4px}
+.lista span{font-size:15.5px;color:var(--texto-2)}
+
+/* loja */
+.loja .cartao{display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+@media (max-width:860px){.loja .cartao{grid-template-columns:1fr}}
+.loja .cartao img{width:100%;height:100%;min-height:260px;object-fit:cover}
+.loja .texto{padding:clamp(26px,4vw,52px);display:flex;flex-direction:column;gap:16px}
+.loja .end{font-size:19px}
+.loja .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+
+/* vip + final */
+.vip{padding:clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;margin-top:28px}
+.vip p{max-width:560px;color:var(--texto-2)}
+.final{text-align:center}
+.final h2{font-size:clamp(40px,6.4vw,84px)}
+.final p{margin:20px auto 34px;max-width:520px;color:var(--texto-2);font-size:19px}
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed var(--borda);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed #c2410c;outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#1b2423;color:#fff;border:1px dashed #f0a070;font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+  .faixa .trilho{flex-wrap:wrap;width:auto;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio" aria-label="CARÔ, início">CARÔ</a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#vitrine">Peças</a>
+      <a href="#monte">Monte o seu biquíni</a>
+      <a href="#feito">Produção própria</a>
+      <a href="#loja">Loja</a>
+      <a class="btn btn-acento" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20ver%20as%20pe%C3%A7as." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="olho revela">Moda praia e fitness · Tubarão | SC</span>
+        <h1 class="revela" style="margin-top:20px">Liberdade de ser <em>quem você é</em></h1>
+        <p class="sub revela">Peças que duram e valorizam o seu corpo, com produção própria desde 2017. Escolha aqui e finalize o pedido direto no WhatsApp.</p>
+        <div class="acoes revela">
+          <a class="btn btn-acento" href="#vitrine">Ver as peças</a>
+          <a class="btn btn-vidro" href="#monte">Montar meu biquíni</a>
+        </div>
+        <div class="prova revela">
+          <span>Produção própria desde 2017</span>
+          <span>Loja no Centro de Tubarão</span>
+          <span class="confirmar" data-nota="Confirmar se envia para todo o Brasil (veio do diagnóstico) e como é o frete.">Enviamos para todo o Brasil</span>
+        </div>
+      </div>
+      <div class="colagem revela" aria-label="Fotos de clientes usando as peças da CARÔ">
+        <svg class="circunflexo" viewBox="0 0 120 60" aria-hidden="true"><path d="M6 54 60 8l54 46" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <figure class="f1" data-prof="0.05"><img src="img/caro-branco.webp" alt="Mulher de biquíni branco, encostada numa parede branca, segurando um coco" width="216" height="295"></figure>
+        <figure class="f2" data-prof="-0.06"><img src="img/caro-turquesa.webp" alt="Mulher de chapéu de palha e top faixa turquesa" width="216" height="250"></figure>
+        <div class="selo vidro"><b>Monte o seu</b>Você escolhe o top, a calcinha e o tamanho de cada um.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true">
+    <div class="trilho">
+      <span>Moda praia</span><span>Fitness</span><span>Monte o seu biquíni</span><span>Produção própria</span><span>Desde 2017</span><span>Tubarão | SC</span>
+      <span>Moda praia</span><span>Fitness</span><span>Monte o seu biquíni</span><span>Produção própria</span><span>Desde 2017</span><span>Tubarão | SC</span>
+    </div>
+  </div>
+
+  <section class="secao" id="vitrine">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Catálogo</span>
+        <h2>Sua próxima peça <em>está aqui</em></h2>
+        <p>Algumas das peças da coleção. Toque em uma delas e a mensagem já chega no WhatsApp da loja com o nome da peça.</p>
+      </div>
+      <div class="filtros revela" role="group" aria-label="Filtrar peças">
+        <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filtro="praia" aria-pressed="false">Moda praia</button>
+        <button type="button" data-filtro="fitness" aria-pressed="false">Fitness</button>
+      </div>
+      <div class="grade">
+        <article class="produto revela" data-cat="praia">
+          <div class="foto"><img src="img/caro-branco.webp" alt="Biquíni branco com top triângulo" width="216" height="295"></div>
+          <div class="info">
+            <span class="cat">Moda praia</span>
+            <h3 class="confirmar" data-nota="Nome da peça como a loja chama.">Biquíni branco</h3>
+            <p class="confirmar" data-nota="Confirmar modelos do top e da calcinha.">Top triângulo e calcinha. Nas peças brancas, o forro é duplo.</p>
+            <a class="btn btn-acento" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20o%20biqu%C3%ADni%20branco." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+          </div>
+        </article>
+        <article class="produto revela" data-cat="praia">
+          <div class="foto"><img src="img/caro-turquesa.webp" alt="Top faixa turquesa com nó na frente" width="216" height="250"></div>
+          <div class="info">
+            <span class="cat">Moda praia</span>
+            <h3 class="confirmar" data-nota="Nome da peça como a loja chama.">Top faixa turquesa</h3>
+            <p class="confirmar" data-nota="Confirmar se o top faixa tem outras cores.">Tomara que caia com nó na frente. Combina com a calcinha que você escolher.</p>
+            <a class="btn btn-acento" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20o%20top%20faixa%20turquesa." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+          </div>
+        </article>
+        <article class="produto revela" data-cat="fitness">
+          <div class="foto"><img src="img/caro-fitness-vermelho.webp" alt="Conjunto fitness vermelho, top e saia" width="216" height="252"></div>
+          <div class="info">
+            <span class="cat">Fitness</span>
+            <h3 class="confirmar" data-nota="Nome da peça como a loja chama.">Conjunto vermelho</h3>
+            <p class="confirmar" data-nota="Confirmar se a saia tem short por baixo.">Top e saia para treinar, caminhar ou ir direto para o café.</p>
+            <a class="btn btn-acento" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20o%20conjunto%20fitness%20vermelho." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+          </div>
+        </article>
+        <article class="produto mais revela" data-cat="todas">
+          <div class="foto"><img src="img/caro-loja-parede.webp" alt="Parede da loja com biquínis de várias cores pendurados" width="231" height="134"></div>
+          <div class="info">
+            <span class="cat">Praia e fitness</span>
+            <h3>Tem muito mais <em>na loja</em></h3>
+            <p>Cores, estampas e modelos novos chegam toda temporada. Peça as fotos da coleção pelo WhatsApp.</p>
+            <a class="btn" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20ver%20as%20pe%C3%A7as." target="_blank" rel="noopener">Ver a coleção completa</a>
+          </div>
+        </article>
+      </div>
+      <p class="nota-vitrine revela">Valores, tamanhos e cores disponíveis são passados no WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="secao monte" id="monte">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Monte o seu biquíni</span>
+        <h2>Cada parte <em>do seu jeito</em></h2>
+        <p>Escolha o top e a calcinha separados, cada um no seu tamanho. A gente recebe o pedido montado e te mostra as cores e os tecidos.</p>
+      </div>
+      <div class="caixa">
+        <div class="passos vidro revela">
+          <fieldset class="passo">
+            <legend><span>01</span> Top</legend>
+            <div class="opcoes">
+              <label class="opcao"><input type="radio" name="top" value="top triângulo" data-forma="tri" checked><span>Triângulo</span></label>
+              <label class="opcao"><input type="radio" name="top" value="top faixa" data-forma="faixa"><span>Faixa</span></label>
+              <label class="opcao"><input type="radio" name="top" value="top (quero ver os modelos)" data-forma="vago"><span>Quero ver os modelos</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="passo">
+            <legend><span>02</span> Tamanho do top</legend>
+            <div class="opcoes tam confirmar" data-nota="Confirmar a grade de tamanhos (P ao GG?).">
+              <label class="opcao"><input type="radio" name="ttop" value="P"><span>P</span></label>
+              <label class="opcao"><input type="radio" name="ttop" value="M" checked><span>M</span></label>
+              <label class="opcao"><input type="radio" name="ttop" value="G"><span>G</span></label>
+              <label class="opcao"><input type="radio" name="ttop" value="GG"><span>GG</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="passo">
+            <legend><span>03</span> Calcinha</legend>
+            <div class="opcoes confirmar" data-nota="Trocar pelos nomes dos modelos de calcinha da CARÔ.">
+              <label class="opcao"><input type="radio" name="calcinha" value="calcinha mais cavada" data-forma="cavada" checked><span>Mais cavada</span></label>
+              <label class="opcao"><input type="radio" name="calcinha" value="calcinha mais coberta" data-forma="coberta"><span>Mais coberta</span></label>
+              <label class="opcao"><input type="radio" name="calcinha" value="calcinha (quero ver os modelos)" data-forma="vago"><span>Quero ver os modelos</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="passo">
+            <legend><span>04</span> Tamanho da calcinha</legend>
+            <div class="opcoes tam">
+              <label class="opcao"><input type="radio" name="tcal" value="P"><span>P</span></label>
+              <label class="opcao"><input type="radio" name="tcal" value="M" checked><span>M</span></label>
+              <label class="opcao"><input type="radio" name="tcal" value="G"><span>G</span></label>
+              <label class="opcao"><input type="radio" name="tcal" value="GG"><span>GG</span></label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="resumo vidro revela" aria-live="polite">
+          <svg class="boneco" viewBox="0 0 200 210" role="img" aria-label="Desenho do biquíni escolhido">
+            <path class="corpo" d="M62 10c0 30-8 46-8 70s10 40 10 60-6 40-6 60h84c0-20-6-40-6-60s10-36 10-60-8-40-8-70z"/>
+            <g id="tops">
+              <path class="peca" data-top="tri" d="M70 62 92 30l6 36c-10 6-20 6-28-4zm60 0-22-32-6 36c10 6 20 6 28-4z"/>
+              <path class="peca off" data-top="faixa" d="M62 46c24 8 52 8 76 0v24c-24 8-52 8-76 0z"/>
+              <path class="peca vaga off" data-top="vago" d="M66 44c22 8 46 8 68 0v26c-22 8-46 8-68 0z"/>
+            </g>
+            <g id="calcinhas">
+              <path class="peca baixo" data-cal="cavada" d="M58 128c28 6 56 6 84 0l-6 10-28 30h-16l-28-30z"/>
+              <path class="peca baixo off" data-cal="coberta" d="M58 124c28 6 56 6 84 0v22l-26 26h-32l-26-26z"/>
+              <path class="peca baixo vaga off" data-cal="vago" d="M60 126c27 6 53 6 80 0v20l-26 24h-28l-26-24z"/>
+            </g>
+          </svg>
+          <p class="linha" id="resumoTexto"><b>Top triângulo</b> (M) + <b>calcinha mais cavada</b> (M)</p>
+          <a class="btn btn-acento" id="linkMonte" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20montar%20meu%20biqu%C3%ADni." target="_blank" rel="noopener">Enviar meu biquíni no WhatsApp</a>
+          <small>Nada é enviado daqui: o botão só abre o WhatsApp com a mensagem pronta.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao feito" id="feito">
+    <div class="wrap">
+      <figure class="revela"><img src="img/caro-loja-provador.webp" alt="Mulher de blusa branca dentro da loja CARÔ, com araras de biquínis ao fundo" width="216" height="297" loading="lazy"></figure>
+      <div>
+        <div class="cab revela" style="margin-bottom:0">
+          <span class="olho">Produção própria</span>
+          <h2>Feito aqui, <em>pra durar</em></h2>
+          <p>A CARÔ produz as próprias peças desde 2017. O cuidado está nos detalhes que você sente no primeiro uso e continua sentindo na décima praia.</p>
+        </div>
+        <ul class="lista">
+          <li class="vidro revela"><b>Desde 2017</b><span>Mais de oito anos fazendo moda praia e fitness em Tubarão.</span></li>
+          <li class="vidro revela"><b>Lycra premium</b><span>Tecido que segura a forma e a cor.</span></li>
+          <li class="vidro revela"><b>Forro duplo</b><span>Nas peças brancas, para usar sem preocupação.</span></li>
+          <li class="vidro revela"><b>Ferragens banhadas a ouro</b><span>Os detalhes de metal acompanham a peça por mais tempo.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao loja" id="loja" style="padding-top:0">
+    <div class="wrap">
+      <div class="cartao vidro revela">
+        <img src="img/caro-loja-parede.webp" alt="Parede da loja com biquínis coloridos pendurados" width="231" height="134" loading="lazy">
+        <div class="texto">
+          <span class="olho">Loja física</span>
+          <h2>Venha <em>provar</em></h2>
+          <p class="end">R. São José, 518, sala 2<br>Centro · Tubarão | SC</p>
+          <p style="color:var(--texto-2)">Os horários de atendimento são passados no WhatsApp.</p>
+          <div class="acoes">
+            <a class="btn btn-acento" href="https://maps.google.com/?q=R.+S%C3%A3o+Jos%C3%A9%2C+518%2C+Centro%2C+Tubar%C3%A3o+-+SC" target="_blank" rel="noopener">Como chegar</a>
+            <a class="btn btn-vidro" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20saber%20os%20hor%C3%A1rios%20da%20loja." target="_blank" rel="noopener">Ver horários</a>
+          </div>
+        </div>
+      </div>
+      <div class="vip vidro revela">
+        <div>
+          <span class="olho">Grupo VIP</span>
+          <h3 style="margin-top:12px">Fique sabendo <em>primeiro</em></h3>
+          <p class="confirmar" data-nota="Confirmar o que sai no Grupo VIP e pegar o link do grupo para o botão.">No Grupo VIP do WhatsApp você vê as novidades e as promoções antes de todo mundo.</p>
+        </div>
+        <a class="btn btn-vidro confirmar" data-nota="Trocar pelo link do Grupo VIP." href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20entrar%20no%20Grupo%20VIP." target="_blank" rel="noopener">Entrar no Grupo VIP</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final">
+    <div class="wrap revela">
+      <span class="olho">CARÔ · moda praia e fitness</span>
+      <h2 style="margin-top:18px">Liberdade de ser <em>quem você é</em></h2>
+      <p>Conta pra gente o que você procura. A resposta vem com fotos, tamanhos e cores.</p>
+      <a class="btn btn-acento" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20ver%20as%20pe%C3%A7as." target="_blank" rel="noopener">Falar com a CARÔ no WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>CARÔ · Moda praia e fitness · Tubarão | SC<br><a href="https://www.instagram.com/caropraiaefitness/" target="_blank" rel="noopener">@caropraiaefitness</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5548996914286?text=Oi%20Car%C3%B4%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20ver%20as%20pe%C3%A7as." target="_blank" rel="noopener" aria-label="Pedir no WhatsApp">Pedir no WhatsApp</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // revelar ao entrar na tela
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  // filtro da vitrine
+  var botoes = $$('.filtros button');
+  botoes.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.filtro;
+      botoes.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      $$('.produto').forEach(function (p) {
+        var c = p.dataset.cat;
+        p.hidden = !(f === 'todas' || c === 'todas' || c === f);
+      });
+    });
+  });
+
+  // monte o seu biquíni: desenho + mensagem do WhatsApp
+  var base = 'https://wa.me/5548996914286?text=';
+  function valor(n) { var el = $('input[name="' + n + '"]:checked'); return el; }
+  function montar() {
+    var top = valor('top'), cal = valor('calcinha'), tt = valor('ttop').value, tc = valor('tcal').value;
+    $$('[data-top]').forEach(function (p) { p.classList.toggle('off', p.dataset.top !== top.dataset.forma); });
+    $$('[data-cal]').forEach(function (p) { p.classList.toggle('off', p.dataset.cal !== cal.dataset.forma); });
+    var txt = top.value.charAt(0).toUpperCase() + top.value.slice(1);
+    $('#resumoTexto').innerHTML = '<b>' + txt + '</b> (' + tt + ') + <b>' + cal.value + '</b> (' + tc + ')';
+    var msg = 'Oi Carô! Vim pelo seu catálogo e quero montar meu biquíni: ' + top.value + ' (' + tt + ') + ' + cal.value + ' (' + tc + '). Quais cores e tecidos vocês têm?';
+    $('#linkMonte').href = base + encodeURIComponent(msg);
+  }
+  $$('.passos input').forEach(function (i) { i.addEventListener('change', montar); });
+  montar();
+
+  // rolagem: topo sólido, WhatsApp flutuante e profundidade das fotos do hero
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), pedido = false;
+  var fotos = $$('.colagem figure');
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo || y > h * 1.2) return;
+    fotos.forEach(function (f) {
+      var p = parseFloat(f.dataset.prof) || 0;
+      f.style.transform = 'translateY(' + (y * p * 4).toFixed(1) + 'px) rotate(var(--r))';
+    });
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>
