@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Marcinha Celebrante · Casamento no campo ou na praia em Florianópolis</title>
+<meta name="description" content="Marcinha, celebrante de casamentos no campo e na praia e de cerimônias de 15 anos. Florianópolis, atende SC, RS, SP e RJ. Consulte sua data no WhatsApp.">
+<meta name="theme-color" content="#f7f1e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%23f7f1e8'/%3E%3Ctext x='50' y='66' font-family='Georgia,serif' font-style='italic' font-size='46' text-anchor='middle' fill='%23a64b2a'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · página de apresentação feita pela Vixen Conecta para Marcinha Celebrante.
+  Fonte do conteúdo: Instagram @marcinha_celebrante e ficha do Google (lead do Super Admin).
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS: areia (praia), sálvia (campo) e terracota (as flores do arco) ===== */
+:root{
+  --fundo:#f7f1e8; --marca:#efe5d6; --marca-2:#e4d6c1;
+  --acento:#a64b2a; --acento-2:#c9774f; --salvia:#56654a;
+  --texto:#2a221d; --texto-2:rgba(42,34,29,.78); --texto-3:rgba(42,34,29,.62);
+  --borda:rgba(42,34,29,.12);
+  --display:"Cormorant Garamond", Georgia, serif;
+  --corpo:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --raio:24px; --max:1160px;
+  --sombra:0 40px 70px -44px rgba(70,45,25,.45), 0 16px 30px -24px rgba(70,45,25,.3);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.02;letter-spacing:-.01em}
+h1{font-size:clamp(48px,7.4vw,96px)}
+h2{font-size:clamp(38px,5vw,64px)}
+h3{font-size:clamp(26px,2.6vw,32px);line-height:1.1}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--salvia)}
+.olho::before{content:"";width:26px;height:1px;background:currentColor}
+
+/* ===== 3. AMBIENTE ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(110% 80% at 80% -10%,#fbf7f0 0%,var(--fundo) 55%,var(--marca) 100%)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:55vmax;height:55vmax;left:-24vmax;top:20vh;background:radial-gradient(circle,rgba(86,101,74,.12),transparent 62%)}
+.aurora.a2{width:48vmax;height:48vmax;right:-20vmax;top:-10vh;background:radial-gradient(circle,rgba(201,119,79,.16),transparent 62%)}
+
+/* ===== 4. KIT: vidro claro, reflexo, botões, revelar ===== */
+.vidro{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(255,255,255,.45) 62%);border:1px solid rgba(255,255,255,.7);border-radius:var(--raio);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(255,253,249,.96)}}
+.reflexo{--mx:50%;--my:0%;overflow:hidden}
+.reflexo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(201,119,79,.14),transparent 45%);opacity:0;transition:opacity .35s}
+.reflexo:hover::before{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:99px;border:0;font-family:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:linear-gradient(135deg,rgba(255,255,255,.18),transparent),var(--acento);color:#fff;box-shadow:0 14px 30px -14px var(--acento)}
+.btn-acento:hover{transform:translateY(-2px)}
+.btn-vidro{background:rgba(255,255,255,.55);color:var(--texto);border:1px solid var(--borda);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-vidro:hover{background:rgba(255,255,255,.85)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(84px,11vw,140px) 0}
+.cab{max-width:740px;margin-bottom:52px}
+.cab .olho{margin-bottom:18px}
+.cab p{margin-top:20px;color:var(--texto-2);font-size:18.5px}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s}
+.topo.solido .barra{background:rgba(250,246,239,.78);border-color:var(--borda);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.marca{text-decoration:none;font-family:var(--display);font-style:italic;font-weight:600;font-size:26px;color:var(--texto)}
+.marca small{font-family:var(--mono);font-style:normal;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--texto-3);margin-left:8px}
+.menu{display:flex;align-items:center;gap:26px;font-size:14.5px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+@media (max-width:420px){.marca small{display:none}.menu .btn{padding:0 16px}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}
+.credito a{color:var(--acento)}
+
+/* ===== 6. SEÇÕES DA MARCINHA ===== */
+/* motivo: o arco do altar (moldura das fotos) e a linha do horizonte (onda / campo) */
+.arco{border-radius:999px 999px var(--raio) var(--raio);overflow:hidden}
+.horizonte{display:block;width:100%;height:40px;color:var(--acento-2);opacity:.55}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:120px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,70px);align-items:center}
+.hero p.sub{margin-top:24px;max-width:520px;font-size:19px;color:var(--texto-2)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.provas{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.selo{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:99px;font-size:14px;color:var(--texto-2)}
+.selo b{color:var(--texto)}
+.estrelas{color:#c08a2b;letter-spacing:1px}
+.hero-foto{position:relative;max-width:470px;justify-self:end;width:100%}
+.hero-foto .arco{aspect-ratio:4/5;box-shadow:var(--sombra);border:8px solid rgba(255,255,255,.8)}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.06)}
+.hero-foto .bilhete{position:absolute;left:-28px;bottom:34px;padding:14px 18px;max-width:230px;font-family:var(--display);font-style:italic;font-size:21px;line-height:1.2}
+.hero-foto .bilhete span{display:block;margin-top:6px;font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--texto-3)}
+@media (max-width:860px){
+  .hero{padding-top:104px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-foto{justify-self:center;max-width:400px}
+  .hero-foto .bilhete{left:-6px}
+}
+
+/* praia ou campo */
+.cenarios{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,32px)}
+.cenario{padding:14px 14px 28px}
+.cenario .arco{aspect-ratio:4/5;margin-bottom:24px}
+.cenario img{width:100%;height:100%;object-fit:cover}
+.cenario h3,.cenario p{padding:0 12px}
+.cenario p{margin-top:10px;color:var(--texto-2)}
+@media (max-width:720px){.cenarios{grid-template-columns:1fr}}
+
+/* debutantes */
+.debut{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(22px,3vw,34px)}
+.debut .foto-aqui{border-radius:999px 999px var(--raio) var(--raio)}
+.debut p{margin-top:16px;color:var(--texto-2)}
+.debut .btn{margin-top:26px}
+@media (max-width:760px){.debut{grid-template-columns:1fr}.debut .foto-aqui{max-width:320px;width:100%;justify-self:center}}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:p}
+.passo{padding:28px 24px 30px}
+.passo::before{counter-increment:p;content:counter(p,decimal-leading-zero);display:block;font-family:var(--display);font-style:italic;font-size:44px;line-height:1;color:var(--acento-2);margin-bottom:18px}
+.passo h3{font-size:24px}
+.passo p{margin-top:10px;font-size:15.5px;color:var(--texto-2)}
+@media (max-width:980px){.passos{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.passos{grid-template-columns:1fr}}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.galeria figure{position:relative;overflow:hidden;border-radius:var(--raio);box-shadow:var(--sombra)}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.galeria figure:hover img{transform:scale(1.04)}
+.g1{grid-column:span 5;aspect-ratio:4/5;border-radius:999px 999px var(--raio) var(--raio)!important}
+.g2{grid-column:span 7;aspect-ratio:auto;min-height:100%}
+.g3{grid-column:span 7;aspect-ratio:7/6}
+.g4{grid-column:span 5;aspect-ratio:4/5;border-radius:999px 999px var(--raio) var(--raio)!important}
+.g2 img{object-position:50% 70%}
+.g3 img{object-position:50% 25%}
+@media (max-width:640px){.g1,.g2,.g3,.g4{grid-column:span 12}.g2,.g3{aspect-ratio:4/3}}
+.galeria-rodape{margin-top:26px;text-align:center}
+
+/* onde atende */
+.atende{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.estados{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.estado{padding:18px 8px;text-align:center}
+.estado b{display:block;font-family:var(--display);font-size:38px;font-weight:600;line-height:1;color:var(--acento)}
+.estado span{display:block;margin-top:6px;font-size:12.5px;color:var(--texto-3)}
+.atende ul{list-style:none;margin-top:28px;display:grid;gap:12px}
+.atende li{display:flex;gap:12px;align-items:flex-start;color:var(--texto-2)}
+.atende li::before{content:"";flex:none;width:9px;height:9px;margin-top:9px;border-radius:50%;background:var(--salvia)}
+.atende .arco{aspect-ratio:4/5;max-width:420px;justify-self:center;width:100%;box-shadow:var(--sombra);border:8px solid rgba(255,255,255,.8)}
+.atende .arco img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+@media (max-width:800px){.atende{grid-template-columns:1fr}}
+@media (max-width:380px){.estados{grid-template-columns:repeat(2,1fr)}}
+
+/* o que dizem */
+.fala{max-width:860px;margin:0 auto;text-align:center;padding:clamp(36px,6vw,64px) clamp(22px,5vw,60px)}
+.fala blockquote{font-family:var(--display);font-style:italic;font-size:clamp(34px,5vw,58px);line-height:1.08}
+.fala cite{display:block;margin-top:20px;font-style:normal;font-size:14.5px;color:var(--texto-3)}
+.fala .nota{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;margin-top:34px;padding-top:28px;border-top:1px solid var(--borda);font-size:15px;color:var(--texto-2)}
+.fala .nota b{font-family:var(--display);font-size:30px;font-weight:600;color:var(--texto);margin-right:6px}
+
+/* final */
+.final{text-align:center}
+.final .caixa{padding:clamp(48px,8vw,90px) clamp(22px,5vw,60px);background:linear-gradient(160deg,#5b6a4f,#45523b);color:#fbf6ee;border-radius:var(--raio);box-shadow:var(--sombra);position:relative;overflow:hidden}
+.final .caixa::before{content:"";position:absolute;left:50%;top:-55%;width:min(720px,140%);aspect-ratio:1;transform:translateX(-50%);border:1px solid rgba(251,246,238,.22);border-radius:50%}
+.final h2 em{color:#f2c3a3}
+.final p{max-width:560px;margin:20px auto 0;color:rgba(251,246,238,.86);font-size:18px}
+.final .olho{color:#e6d3b3}
+.final .btn{margin-top:34px}
+.final .btn-acento{background:#fbf6ee;color:#3b2a20;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed var(--borda);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#2a221d;color:#f2c3a3;border:1px dashed #f2c3a3;font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio">Marcinha<small>Celebrante</small></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#cerimonias">Cerimônias</a>
+      <a href="#debutantes">15 anos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#onde">Onde atende</a>
+      <a class="btn btn-acento" href="https://wa.me/5548991627900?text=Oi%20Marcinha%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener">Consultar data</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="olho revela">Celebrante · Florianópolis/SC</span>
+        <h1 class="revela" style="margin-top:20px">Casamento no campo <em>ou na praia.</em></h1>
+        <p class="sub revela">Cerimônias com emoção e diversão, conduzidas pela Marcinha do primeiro passo no altar até o “sim”. Ela celebra em Santa Catarina, no Rio Grande do Sul, em São Paulo e no Rio de Janeiro.</p>
+        <div class="acoes revela">
+          <a class="btn btn-acento" href="https://wa.me/5548991627900?text=Oi%20Marcinha%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+            Consultar minha data
+          </a>
+          <a class="btn btn-vidro" href="#cerimonias">Ver cerimônias</a>
+        </div>
+        <div class="provas revela">
+          <span class="selo vidro"><span class="estrelas" aria-hidden="true">★★★★★</span><b>5,0</b> no Google · 35 avaliações</span>
+          <span class="selo vidro"><b>16,9 mil</b> no Instagram</span>
+          <span class="selo vidro">Responde na hora</span>
+        </div>
+      </div>
+      <figure class="hero-foto revela">
+        <div class="arco"><img id="heroImg" src="img/marcinha-praia.webp" alt="Marcinha ao microfone celebrando um casamento à beira-mar, sob um arco de flores" width="666" height="650"></div>
+        <figcaption class="bilhete vidro">“Essa celebrante é perfeita.”<span>Recado de uma noiva</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <svg class="horizonte" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q 75 4 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+
+  <section class="secao" id="cerimonias">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Cerimônias</span>
+        <h2 style="margin-top:18px">Pé na areia <em>ou</em> grama verde.</h2>
+        <p>Cada casal escolhe o seu cenário. A Marcinha conta a história de vocês de um jeito leve, com emoção e com espaço para os convidados rirem junto.</p>
+      </div>
+      <div class="cenarios">
+        <article class="cenario vidro reflexo revela">
+          <div class="arco"><img src="img/noiva-mar.webp" alt="Noiva de vestido branco num deque à beira-mar" loading="lazy" width="666" height="800"></div>
+          <h3>Na praia</h3>
+          <p>O mar de Florianópolis como pano de fundo e a cerimônia no ritmo do fim de tarde. Para quem vem de longe casar em Santa Catarina.</p>
+        </article>
+        <article class="cenario vidro reflexo revela">
+          <div class="arco"><img src="img/marcinha-campo-casal.webp" alt="Marcinha celebrando o casamento de dois noivos de terno azul num jardim" loading="lazy" width="666" height="740" style="object-position:50% 40%"></div>
+          <h3>No campo</h3>
+          <p>Jardim, capela, sítio ou espaço de eventos: a cerimônia ganha cara de festa de família, simples e cheia de gente feliz.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="debutantes" style="padding-top:0">
+    <div class="wrap">
+      <div class="debut vidro revela">
+        <div class="foto-aqui confirmar" data-nota="Pedir uma foto de cerimônia de 15 anos" role="img" aria-label="Foto de uma cerimônia de 15 anos celebrada pela Marcinha">foto aqui</div>
+        <div>
+          <span class="olho">15 anos</span>
+          <h2 style="margin-top:18px">Sonho de <em>debutante.</em></h2>
+          <p class="confirmar" data-nota="Confirmar como é a cerimônia de 15 anos (homenagens, valsa, família)">A Marcinha também conduz a cerimônia de 15 anos: as homenagens, a entrada da debutante e os momentos com a família, com o mesmo carinho de um casamento.</p>
+          <a class="btn btn-vidro" href="https://wa.me/5548991627900?text=Oi%20Marcinha%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20a%20cerim%C3%B4nia%20de%2015%20anos." target="_blank" rel="noopener">Falar sobre 15 anos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="como-funciona" style="background:rgba(255,255,255,.35)">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Como funciona</span>
+        <h2 style="margin-top:18px">Do primeiro “oi” <em>ao sim.</em></h2>
+        <p>No Instagram ela já mostra o passo a passo do grande dia: o cortejo, a entrada dos padrinhos, das crianças e da noiva, e até o plano B.</p>
+      </div>
+      <div class="passos">
+        <article class="passo vidro reflexo revela">
+          <h3>Consulte a data</h3>
+          <p>Você chama no WhatsApp com a data, a cidade e o tipo de cerimônia. Ela responde na hora.</p>
+        </article>
+        <article class="passo vidro reflexo revela confirmar" data-nota="Confirmar se há uma conversa para conhecer o casal antes do dia">
+          <h3>Conheça a Marcinha</h3>
+          <p>Uma conversa para ela conhecer a história de vocês e o jeito de cada um.</p>
+        </article>
+        <article class="passo vidro reflexo revela confirmar" data-nota="Confirmar se ela organiza a ordem das entradas com o casal ou com a cerimonialista">
+          <h3>Montem o roteiro</h3>
+          <p>A ordem das entradas, o cortejo, as homenagens e o plano B, tudo combinado antes.</p>
+        </article>
+        <article class="passo vidro reflexo revela">
+          <h3>O grande dia</h3>
+          <p>Ela conduz a cerimônia com emoção e diversão. Vocês só precisam viver o momento.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="galeria">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Cerimônias celebradas</span>
+        <h2 style="margin-top:18px">Experiências <em>inesquecíveis.</em></h2>
+      </div>
+      <div class="galeria">
+        <figure class="g1 revela"><img src="img/capela-jardim.webp" alt="Noivos se beijando no jardim, com uma capela branca ao fundo" loading="lazy" width="666" height="806"></figure>
+        <figure class="g2 revela"><img src="img/arco-flores.webp" alt="Noivo beijando a noiva sob um arco de flores brancas e rosa" loading="lazy" width="666" height="940"></figure>
+      </div>
+      <p class="galeria-rodape revela"><a class="btn btn-vidro" href="https://www.instagram.com/marcinha_celebrante/" target="_blank" rel="noopener">Ver mais no Instagram</a></p>
+    </div>
+  </section>
+
+  <section class="secao" id="onde" style="padding-top:0">
+    <div class="wrap atende">
+      <div class="revela">
+        <span class="olho">Onde atende</span>
+        <h2 style="margin-top:18px">De Floripa para <em>quatro estados.</em></h2>
+        <p style="margin-top:20px;color:var(--texto-2);font-size:18.5px">Mora em outro estado e quer casar em Santa Catarina? Ou quer a Marcinha na sua cidade? Consulte a data.</p>
+        <div class="estados">
+          <div class="estado vidro"><b>SC</b><span>Santa Catarina</span></div>
+          <div class="estado vidro"><b>RS</b><span>Rio Grande do Sul</span></div>
+          <div class="estado vidro"><b>SP</b><span>São Paulo</span></div>
+          <div class="estado vidro"><b>RJ</b><span>Rio de Janeiro</span></div>
+        </div>
+        <ul>
+          <li>Casamentos no campo e na praia</li>
+          <li>Cerimônias de 15 anos</li>
+          <li class="confirmar" data-nota="A bio tem as bandeiras do Brasil e da Espanha: confirmar se ela celebra em espanhol">Cerimônia em português ou em espanhol</li>
+        </ul>
+      </div>
+      <div class="arco revela"><img src="img/marcinha-caminho.webp" alt="Marcinha sorrindo num caminho de jardim, de vestido azul claro" loading="lazy" width="666" height="666"></div>
+    </div>
+  </section>
+
+  <section class="secao" id="dizem" style="padding-top:0">
+    <div class="wrap">
+      <div class="fala vidro revela">
+        <span class="olho" style="justify-content:center">O que dizem os casais</span>
+        <blockquote style="margin-top:22px" class="confirmar" data-nota="Frase de um post do Instagram: confirmar o nome do casal e se pode usar">“Essa celebrante é perfeita. Obrigada, Marcinha!”</blockquote>
+        <cite>Recado de uma noiva, publicado no Instagram</cite>
+        <div class="nota">
+          <span><b>5,0</b>nota no Google</span>
+          <span><b>35</b>avaliações</span>
+          <span><b>16,9 mil</b>no Instagram</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final" style="padding-top:0">
+    <div class="wrap">
+      <div class="caixa revela">
+        <span class="olho">Sua data</span>
+        <h2 style="margin-top:18px">Vamos celebrar <em>o seu sim?</em></h2>
+        <p>Mande a data, a cidade e o tipo de cerimônia. A Marcinha confere a agenda e te responde no WhatsApp.</p>
+        <a class="btn btn-acento" href="https://wa.me/5548991627900?text=Oi%20Marcinha%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener">Consultar minha data</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>Marcinha Celebrante · Florianópolis/SC<br><a href="https://www.instagram.com/marcinha_celebrante/" target="_blank" rel="noopener">@marcinha_celebrante</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5548991627900?text=Oi%20Marcinha%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20consultar%20minha%20data." target="_blank" rel="noopener" aria-label="Consultar minha data no WhatsApp">Consultar data</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temMouse = matchMedia('(hover: hover)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // revelar ao entrar na tela
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  // reflexo que segue o mouse
+  if (!calmo && temMouse) $$('.reflexo').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  // rolagem: topo sólido, WhatsApp flutuante e a foto do arco que se aproxima devagar
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), heroImg = $('#heroImg'), pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo) return;
+    var p = Math.min(1, y / h);
+    heroImg.style.transform = 'scale(' + (1.06 - p * 0.06).toFixed(3) + ') translateY(' + (p * 18).toFixed(1) + 'px)';
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>

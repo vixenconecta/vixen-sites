@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Joze Lashes · Extensão de cílios Led System em São José</title>
+<meta name="description" content="Extensão de cílios com Led System e foco em naturalidade, em Barreiros, São José/SC. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#f6efe6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%232b1f19'/%3E%3Ctext x='50' y='66' font-family='Georgia,serif' font-style='italic' font-size='46' text-anchor='middle' fill='%23c9a464'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · página de apresentação feita pela Vixen Conecta para a Joze Lashes.
+  Fonte do conteúdo: perfil público do Instagram @joze.lash e ficha do Google (diagnóstico no Super Admin).
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS ===== */
+:root{
+  --fundo:#f6efe6; --marca:#efe4d6; --marca-2:#e6d6c2;
+  --acento:#a9813f; --acento-2:#c9a464;
+  --tinta:#2b1f19;
+  --texto:#2b1f19; --texto-2:rgba(43,31,25,.78); --texto-3:rgba(43,31,25,.6);
+  --borda:rgba(43,31,25,.14);
+  --display:"Cormorant Garamond", Georgia, serif;
+  --corpo:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --raio:26px; --max:1160px;
+  --sombra:0 40px 80px -46px rgba(70,45,20,.45), 0 18px 36px -26px rgba(70,45,20,.3);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.02;letter-spacing:-.01em}
+h1{font-size:clamp(48px,7.4vw,96px)}
+h2{font-size:clamp(38px,5.2vw,66px)}
+h3{font-size:clamp(26px,2.6vw,32px);line-height:1.1}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:400;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#8a6830}
+.olho::before{content:"";width:28px;height:1px;background:currentColor}
+
+/* ===== 3. AMBIENTE ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 80% -10%,#fffaf3 0%,var(--fundo) 45%,var(--marca) 100%)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:60vmax;height:60vmax;left:-24vmax;top:-10vmax;background:radial-gradient(circle,rgba(201,164,100,.22),transparent 62%)}
+.aurora.a2{width:50vmax;height:50vmax;right:-22vmax;top:40vh;background:radial-gradient(circle,rgba(255,255,255,.8),transparent 62%)}
+
+/* ===== 4. KIT ===== */
+.vidro{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.38) 62%);border:1px solid rgba(255,255,255,.75);border-radius:var(--raio);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(255,251,245,.96)}}
+.reflexo{--mx:50%;--my:0%;overflow:hidden}
+.reflexo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(201,164,100,.2),transparent 45%);opacity:0;transition:opacity .35s}
+.reflexo:hover::before{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;border:0;font-family:inherit;font-weight:600;font-size:16px;letter-spacing:.01em;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:var(--tinta);color:#fbf3e6;box-shadow:0 16px 30px -14px rgba(43,31,25,.7)}
+.btn-acento:hover{transform:translateY(-2px);background:#3a2a21}
+.btn-vidro{background:rgba(255,255,255,.55);color:var(--texto);border:1px solid var(--borda);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-vidro:hover{background:rgba(255,255,255,.85)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(84px,11vw,140px) 0}
+.cab{max-width:760px;margin-bottom:52px}
+.cab .olho{margin-bottom:18px}
+.cab p{margin-top:20px;color:var(--texto-2);font-size:18.5px}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s}
+.topo.solido .barra{background:rgba(250,244,236,.72);border-color:var(--borda);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.marca{text-decoration:none;font-family:var(--display);font-size:25px;font-style:italic;line-height:1}
+.marca small{font-family:var(--mono);font-style:normal;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a6830;margin-left:6px}
+.menu{display:flex;align-items:center;gap:26px;font-size:14.5px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}
+.credito a{color:#8a6830}
+
+/* ===== 6. SEÇÕES DA JOZE ===== */
+/* motivo: a linha dos cílios, um arco fino dourado que se desenha com a rolagem */
+.arco{display:block;width:min(340px,70%);height:auto;overflow:visible}
+.arco path{fill:none;stroke:var(--acento-2);stroke-width:1.6;stroke-linecap:round}
+html.js .arco .fio{stroke-dasharray:1;stroke-dashoffset:var(--desenho,1)}
+
+.hero{min-height:100svh;display:grid;align-items:center;padding:120px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero h1{margin:20px 0 6px}
+.hero .sub{max-width:520px;margin-top:22px;font-size:19px;color:var(--texto-2)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.selos{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:36px;font-size:14.5px;color:var(--texto-2)}
+.selos b{font-family:var(--display);font-size:24px;font-weight:500;color:var(--texto);margin-right:6px}
+.hero-foto{position:relative;justify-self:end;width:min(100%,470px)}
+.hero-foto .moldura{border-radius:240px 240px var(--raio) var(--raio);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sombra)}
+.hero-foto .moldura img{width:100%;height:100%;object-fit:cover;transform:scale(var(--zoom,1.06));transition:transform .2s linear}
+.hero-foto .etiqueta{position:absolute;left:-22px;bottom:34px;padding:16px 20px;max-width:240px;font-size:14.5px;line-height:1.4}
+.hero-foto .etiqueta strong{display:block;font-family:var(--display);font-size:22px;font-weight:500;font-style:italic}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-foto{justify-self:center;order:-1;width:min(100%,380px)}
+  .hero-foto .etiqueta{left:12px;bottom:-22px}
+  .hero{padding-top:100px;min-height:0}
+}
+
+.led{background:linear-gradient(180deg,transparent,rgba(43,31,25,.04))}
+.led .grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.led .foto{border-radius:var(--raio);overflow:hidden;aspect-ratio:1/1;box-shadow:var(--sombra)}
+.led .foto img{width:100%;height:100%;object-fit:cover}
+.beneficios{list-style:none;display:grid;gap:12px;margin-top:30px}
+.beneficios li{display:flex;gap:14px;align-items:center;padding:16px 20px;font-size:17px}
+.beneficios .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--acento-2);font-family:var(--display);font-size:18px;font-style:italic;color:#8a6830}
+@media (max-width:860px){.led .grade{grid-template-columns:1fr}}
+
+.tecnicas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tecnica{padding:28px 24px 26px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between}
+.tecnica .num{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:#8a6830}
+.tecnica h3{margin-top:28px}
+.tecnica p{margin-top:10px;color:var(--texto-2);font-size:15.5px}
+.nota-tec{margin-top:26px;color:var(--texto-2);font-size:16.5px}
+@media (max-width:980px){.tecnicas{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.tecnicas{grid-template-columns:1fr}.tecnica{min-height:0}}
+
+.galeria{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;align-items:end}
+.galeria figure{border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);background:var(--marca)}
+.galeria figure:nth-child(1){aspect-ratio:4/5}
+.galeria figure:nth-child(2){aspect-ratio:1/1;transform:translateY(-40px)}
+.galeria figure:nth-child(3){aspect-ratio:4/5}
+.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria figcaption{position:absolute}
+@media (max-width:760px){.galeria{grid-template-columns:1fr 1fr}.galeria figure:nth-child(1){grid-column:1/-1;aspect-ratio:1/1}.galeria figure:nth-child(2){transform:none}}
+
+.sobre .grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:center}
+.sobre .foto{border-radius:var(--raio) var(--raio) 200px 200px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sombra)}
+.sobre .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.sobre p{margin-top:18px;color:var(--texto-2);font-size:18px;max-width:560px}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.extras span{padding:10px 18px;border-radius:99px;border:1px solid var(--borda);background:rgba(255,255,255,.5);font-size:15px}
+@media (max-width:860px){.sobre .grade{grid-template-columns:1fr}.sobre .foto{max-width:380px}}
+
+.local .cartao{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden}
+.local .bloco{padding:clamp(28px,4vw,46px)}
+.local .bloco + .bloco{border-left:1px solid var(--borda)}
+.local dt{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8a6830;margin-top:22px}
+.local dt:first-child{margin-top:0}
+.local dd{margin-top:6px;font-size:18px}
+@media (max-width:760px){.local .cartao{grid-template-columns:1fr}.local .bloco + .bloco{border-left:0;border-top:1px solid var(--borda)}}
+
+.final{text-align:center}
+.final .arco{margin:0 auto 26px}
+.final h2{max-width:820px;margin:0 auto}
+.final p{max-width:540px;margin:22px auto 0;color:var(--texto-2);font-size:18.5px}
+.final .btn{margin-top:34px}
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed var(--borda);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#15110a;color:var(--acento-2);border:1px dashed var(--acento-2);font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+  html.js .arco .fio{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio">Joze<small>Lashes</small></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#led">Led System</a>
+      <a href="#tecnicas">Técnicas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#local">Onde fica</a>
+      <a class="btn btn-acento" href="https://wa.me/5548999480926?text=Oi%2C%20Joze!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20meus%20c%C3%ADlios." target="_blank" rel="noopener">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="olho revela">Extensão de cílios · São José/SC</span>
+        <h1 class="revela">Seu olhar.<br><em>Sua essência.</em></h1>
+        <svg class="arco revela" viewBox="0 0 340 40" aria-hidden="true"><path class="fio" pathLength="1" d="M4 30 C 90 2, 250 2, 336 30"/></svg>
+        <p class="sub revela">Cílios com Led System e foco em naturalidade, feitos por quem está há mais de 16 anos na área da beleza.</p>
+        <div class="acoes revela">
+          <a class="btn btn-acento" href="https://wa.me/5548999480926?text=Oi%2C%20Joze!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20meus%20c%C3%ADlios." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+          <a class="btn btn-vidro" href="#led">Conhecer o Led System</a>
+        </div>
+        <div class="selos revela">
+          <span><b>5,0</b>no Google, 15 avaliações</span>
+          <span><b>+16</b>anos na área da beleza</span>
+        </div>
+      </div>
+      <div class="hero-foto revela">
+        <div class="moldura"><img id="heroImg" src="img/joze-olhar.webp" alt="Close de olhos com extensão de cílios volumosos feita pela Joze" width="409" height="359"></div>
+        <div class="etiqueta vidro"><strong>Especialista em naturalidade</strong>Cílios que realçam quem você é.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao led" id="led">
+    <div class="wrap grade">
+      <div class="foto revela"><img src="img/joze-volume-egipcio.webp" alt="Cliente deitada com extensão de cílios Volume Egípcio" loading="lazy" width="540" height="496"></div>
+      <div>
+        <div class="cab" style="margin-bottom:0">
+          <span class="olho revela">A técnica</span>
+          <h2 class="revela">Led System: <em>cílios prontos na hora</em></h2>
+          <p class="revela">A cola seca com luz de LED. Na prática, isso muda o seu atendimento e o dia a dia depois dele.</p>
+        </div>
+        <ul class="beneficios">
+          <li class="vidro revela"><span class="n">1</span>Secagem imediata</li>
+          <li class="vidro revela"><span class="n">2</span>Maior durabilidade</li>
+          <li class="vidro revela"><span class="n">3</span>Menos irritação nos olhos</li>
+          <li class="vidro revela"><span class="n">4</span>Aplicação mais rápida</li>
+          <li class="vidro revela"><span class="n">5</span>Pode molhar na mesma hora</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="tecnicas">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho revela">Técnicas</span>
+        <h2 class="revela">Do fio a fio ao <em>volume marcado</em></h2>
+        <p class="revela">Cada técnica dá um efeito diferente. Na conversa, eu te ajudo a escolher a que combina com o seu olhar e a sua rotina.</p>
+      </div>
+      <div class="tecnicas">
+        <article class="tecnica vidro reflexo revela"><span class="num">01</span><div><h3>Fio a Fio</h3><p class="confirmar" data-nota="Confirmar a descrição de cada técnica com a Joze">O efeito mais natural.</p></div></article>
+        <article class="tecnica vidro reflexo revela"><span class="num">02</span><div><h3>Volume Brasileiro</h3><p class="confirmar" data-nota="Confirmar a descrição de cada técnica com a Joze">Mais preenchido, ainda leve.</p></div></article>
+        <article class="tecnica vidro reflexo revela"><span class="num">03</span><div><h3>Volume Egípcio</h3><p class="confirmar" data-nota="Confirmar a descrição de cada técnica com a Joze">Olhar marcado e alongado.</p></div></article>
+        <article class="tecnica vidro reflexo revela"><span class="num">04</span><div><h3>Volume 5D</h3><p class="confirmar" data-nota="Confirmar a descrição de cada técnica com a Joze">O mais volumoso.</p></div></article>
+      </div>
+      <p class="nota-tec revela">Já tem extensão? Também faço a <strong>manutenção</strong>.</p>
+    </div>
+  </section>
+
+  <section class="secao" id="resultados">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho revela">Resultados</span>
+        <h2 class="revela">Olhares que <em>saíram daqui</em></h2>
+      </div>
+      <div class="galeria">
+        <figure class="revela"><img src="img/joze-cliente.webp" alt="Cliente de cabelo escuro com extensão de cílios natural" loading="lazy" width="409" height="520"></figure>
+        <figure class="revela"><img src="img/joze-olhar.webp" alt="Close de cílios volumosos em olhos castanhos" loading="lazy" width="409" height="359"></figure>
+        <figure class="revela"><img src="img/joze-volume-egipcio.webp" alt="Cliente loira com extensão de cílios Volume Egípcio" loading="lazy" width="540" height="496" style="object-position:30% 50%"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao sobre" id="sobre">
+    <div class="wrap grade">
+      <div class="foto revela"><img src="img/joze-retrato.webp" alt="Joze sorrindo, com a mão no queixo" loading="lazy" width="391" height="340"></div>
+      <div>
+        <span class="olho revela">Prazer, sou a Joze</span>
+        <h2 class="revela" style="margin-top:18px">Mais de 16 anos <em>cuidando de beleza</em></h2>
+        <p class="revela">Meu trabalho é deixar o seu olhar bonito sem perder quem você é. Por isso o foco é naturalidade: técnica segura, acabamento caprichado e atendimento num ambiente acolhedor.</p>
+        <p class="revela">Além dos cílios, também faço:</p>
+        <div class="extras revela"><span>Sobrancelhas</span><span>Hydra gloss</span><span>SPA labial</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao local" id="local">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho revela">Onde fica</span>
+        <h2 class="revela">Em Barreiros, <em>São José</em></h2>
+      </div>
+      <div class="cartao vidro revela">
+        <dl class="bloco">
+          <dt>Endereço</dt>
+          <dd>R. Cel. Américo, 1173, sala 03<br>Barreiros, São José/SC</dd>
+          <dt>Horário</dt>
+          <dd class="confirmar" data-nota="Horário tirado da ficha do Google: confirmar com a Joze">Segunda a sexta, das 9h às 19h</dd>
+        </dl>
+        <div class="bloco">
+          <dt style="font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8a6830">Como agendar</dt>
+          <p style="margin-top:8px;font-size:18px">Chame no WhatsApp e combine o melhor horário. Valores e técnicas são passados na conversa.</p>
+          <a class="btn btn-acento" style="margin-top:22px" href="https://wa.me/5548999480926?text=Oi%2C%20Joze!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20meus%20c%C3%ADlios." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <a class="btn btn-vidro" style="margin-top:12px" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Cel.%20Am%C3%A9rico%2C%201173%2C%20Barreiros%2C%20S%C3%A3o%20Jos%C3%A9%20SC" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final">
+    <div class="wrap">
+      <svg class="arco revela" viewBox="0 0 340 40" aria-hidden="true"><path class="fio" pathLength="1" d="M4 30 C 90 2, 250 2, 336 30"/></svg>
+      <h2 class="revela">Pronta para <em>se olhar no espelho</em> e gostar do que vê?</h2>
+      <p class="revela">Me chama no WhatsApp e a gente escolhe juntas a técnica e o horário.</p>
+      <a class="btn btn-acento revela" href="https://wa.me/5548999480926?text=Oi%2C%20Joze!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20meus%20c%C3%ADlios." target="_blank" rel="noopener">Agendar meus cílios</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>Joze Lashes · Extensão de cílios Led System<br><a href="https://www.instagram.com/joze.lash/" target="_blank" rel="noopener">@joze.lash</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5548999480926?text=Oi%2C%20Joze!%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20meus%20c%C3%ADlios." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">Agendar</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temMouse = matchMedia('(hover: hover)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  if (!calmo && temMouse) $$('.reflexo').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), heroImg = $('#heroImg'), arcos = $$('.arco .fio'), pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo) return;
+    // a linha dos cílios se desenha quando entra na tela
+    arcos.forEach(function (p) {
+      var r = p.ownerSVGElement.getBoundingClientRect();
+      var t = Math.min(1, Math.max(0, (h - r.top) / (h * 0.45)));
+      p.style.setProperty('--desenho', String(1 - t));
+    });
+    // a foto do topo se aproxima devagar
+    if (heroImg) heroImg.style.setProperty('--zoom', String(1.06 + Math.min(y, h) / h * 0.08));
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>
