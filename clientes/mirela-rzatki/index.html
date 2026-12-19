@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Dra. Mirela Rzatki · Biomédica esteta em Florianópolis</title>
+<meta name="description" content="Dra. Mirela Rzatki, biomédica esteta (CRBM5 012357) com 11 anos na estética. Injetáveis, pele, sobrancelhas e olhar na Trindade, em Florianópolis. Agende sua avaliação pelo WhatsApp.">
+<meta name="theme-color" content="#241812">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23241812'/%3E%3Ctext x='50' y='63' font-family='Georgia,serif' font-style='italic' font-size='38' text-anchor='middle' fill='%23D2B07A'%3EMR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · página feita pela Vixen Conecta para apresentar à Dra. Mirela Rzatki.
+  Fonte: Instagram @mirelarzatki_esteticaavancada (bio, destaques e o post "Quem é a Mirela") e ficha do Google.
+  Profissão regulamentada (biomedicina estética): sem antes e depois, sem depoimentos, sem promessa de resultado.
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS · café, creme e o dourado do monograma MR ===== */
+:root{
+  --cafe:#241812; --cafe-2:#352620; --creme:#F6EFE6; --creme-2:#EDE2D4; --ouro:#D2B07A; --ouro-escuro:#8A6634;
+  --texto:#2A1D17; --texto-2:rgba(42,29,23,.80); --texto-3:rgba(42,29,23,.62);
+  --claro:#F6EFE6; --claro-2:rgba(246,239,230,.78);
+  --display:"Cormorant Garamond", Georgia, serif;
+  --corpo:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --raio:18px; --max:1160px;
+  --sombra:0 30px 60px -34px rgba(36,24,18,.55), 0 10px 22px -16px rgba(36,24,18,.3);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--creme);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h1{font-size:clamp(44px,6.4vw,84px)}
+h2{font-size:clamp(34px,4.6vw,58px)}
+h3{font-size:clamp(23px,2.1vw,27px);line-height:1.15;font-weight:600}
+h1 em,h2 em{font-style:italic;color:var(--ouro-escuro)}
+.escuro h1 em,.escuro h2 em{color:var(--ouro)}
+.olho{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro-escuro)}
+.olho::before{content:"";width:34px;height:1px;background:currentColor}
+.escuro .olho{color:var(--ouro)}
+section[id]{scroll-margin-top:90px}
+.svg-defs{position:absolute;width:0;height:0;overflow:hidden}
+.escuro{background:var(--cafe);color:var(--claro)}
+
+/* ===== 3. KIT ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;border:0;font-family:inherit;font-weight:700;font-size:15.5px;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn-ouro{background:var(--ouro);color:var(--cafe)}
+.btn-ouro:hover{background:#E2C38F;transform:translateY(-2px)}
+.btn-cafe{background:var(--cafe);color:var(--claro)}
+.btn-cafe:hover{background:var(--cafe-2);transform:translateY(-2px)}
+.btn-linha{background:transparent;color:inherit;border:1px solid currentColor}
+.btn-linha:hover{color:var(--ouro)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
+.vidro{position:relative;border-radius:var(--raio);border:1px solid rgba(255,255,255,.75);background:linear-gradient(145deg,rgba(255,255,255,.7),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 #fff,var(--sombra)}
+.escuro .vidro{border-color:rgba(210,176,122,.25);background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 30px 60px -34px #000}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(250,246,240,.96)}.escuro .vidro{background:#2E211B}}
+html.js .revela{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(80px,10vw,128px) 0}
+.cab{max-width:700px;margin-bottom:46px}
+.cab h2{margin-top:18px}
+.cab p{margin-top:18px;color:var(--texto-2);font-size:18.5px}
+.escuro .cab p{color:var(--claro-2)}
+
+/* ===== 4. TOPO, BOTÃO FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px;color:var(--claro)}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s}
+.topo.solido .barra{background:rgba(36,24,18,.82);border-color:rgba(210,176,122,.25);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-size:22px;letter-spacing:.08em}
+.marca .mono{width:42px;height:42px;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;font-style:italic;color:var(--ouro);font-size:19px;letter-spacing:0}
+.menu{display:flex;align-items:center;gap:26px;font-size:14.5px;font-weight:500}
+.menu a:not(.btn){text-decoration:none;color:var(--claro-2)}
+.menu a:not(.btn):hover{color:var(--ouro)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+@media (max-width:400px){.marca span{display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.zap .btn{box-shadow:0 16px 30px -14px #000}
+.rodape{padding:46px 0 40px;background:#1A110D;color:rgba(246,239,230,.68);font-size:14px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{color:var(--claro);text-decoration:none}
+
+/* ===== 5. SEÇÕES DA MIRELA ===== */
+/* hero: o retrato com as linhas douradas de mapeamento de proporção, que se desenham com a rolagem */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;background:radial-gradient(80% 70% at 80% 30%,#3A2920 0%,var(--cafe) 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(34px,5vw,70px);align-items:center;width:100%}
+.hero h1{margin:22px 0 24px}
+.hero .sub{font-size:clamp(18px,1.6vw,20px);color:var(--claro-2);max-width:500px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.credenciais{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.credenciais span{padding:8px 14px;border-radius:99px;border:1px solid rgba(210,176,122,.35);font-size:13.5px;color:var(--claro-2)}
+.retrato{position:relative;width:min(100%,430px);margin:0 auto;aspect-ratio:166/310}
+.retrato .moldura{position:absolute;inset:0;border-radius:220px 220px 18px 18px;overflow:hidden;box-shadow:0 40px 80px -40px #000}
+.retrato .moldura img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.retrato svg.mapa{position:absolute;inset:-6% -10%;width:120%;height:112%;pointer-events:none;overflow:visible}
+.mapa path,.mapa line,.mapa circle{fill:none;stroke:var(--ouro);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.mapa .pt{fill:var(--ouro);stroke:none}
+.retrato .selo{position:absolute;left:-18px;bottom:46px;padding:14px 18px;border-radius:14px;background:rgba(36,24,18,.82);border:1px solid rgba(210,176,122,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:13px;line-height:1.4;color:var(--claro-2)}
+.retrato .selo b{display:block;font-family:var(--display);font-size:24px;font-weight:600;color:var(--ouro)}
+@media (max-width:900px){
+  .hero{min-height:auto;padding:110px 0 60px}
+  .hero .wrap{grid-template-columns:1fr}
+  .retrato{width:min(78%,340px)}
+  .retrato .selo{left:-10px}
+}
+
+/* princípio */
+.principio{text-align:center}
+.principio blockquote{max-width:860px;margin:0 auto;font-family:var(--display);font-size:clamp(30px,4vw,50px);line-height:1.15;font-style:italic}
+.principio blockquote b{font-style:normal;font-weight:600;color:var(--ouro-escuro)}
+.principio p{margin-top:22px;color:var(--texto-3);letter-spacing:.18em;text-transform:uppercase;font-size:13px;font-weight:700}
+
+/* procedimentos */
+.abas{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.abas button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid rgba(42,29,23,.22);background:transparent;color:var(--texto);font:600 14.5px/1 var(--corpo);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.abas button:hover{border-color:var(--ouro-escuro)}
+.abas button[aria-pressed="true"]{background:var(--cafe);border-color:var(--cafe);color:var(--claro)}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.proc{padding:28px 26px;display:flex;flex-direction:column;gap:12px}
+.proc[hidden]{display:none}
+.proc .area{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro-escuro)}
+.proc p{color:var(--texto-2);font-size:15.5px;line-height:1.6;flex:1}
+.proc a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:14.5px;text-decoration:none;color:var(--cafe)}
+.proc a::after{content:"→";transition:transform .25s}
+.proc a:hover::after{transform:translateX(4px)}
+.nota{margin-top:30px;color:var(--texto-3);font-size:14.5px;max-width:760px}
+
+/* sobrancelhas e olhar */
+.olhar .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.olhar .foto{border-radius:var(--raio);overflow:hidden;aspect-ratio:249/208;box-shadow:0 40px 80px -40px #000}
+.olhar .foto img{width:100%;height:100%;object-fit:cover}
+.olhar ul{list-style:none;margin:26px 0 30px;display:grid;gap:12px}
+.olhar li{display:flex;gap:14px;align-items:baseline;color:var(--claro-2)}
+.olhar li b{color:var(--claro);font-weight:700}
+.olhar li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--ouro);transform:translateY(-2px)}
+@media (max-width:900px){.olhar .wrap{grid-template-columns:1fr}}
+
+/* sobre */
+.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.sobre p+p{margin-top:16px}
+.sobre .texto p{color:var(--texto-2)}
+.fatos{display:grid;gap:14px}
+.fato{padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.fato .n{font-family:var(--display);font-size:40px;line-height:1;color:var(--ouro-escuro);min-width:64px}
+.fato p{color:var(--texto-2);font-size:15.5px}
+@media (max-width:900px){.sobre .wrap{grid-template-columns:1fr}}
+
+/* avaliação, passo a passo */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:p}
+.passo{padding:30px 26px}
+.passo h3::before{counter-increment:p;content:"0" counter(p);display:block;font-family:var(--corpo);font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--ouro);margin-bottom:14px}
+.passo p{color:var(--claro-2);margin-top:10px}
+@media (max-width:800px){.passos{grid-template-columns:1fr}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.onde .vidro{padding:clamp(26px,4vw,40px)}
+.onde p{color:var(--texto-2)}
+.onde h3{margin-bottom:12px}
+@media (max-width:800px){.onde{grid-template-columns:1fr}}
+
+/* perguntas */
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid rgba(42,29,23,.15)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;position:relative;font-family:var(--display);font-size:clamp(21px,2vw,25px);font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:18px;font-family:var(--corpo);font-size:26px;color:var(--ouro-escuro);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 22px;color:var(--texto-2);max-width:680px}
+
+/* final */
+.final{text-align:center}
+.final .caixa{padding:clamp(44px,7vw,84px) clamp(20px,5vw,60px);max-width:880px;margin:0 auto}
+.final .mono{width:86px;height:86px;margin:0 auto 24px;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;font-family:var(--display);font-style:italic;font-size:36px;color:var(--ouro)}
+.final p{color:var(--claro-2);margin:18px auto 32px;max-width:520px;font-size:18.5px}
+.final .acoes{justify-content:center}
+
+/* ===== 6. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;border-radius:var(--raio);background:linear-gradient(160deg,var(--creme-2),var(--ouro));color:var(--texto-3);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed #C0392B;outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#fff;color:#8E2A1F;border:1px dashed #C0392B;font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg class="svg-defs" aria-hidden="true"><symbol id="ico-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio"><span class="mono" aria-hidden="true">MR</span><span>Mirela Rzatki</span></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#procedimentos">Procedimentos</a>
+      <a href="#olhar">Sobrancelhas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#onde">Como chegar</a>
+      <a class="btn btn-ouro" href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero escuro" id="inicio">
+    <div class="wrap">
+      <div class="revela">
+        <span class="olho">Estética avançada · Florianópolis</span>
+        <h1>Valorizar o que <em>já existe</em> em você</h1>
+        <p class="sub">Sou a Dra. Mirela Rzatki, biomédica esteta. Antes de indicar qualquer procedimento, eu avalio o seu rosto, a sua pele e o que faz sentido para você.</p>
+        <div class="acoes">
+          <a class="btn btn-ouro" href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Agendar minha avaliação</a>
+          <a class="btn btn-linha" href="#procedimentos">Ver procedimentos</a>
+        </div>
+        <div class="credenciais">
+          <span>CRBM5 012357</span>
+          <span>Pós em injetáveis facial e corporal</span>
+          <span>11 anos na estética</span>
+        </div>
+      </div>
+
+      <div class="retrato revela">
+        <div class="moldura"><img src="img/mirela-retrato.webp" alt="Retrato da Dra. Mirela Rzatki, biomédica esteta" width="166" height="310"></div>
+        <svg class="mapa" viewBox="0 0 120 112" preserveAspectRatio="none" aria-hidden="true">
+          <line class="traco" x1="8" y1="22" x2="112" y2="22"/>
+          <line class="traco" x1="60" y1="2" x2="60" y2="58"/>
+          <path class="traco" d="M34 30 Q60 6 86 30"/>
+          <path class="traco" d="M30 44 Q60 70 90 44"/>
+          <circle class="traco" cx="60" cy="31" r="20"/>
+          <circle class="pt" cx="44" cy="22" r=".9"/><circle class="pt" cx="76" cy="22" r=".9"/><circle class="pt" cx="60" cy="38" r=".9"/>
+        </svg>
+        <div class="selo"><b>Avaliação</b>antes de qualquer indicação</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao principio" aria-label="Como a Mirela trabalha">
+    <div class="wrap revela">
+      <blockquote>“Estética nunca foi só aplicar um procedimento. É <b>avaliar antes de indicar</b>.”</blockquote>
+      <p>Dra. Mirela Rzatki</p>
+    </div>
+  </section>
+
+  <section class="secao" id="procedimentos" aria-labelledby="t-proc" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Procedimentos</span>
+        <h2 id="t-proc">O que eu faço no <em>consultório</em></h2>
+        <p>Cada procedimento tem o próprio botão: a sua dúvida já chega no meu WhatsApp. A indicação, a quantidade e o valor são definidos na avaliação.</p>
+      </div>
+
+      <div class="abas" role="group" aria-label="Filtrar procedimentos" id="abas" hidden>
+        <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-f="injetaveis" aria-pressed="false">Injetáveis</button>
+        <button type="button" data-f="pele" aria-pressed="false">Pele</button>
+        <button type="button" data-f="olhar" aria-pressed="false">Sobrancelhas e olhar</button>
+      </div>
+
+      <div class="lista" id="lista">
+        <article class="proc vidro revela" data-cat="injetaveis">
+          <span class="area">Injetáveis</span>
+          <h3>Toxina botulínica</h3>
+          <p>Suaviza as linhas de expressão da testa e dos olhos, para um olhar mais descansado. Também atendo homens.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20toxina%20botul%C3%ADnica." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="injetaveis">
+          <span class="area">Injetáveis</span>
+          <h3>Preenchimento</h3>
+          <p class="confirmar" data-nota="Confirmar as áreas em que a Mirela faz preenchimento (lábios, olheiras, mandíbula…). Os posts mostram lábios.">Repõe volume e contorno em áreas como os lábios, respeitando a proporção de cada rosto.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20preenchimento." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="injetaveis">
+          <span class="area">Injetáveis</span>
+          <h3>Bioestimulador de colágeno</h3>
+          <p>Estimula a produção de colágeno da própria pele, que vai ganhando firmeza aos poucos.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20bioestimulador%20de%20col%C3%A1geno." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="injetaveis">
+          <span class="area">Corpo</span>
+          <h3>PEIM</h3>
+          <p class="confirmar" data-nota="Confirmar como a Mirela descreve o PEIM (microvasos e vasinhos das pernas).">Tratamento para os vasinhos aparentes das pernas.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20PEIM." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="pele">
+          <span class="area">Pele</span>
+          <h3>Jato de plasma</h3>
+          <p class="confirmar" data-nota="Confirmar para quais indicações a Mirela usa o jato de plasma (pálpebras, rugas finas, manchas).">Tecnologia usada para tratar a pele em áreas delicadas, como ao redor dos olhos.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20jato%20de%20plasma." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="pele">
+          <span class="area">Pele</span>
+          <h3>Limpeza de pele e peelings</h3>
+          <p class="confirmar" data-nota="Os peelings (hidratação, antienvelhecimento, fios de seda, multifirmador) apareceram num pacote da Black November. Confirmar se continuam no cardápio.">Limpeza profunda e peelings para hidratar, renovar e cuidar da pele no dia a dia.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20limpeza%20de%20pele." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="olhar">
+          <span class="area">Sobrancelhas e olhar</span>
+          <h3>Design de sobrancelha</h3>
+          <p>Desenho feito a partir das medidas do seu rosto, para harmonizar o olhar e valorizar a expressão.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20design%20de%20sobrancelha." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="olhar">
+          <span class="area">Sobrancelhas e olhar</span>
+          <h3>Brow lamination</h3>
+          <p>Alinha e disciplina os fios da sobrancelha, que ficam penteados e com aparência mais cheia.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20brow%20lamination." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="olhar">
+          <span class="area">Sobrancelhas e olhar</span>
+          <h3>Micropigmentação de olhos</h3>
+          <p class="confirmar" data-nota="O destaque se chama 'Micro Olhos'. Confirmar se é delineado/esfumado e o nome que ela usa.">Delineado pigmentado na linha dos cílios, para o olhar ficar marcado sem maquiagem.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20micropigmenta%C3%A7%C3%A3o%20de%20olhos." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+        <article class="proc vidro revela" data-cat="olhar">
+          <span class="area">Sobrancelhas e olhar</span>
+          <h3>Cílios</h3>
+          <p class="confirmar" data-nota="Confirmar o que a Mirela faz em cílios (lash lifting, extensão…) e se ela mesma atende ou é outra profissional do espaço.">Cuidados com os cílios para completar o olhar.</p>
+          <a href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20c%C3%ADlios." target="_blank" rel="noopener">Tirar dúvidas</a>
+        </article>
+      </div>
+      <p class="nota revela">Os resultados variam de pessoa para pessoa. A indicação de cada procedimento depende da avaliação individual.</p>
+    </div>
+  </section>
+
+  <section class="secao escuro olhar" id="olhar" aria-labelledby="t-olhar">
+    <div class="wrap">
+      <div class="foto revela"><img src="img/mirela-sobrancelha.webp" alt="Detalhe de olho com sobrancelha desenhada e fios alinhados" width="249" height="208" loading="lazy"></div>
+      <div class="revela">
+        <span class="olho">Sobrancelhas e olhar</span>
+        <h2 id="t-olhar">O olhar é a primeira coisa que <em>as pessoas veem</em></h2>
+        <ul>
+          <li><span><b>Medidas do seu rosto</b>, e não um molde pronto.</span></li>
+          <li><span><b>Design, brow lamination e micropigmentação</b> no mesmo lugar.</span></li>
+          <li class="confirmar" data-nota="Ela tem um perfil só de sobrancelhas (Sobrancelhas_MirelaRzatki). Confirmar se é ela quem atende ou uma equipe."><span><b>Feito por mim</b>, do desenho ao acabamento.</span></li>
+        </ul>
+        <a class="btn btn-ouro" href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20design%20de%20sobrancelha." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Agendar minhas sobrancelhas</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao sobre" id="sobre" aria-labelledby="t-sobre">
+    <div class="wrap">
+      <div class="texto revela">
+        <span class="olho">Sobre mim</span>
+        <h2 id="t-sobre" style="margin:18px 0 24px">Ciência, técnica e <em>olhar de designer</em></h2>
+        <p>Sou biomédica esteta e designer gráfica. Essa combinação explica o meu jeito de trabalhar: unir ciência, técnica e planejamento a um olhar apurado para estética e proporção.</p>
+        <p>São 11 anos na estética, passando por diferentes áreas até chegar ao que faço hoje. A biomedicina veio para aprofundar o que eu sei de anatomia, fisiologia e avaliação.</p>
+        <p>Observo detalhes, estudo e planejo cada atendimento. Para mim, cuidar da beleza é valorizar a individualidade de cada pessoa.</p>
+      </div>
+      <div class="fatos">
+        <div class="fato vidro revela"><span class="n">11</span><p>anos de experiência na área da estética</p></div>
+        <div class="fato vidro revela"><span class="n" style="font-size:26px">CRBM5</span><p>Registro 012357 no Conselho Regional de Biomedicina</p></div>
+        <div class="fato vidro revela"><span class="n" style="font-size:26px">Pós</span><p>Pós-graduação em injetáveis facial e corporal</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao escuro" id="avaliacao" aria-labelledby="t-aval">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Sua primeira vez</span>
+        <h2 id="t-aval">Como funciona a <em>avaliação</em></h2>
+      </div>
+      <div class="passos">
+        <div class="passo vidro revela"><h3>Você me chama</h3><p>Pelo WhatsApp, conte o que te incomoda e escolha o melhor horário.</p></div>
+        <div class="passo vidro revela"><h3>Eu avalio</h3><p>No consultório, olho o seu rosto, a sua pele e o seu histórico antes de indicar qualquer coisa.</p></div>
+        <div class="passo vidro revela"><h3>Montamos o plano</h3><p class="confirmar" data-nota="Confirmar se a avaliação é cobrada e se o procedimento pode ser feito no mesmo dia.">Você sai sabendo o que faz sentido para você, quantas sessões e o valor.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="onde" aria-labelledby="t-onde">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Como chegar</span>
+        <h2 id="t-onde">Na <em>Trindade</em>, em Florianópolis</h2>
+      </div>
+      <div class="onde">
+        <div class="vidro revela">
+          <h3>Espaço Lilian Satte</h3>
+          <p class="confirmar" data-nota="A bio diz Rua Lauro Linhares, 729; a ficha do Google tinha o nº 1346, sala 04. Confirmar o endereço certo.">Rua Lauro Linhares, 729<br>Trindade, Florianópolis/SC</p>
+          <a class="btn btn-cafe" style="margin-top:22px" href="https://maps.google.com/?q=Rua+Lauro+Linhares+729+Trindade+Florian%C3%B3polis" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+        <div class="vidro revela">
+          <h3>Atendimento</h3>
+          <p class="confirmar" data-nota="Confirmar dias e horários de atendimento.">Com hora marcada. Os horários livres são passados pelo WhatsApp.</p>
+          <a class="btn btn-ouro" style="margin-top:22px" href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Ver horários</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Dúvidas</span>
+        <h2 id="t-faq">Antes de <em>agendar</em></h2>
+      </div>
+      <div class="faq revela">
+        <details><summary>Preciso saber qual procedimento eu quero?</summary><p>Não. Você pode chegar só com o que te incomoda. A indicação sai da avaliação.</p></details>
+        <details><summary>Quanto custa?</summary><p>O valor depende do procedimento e da quantidade indicada para você. Eu passo tudo pelo WhatsApp ou na avaliação.</p></details>
+        <details><summary>Vou ficar com aparência artificial?</summary><p>O meu trabalho parte das proporções do seu rosto, para valorizar o que já existe em você.</p></details>
+        <details><summary>Atende homens?</summary><p>Sim. A toxina botulínica, por exemplo, também é procurada por homens.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao escuro final" id="final">
+    <div class="wrap">
+      <div class="caixa vidro revela">
+        <div class="mono" aria-hidden="true">MR</div>
+        <h2>Vamos conversar sobre <em>você?</em></h2>
+        <p>Me conte o que te incomoda e eu te digo o que faz sentido. Sem compromisso.</p>
+        <div class="acoes">
+          <a class="btn btn-ouro" href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Agendar avaliação</a>
+          <a class="btn btn-linha" href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20as%20mentorias." target="_blank" rel="noopener">Sou profissional: mentorias</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>Dra. Mirela Rzatki · Biomédica esteta · CRBM5 012357<br><a href="https://www.instagram.com/mirelarzatki_esteticaavancada/" target="_blank" rel="noopener">@mirelarzatki_esteticaavancada</a></div>
+    <div>Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-ouro" href="https://wa.me/5548999819507?text=Oi%2C%20Mirela%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Agendar avaliação pelo WhatsApp"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Agendar</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com a cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // filtro dos procedimentos (sem JavaScript, tudo aparece)
+  var abas = $('#abas');
+  if (abas) {
+    abas.hidden = false;
+    var botoes = $$('#abas button'), itens = $$('#lista .proc');
+    botoes.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.dataset.f;
+        botoes.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        itens.forEach(function (p) {
+          p.hidden = !(f === 'todos' || p.dataset.cat === f);
+          if (!p.hidden) p.classList.add('visivel');
+        });
+      });
+    });
+  }
+
+  // revelar ao entrar na tela
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  // efeito principal: as linhas douradas de proporção se desenham sobre o retrato
+  var tracos = $$('.mapa .traco');
+  tracos.forEach(function (t) {
+    var L = t.getTotalLength ? t.getTotalLength() : 200;
+    t.style.strokeDasharray = L; t.dataset.l = L;
+    if (calmo) t.style.strokeDashoffset = 0;
+  });
+  var inicio = performance.now();
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), pedido = false;
+  function quadro(agora) {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo) return;
+    // desenha sozinho na entrada (1,6 s) e some aos poucos ao rolar
+    var entrada = Math.min(1, ((agora || performance.now()) - inicio) / 1600);
+    var saida = Math.max(0, 1 - y / (h * 0.9));
+    tracos.forEach(function (t, i) {
+      var p = Math.max(0, Math.min(1, entrada * 1.4 - i * 0.08)) * saida;
+      t.style.strokeDashoffset = t.dataset.l * (1 - p);
+    });
+    if (entrada < 1) agendar();
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  agendar();
+})();
+</script>
+</body>
+</html>

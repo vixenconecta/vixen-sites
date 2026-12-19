@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>LC Confeitaria · bolos personalizados em buttercream em Balneário Camboriú</title>
+<meta name="description" content="Catálogo da LC Confeitaria: bentô cakes, bolos personalizados, vintage e de Natal, decorados à mão em buttercream em Balneário Camboriú. Escolha o modelo e peça pelo WhatsApp.">
+<meta name="theme-color" content="#F4EEE3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23F4EEE3'/%3E%3Ctext x='50' y='64' font-family='Georgia,serif' font-size='42' text-anchor='middle' fill='%233F4A2F'%3ELC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · catálogo digital feito pela Vixen Conecta para apresentar à LC Confeitaria.
+  Fonte do conteúdo: Instagram @leticiacconfeitaria e a ficha do Google (diagnóstico de 10/12/2026).
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS · creme e verde-oliva do logo, rosa de buttercream ===== */
+:root{
+  --fundo:#F4EEE3; --papel:#FBF8F2; --creme:#EAE1D1; --rosa:#F1D9D6;
+  --oliva:#3F4A2F; --oliva-2:#56633F; --cereja:#A8323A;
+  --texto:#2E2A22; --texto-2:rgba(46,42,34,.80); --texto-3:rgba(46,42,34,.62);
+  --linha:rgba(46,42,34,.12);
+  --display:"Bodoni Moda", Didot, Georgia, serif;
+  --corpo:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --raio:22px; --max:1160px;
+  --sombra:0 30px 60px -32px rgba(63,74,47,.38), 0 10px 22px -16px rgba(63,74,47,.25);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;letter-spacing:-.01em}
+h1{font-size:clamp(44px,6.6vw,88px)}
+h2{font-size:clamp(34px,4.6vw,58px)}
+h3{font-size:clamp(21px,2vw,25px);line-height:1.15}
+h1 em,h2 em{font-style:italic;color:var(--oliva-2)}
+.olho{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--oliva)}
+.olho::before{content:"";width:26px;height:1px;background:currentColor}
+section[id]{scroll-margin-top:90px}
+.svg-defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* ===== 3. KIT ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:99px;border:0;font-family:inherit;font-weight:500;font-size:16px;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn-oliva{background:var(--oliva);color:#fff;box-shadow:0 14px 28px -16px var(--oliva)}
+.btn-oliva:hover{transform:translateY(-2px);background:var(--oliva-2)}
+.btn-linha{background:transparent;color:var(--oliva);border:1px solid rgba(63,74,47,.35)}
+.btn-linha:hover{background:var(--papel)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--oliva);outline-offset:3px}
+.vidro{position:relative;border-radius:var(--raio);border:1px solid rgba(255,255,255,.8);background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.45));-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);box-shadow:inset 0 1px 0 #fff,var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(251,248,242,.96)}}
+html.js .revela{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(80px,10vw,128px) 0}
+.cab{max-width:700px;margin-bottom:46px}
+.cab .olho{margin-bottom:16px}
+.cab p{margin-top:18px;color:var(--texto-2);font-size:18.5px}
+
+/* motivo: o babado de buttercream (borda pitanga feita com o bico) */
+.babado{display:block;width:100%;height:22px;color:var(--papel);background:
+  radial-gradient(circle at 11px 0,currentColor 10px,transparent 10.5px) 0 0/22px 22px repeat-x}
+.babado.inv{transform:scaleY(-1)}
+
+/* ===== 4. TOPO, BOTÃO FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s,box-shadow .35s}
+.topo.solido .barra{background:rgba(251,248,242,.78);border-color:rgba(255,255,255,.8);box-shadow:var(--sombra);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-size:20px;color:var(--oliva)}
+.marca img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu a:not(.btn):hover{color:var(--oliva)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:15px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+@media (max-width:380px){.marca span{display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;background:var(--oliva);color:rgba(255,255,255,.75);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{color:#fff;text-decoration:none}
+
+/* ===== 5. SEÇÕES DA LC ===== */
+/* hero: foto em arco, com uma pilha de bolos que abre com a rolagem */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;background:radial-gradient(110% 70% at 80% 10%,#fff 0%,var(--fundo) 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center;width:100%}
+.hero h1{margin:20px 0 22px}
+.hero .sub{font-size:clamp(18px,1.6vw,20.5px);color:var(--texto-2);max-width:520px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.provas{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:30px;font-size:15px;color:var(--texto-2)}
+.provas b{color:var(--texto);font-weight:600}
+.estrela{color:#C08A2A;letter-spacing:1px}
+
+.pilha{position:relative;width:min(100%,470px);aspect-ratio:4/5;margin:0 auto}
+.pilha figure{position:absolute;margin:0;border-radius:200px 200px 18px 18px;overflow:hidden;background:var(--creme);box-shadow:0 0 0 8px var(--papel),var(--sombra);will-change:transform}
+.pilha img{width:100%;height:100%;object-fit:cover}
+.pilha .p1{inset:0 12% 6% 12%;z-index:3}
+.pilha .p2{width:44%;aspect-ratio:4/5;left:-4%;bottom:-2%;z-index:4;border-radius:18px;transform:rotate(-6deg)}
+.pilha .p3{width:40%;aspect-ratio:4/5;right:-4%;top:8%;z-index:2;border-radius:18px;transform:rotate(7deg)}
+.selo{position:absolute;z-index:5;right:2%;bottom:10%;width:118px;height:118px;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--oliva);color:#fff;font-family:var(--display);font-style:italic;font-size:17px;line-height:1.15;padding:14px;box-shadow:0 0 0 6px var(--papel),var(--sombra)}
+@media (max-width:900px){
+  .hero{min-height:auto;padding:110px 0 56px}
+  .hero .wrap{grid-template-columns:1fr}
+  .pilha{width:min(86%,400px)}
+  .selo{width:100px;height:100px;font-size:15px}
+}
+
+/* faixa */
+.faixa{background:var(--oliva);color:var(--fundo);padding:15px 0;overflow:hidden}
+.faixa .trilho{display:flex;gap:40px;width:max-content;font-family:var(--display);font-style:italic;font-size:clamp(20px,2.4vw,27px);white-space:nowrap}
+.faixa .trilho span::after{content:"·";margin-left:40px;opacity:.6}
+html.js .faixa .trilho{animation:corre 40s linear infinite}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* natal */
+.natal{padding:clamp(56px,7vw,90px) 0 0}
+.natal .caixa{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px 34px;padding:clamp(22px,3.5vw,36px)}
+.natal .mini{display:flex}
+.natal .mini img{width:92px;height:110px;object-fit:cover;border-radius:60px 60px 12px 12px;box-shadow:0 0 0 4px var(--papel)}
+.natal .mini img+img{margin-left:-22px}
+.natal h2{font-size:clamp(28px,3.4vw,40px)}
+.natal p{color:var(--texto-2);margin-top:8px;max-width:520px}
+@media (max-width:800px){.natal .caixa{grid-template-columns:1fr}}
+
+/* vitrine */
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.filtros button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid rgba(46,42,34,.18);background:rgba(255,255,255,.55);color:var(--texto);font:500 15px/1 var(--corpo);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.filtros button:hover{border-color:var(--oliva)}
+.filtros button[aria-pressed="true"]{background:var(--oliva);border-color:var(--oliva);color:#fff}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.bolo{display:flex;flex-direction:column;background:var(--papel);border-radius:var(--raio);box-shadow:var(--sombra);overflow:hidden;transition:transform .3s}
+.bolo:hover{transform:translateY(-4px)}
+.bolo[hidden]{display:none}
+.bolo .ft{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--creme);border-radius:160px 160px 0 0;margin:12px 12px 0}
+.bolo .ft img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.bolo:hover .ft img{transform:scale(1.05)}
+.bolo .cat{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);padding:6px 12px;border-radius:99px;background:rgba(251,248,242,.92);font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--oliva);white-space:nowrap}
+.bolo .tx{display:flex;flex-direction:column;gap:8px;padding:20px 20px 22px;flex:1;text-align:center}
+.bolo p{color:var(--texto-2);font-size:15.5px;line-height:1.5;flex:1}
+.bolo .btn{margin-top:10px;min-height:48px;font-size:15px;width:100%}
+.aviso{margin-top:28px;color:var(--texto-3);font-size:15px}
+
+/* tamanhos e sabores */
+.tamanhos{background:var(--papel)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{padding:clamp(26px,4vw,40px)}
+.card h3{margin-bottom:14px}
+.card ul{list-style:none;display:grid;gap:10px}
+.card li{display:flex;gap:12px;align-items:baseline;color:var(--texto-2)}
+.card li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--rosa);box-shadow:0 0 0 2px var(--oliva-2);transform:translateY(-1px)}
+.card .btn{margin-top:24px}
+@media (max-width:800px){.duas{grid-template-columns:1fr}}
+
+/* feito à mão */
+.mao{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.mao figure{margin:0;border-radius:200px 200px 22px 22px;overflow:hidden;box-shadow:0 0 0 8px var(--papel),var(--sombra);aspect-ratio:4/5;max-width:420px}
+.mao figure img{width:100%;height:100%;object-fit:cover}
+.mao blockquote{font-family:var(--display);font-style:italic;font-size:clamp(24px,2.8vw,34px);line-height:1.25;color:var(--oliva);margin:20px 0}
+.mao p{color:var(--texto-2);font-size:18px}
+@media (max-width:800px){.mao{grid-template-columns:1fr}.mao figure{max-width:340px;margin:0 auto}}
+
+/* como encomendar */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:p}
+.passo{padding:30px 26px}
+.passo h3::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--rosa);color:var(--oliva);font-family:var(--display);font-size:24px;margin-bottom:18px}
+.passo p{color:var(--texto-2);margin-top:10px}
+@media (max-width:800px){.passos{grid-template-columns:1fr}}
+
+/* onde */
+.onde{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.onde .card p{color:var(--texto-2)}
+.nota{display:flex;align-items:baseline;gap:12px;margin:4px 0 8px}
+.nota strong{font-family:var(--display);font-size:60px;font-weight:400;line-height:1;color:var(--oliva)}
+@media (max-width:800px){.onde{grid-template-columns:1fr}}
+
+/* final */
+.final{text-align:center;background:var(--rosa)}
+.final .caixa{padding:clamp(40px,7vw,80px) clamp(20px,5vw,60px);max-width:860px;margin:0 auto}
+.final .logo{width:110px;height:110px;border-radius:50%;margin:0 auto 22px;box-shadow:0 0 0 6px var(--papel),var(--sombra)}
+.final p{color:var(--texto-2);margin:16px auto 30px;max-width:520px;font-size:18.5px}
+
+/* ===== 6. MODO REVISÃO E MENOS MOVIMENTO (não mexer) ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--creme),var(--rosa));border:1px dashed rgba(46,42,34,.25);color:var(--texto-3);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--cereja);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#fff;color:var(--cereja);border:1px dashed var(--cereja);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg class="svg-defs" aria-hidden="true"><symbol id="ico-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio"><img src="img/lc-logo.webp" alt="" width="46" height="46"><span>LC Confeitaria</span></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#vitrine">Vitrine</a>
+      <a href="#tamanhos">Tamanhos e sabores</a>
+      <a href="#como-encomendar">Como encomendar</a>
+      <a href="#onde">Onde estamos</a>
+      <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Encomendar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div class="revela">
+        <span class="olho">Balneário Camboriú · SC</span>
+        <h1>Cada bolo é uma <em>história</em></h1>
+        <p class="sub">Bolos personalizados e bentô cakes decorados à mão em buttercream. Escolha o modelo, conte a sua ideia e a Letícia cria o seu.</p>
+        <div class="acoes">
+          <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Fazer minha encomenda</a>
+          <a class="btn btn-linha" href="#vitrine">Ver os modelos</a>
+        </div>
+        <div class="provas">
+          <span class="confirmar" data-nota="Nota e número de avaliações da ficha do Google em 10/12/2026. Atualizar antes de publicar."><b class="estrela" aria-hidden="true">★★★★★</b> <b>5,0</b> no Google · 27 avaliações</span>
+          <span><b>19,6 mil</b> pessoas acompanham no Instagram</span>
+        </div>
+      </div>
+
+      <div class="pilha revela" id="pilha">
+        <figure class="p3" data-prof="-0.6"><img src="img/lc-floral.webp" alt="Bolo branco decorado com rosinhas e folhas pintadas em buttercream" width="249" height="295"></figure>
+        <figure class="p1" data-prof="0.25"><img src="img/lc-vintage-30.webp" alt="Bolo vintage de três andares em tom rosado, com babados e cerejas, para um aniversário de 30 anos" width="249" height="295"></figure>
+        <figure class="p2" data-prof="0.7"><img src="img/lc-bento-leao.webp" alt="Bentô cake com um leãozinho desenhado na tampa, ao lado de um bebê" width="249" height="295"></figure>
+        <div class="selo">feito à mão em buttercream</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true">
+    <div class="trilho">
+      <span>Bentô cakes</span><span>Bolos personalizados</span><span>Vintage cakes</span><span>Bolos de Natal</span><span>Ilustrado à mão</span><span>Buttercream</span>
+      <span>Bentô cakes</span><span>Bolos personalizados</span><span>Vintage cakes</span><span>Bolos de Natal</span><span>Ilustrado à mão</span><span>Buttercream</span>
+    </div>
+  </div>
+
+  <section class="natal" aria-labelledby="t-natal">
+    <div class="wrap">
+      <div class="caixa vidro revela">
+        <div class="mini"><img src="img/lc-natal-cerejas.webp" alt="Fatia de bolo de chocolate com cerejas, decorado para o Natal" width="249" height="295"><img src="img/lc-natal-papai-noel.webp" alt="Bolo branco com Papai Noel e renas desenhados em buttercream" width="249" height="295"></div>
+        <div>
+          <span class="olho">Natal</span>
+          <h2 id="t-natal">O bolo da <em>ceia</em> desenhado à mão</h2>
+          <p class="confirmar" data-nota="Confirmar até que dia a LC aceita encomendas de Natal e Ano Novo.">As datas de fim de ano são as primeiras a fechar. Garanta a sua com antecedência.</p>
+        </div>
+        <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20de%20Natal." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Reservar minha data</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="vitrine" aria-labelledby="t-vitrine">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Vitrine</span>
+        <h2 id="t-vitrine">Escolha o estilo do <em>seu</em> bolo</h2>
+        <p>Cada modelo tem o próprio botão: a mensagem já chega no WhatsApp da Letícia dizendo o que você quer.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar a vitrine" id="filtros" hidden>
+        <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-f="bento" aria-pressed="false">Bentô cake</button>
+        <button type="button" data-f="personalizado" aria-pressed="false">Personalizados</button>
+        <button type="button" data-f="vintage" aria-pressed="false">Vintage</button>
+        <button type="button" data-f="natal" aria-pressed="false">Natal</button>
+      </div>
+
+      <div class="grade" id="grade">
+        <article class="bolo revela" data-cat="bento">
+          <div class="ft"><img src="img/lc-bento-leao.webp" alt="Bentô cake na caixinha, com um leão desenhado na tampa de buttercream" width="249" height="295" loading="lazy"><span class="cat">Bentô cake</span></div>
+          <div class="tx">
+            <h3>Bentô cake</h3>
+            <p>O bolinho na caixinha, com um desenho só seu na tampa. Para presentear ou comemorar a dois.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bent%C3%B4%20cake." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+
+        <article class="bolo revela" data-cat="personalizado">
+          <div class="ft"><img src="img/lc-aniversario.webp" alt="Bolo branco de dois andares com Happy Birthday colorido e topo com a foto do aniversariante" width="249" height="295" loading="lazy"><span class="cat">Aniversário</span></div>
+          <div class="tx">
+            <h3>Bolo de aniversário</h3>
+            <p>Confeitos coloridos e letras feitas no bico, nas cores da festa.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20personalizado%20de%20anivers%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+
+        <article class="bolo revela" data-cat="personalizado">
+          <div class="ft"><img src="img/lc-tematico.webp" alt="Bolo branco com Pikachu e Jigglypuff desenhados em buttercream" width="249" height="295" loading="lazy"><span class="cat">Temático</span></div>
+          <div class="tx">
+            <h3>Bolo temático ilustrado</h3>
+            <p>O personagem preferido desenhado à mão livre, direto no buttercream.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20tem%C3%A1tico." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+
+        <article class="bolo revela" data-cat="personalizado">
+          <div class="ft"><img src="img/lc-floral.webp" alt="Bolo branco com rosinhas cor-de-rosa e folhas verdes" width="249" height="295" loading="lazy"><span class="cat">Floral</span></div>
+          <div class="tx">
+            <h3>Bolo com flores</h3>
+            <p>Rosinhas e folhas pintadas no bolo branco. Delicado para qualquer idade.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20com%20flores." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+
+        <article class="bolo revela" data-cat="vintage">
+          <div class="ft"><img src="img/lc-vintage-30.webp" alt="Bolo vintage rosado de três andares com babados e cerejas" width="249" height="295" loading="lazy"><span class="cat">Vintage</span></div>
+          <div class="tx">
+            <h3>Vintage em andares</h3>
+            <p>Babados, cerejas e camadas de buttercream para as festas grandes.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20vintage." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+
+        <article class="bolo revela" data-cat="vintage">
+          <div class="ft"><img src="img/lc-retangular-ursinho.webp" alt="Bolo retangular rosa com laço xadrez, ursinho e patinho desenhados" width="249" height="255" loading="lazy"><span class="cat">Vintage</span></div>
+          <div class="tx">
+            <h3>Vintage retangular</h3>
+            <p>Babados, laço e desenhos fofos. Perfeito para chá de bebê e primeiro aninho.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20vintage." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+
+        <article class="bolo revela" data-cat="natal">
+          <div class="ft"><img src="img/lc-natal-papai-noel.webp" alt="Bolo branco com Papai Noel, renas e Merry Christmas desenhados" width="249" height="295" loading="lazy"><span class="cat">Natal</span></div>
+          <div class="tx">
+            <h3>Bolo de Natal ilustrado</h3>
+            <p>Papai Noel, renas e o recado que você quiser, desenhados à mão.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20de%20Natal." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+
+        <article class="bolo revela" data-cat="natal">
+          <div class="ft"><img src="img/lc-natal-cerejas.webp" alt="Bolo de chocolate com cerejas e acabamento vermelho e verde, com uma fatia cortada" width="249" height="295" loading="lazy"><span class="cat">Natal</span></div>
+          <div class="tx">
+            <h3>Bolo de Natal com cerejas</h3>
+            <p>Massa de chocolate, cerejas no topo e o acabamento vermelho e verde da ceia.</p>
+            <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20um%20bolo%20de%20Natal." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Quero este</a>
+          </div>
+        </article>
+      </div>
+      <p class="aviso revela">Valores e datas livres são passados no WhatsApp.</p>
+    </div>
+  </section>
+
+  <span class="babado" aria-hidden="true"></span>
+  <section class="secao tamanhos" id="tamanhos" aria-labelledby="t-tamanhos">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Tamanhos e sabores</span>
+        <h2 id="t-tamanhos">Antes de chamar, já saiba o <em>que pedir</em></h2>
+        <p>Com o tamanho e o sabor escolhidos, o orçamento sai na hora.</p>
+      </div>
+      <div class="duas">
+        <div class="card vidro revela">
+          <h3>Tamanhos</h3>
+          <ul class="confirmar" data-nota="A LC não divulga os tamanhos no Instagram. Pedir a lista (diâmetro, andares e quantas pessoas serve cada um).">
+            <li>Bentô cake: o bolinho individual, na caixinha</li>
+            <li>Bolos de um andar, em alturas diferentes</li>
+            <li>Bolos de dois ou três andares, para festas maiores</li>
+          </ul>
+          <a class="btn btn-linha" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20saber%20os%20tamanhos%20e%20sabores." target="_blank" rel="noopener">Perguntar o tamanho certo</a>
+        </div>
+        <div class="card vidro revela">
+          <h3>Sabores</h3>
+          <ul class="confirmar" data-nota="Pedir a lista de massas e recheios. A página mostra só o que aparece nos posts (massa de chocolate e cobertura de buttercream).">
+            <li>Massa de chocolate, como a do bolo de Natal com cerejas</li>
+            <li>Cobertura e decoração em buttercream</li>
+            <li>Os outros sabores e recheios a Letícia passa no WhatsApp</li>
+          </ul>
+          <a class="btn btn-linha" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20saber%20os%20tamanhos%20e%20sabores." target="_blank" rel="noopener">Ver todos os sabores</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <span class="babado inv" aria-hidden="true"></span>
+
+  <section class="secao" aria-labelledby="t-mao">
+    <div class="wrap mao">
+      <figure class="revela"><img src="img/lc-leticia.webp" alt="Letícia sorrindo com uma caixa de bolo nas mãos, na cozinha da LC" width="249" height="295" loading="lazy"></figure>
+      <div class="revela">
+        <span class="olho">Feito à mão</span>
+        <h2 id="t-mao">A tela é o bolo, a tinta é o <em>buttercream</em></h2>
+        <blockquote>Traço por traço, cada detalhe é ilustrado à mão livre.</blockquote>
+        <p>O desenho do seu bolo é feito na hora, à mão livre, direto no buttercream, pelas mãos da Letícia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="como-encomendar" aria-labelledby="t-encomendar" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Como encomendar</span>
+        <h2 id="t-encomendar">Três passos até a sua <em>festa</em></h2>
+      </div>
+      <div class="passos">
+        <div class="passo vidro revela"><h3>Escolha o estilo</h3><p>Toque no botão do modelo que mais combina com a sua ideia.</p></div>
+        <div class="passo vidro revela"><h3>Conte a história</h3><p>No WhatsApp, diga a data, o tema e para quantas pessoas. A Letícia passa o valor.</p></div>
+        <div class="passo vidro revela"><h3>Retire no Centro</h3><p class="confirmar" data-nota="Confirmar se é só retirada no ateliê ou se tem entrega, e com quantos dias de antecedência pedir.">Seu bolo fica pronto no ateliê, na Rua 906, no Centro de BC.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="onde" aria-labelledby="t-onde" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <span class="olho">Onde estamos</span>
+        <h2 id="t-onde">No Centro de <em>Balneário Camboriú</em></h2>
+      </div>
+      <div class="onde">
+        <div class="card vidro revela">
+          <h3>Endereço e horário</h3>
+          <p>Rua 906, 244 · Sala 02<br>Centro, Balneário Camboriú/SC</p>
+          <p class="confirmar" data-nota="Horário da ficha do Google em 10/12/2026. Confirmar com a Letícia." style="margin-top:12px">Segunda a sexta, das 13h às 18h<br>Sábado, das 9h às 12h</p>
+          <a class="btn btn-linha" style="margin-top:22px" href="https://maps.google.com/?q=LC+Confeitaria+Rua+906+244+Balne%C3%A1rio+Cambori%C3%BA" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+        <div class="card vidro revela">
+          <h3>Quem já encomendou</h3>
+          <div class="nota confirmar" data-nota="Nota e número de avaliações em 10/12/2026. Atualizar antes de publicar."><strong>5,0</strong><span><b class="estrela" aria-hidden="true">★★★★★</b><br>27 avaliações no Google</span></div>
+          <p>Veja o que os clientes contam sobre os bolos da LC.</p>
+          <a class="btn btn-linha" style="margin-top:22px" href="https://maps.google.com/?q=LC+Confeitaria+Balne%C3%A1rio+Cambori%C3%BA" target="_blank" rel="noopener">Ver avaliações</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final">
+    <div class="wrap">
+      <div class="caixa vidro revela">
+        <img class="logo" src="img/lc-logo.webp" alt="Logo da LC Confeitaria" width="110" height="110" loading="lazy">
+        <h2>Qual história o seu bolo vai <em>contar?</em></h2>
+        <p>Mande a data e a ideia. A Letícia responde com os tamanhos, os sabores e o valor.</p>
+        <a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Encomendar pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>LC Confeitaria · Balneário Camboriú/SC<br><a href="https://www.instagram.com/leticiacconfeitaria/" target="_blank" rel="noopener">@leticiacconfeitaria</a></div>
+    <div>Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-oliva" href="https://wa.me/5547996863172?text=Oi%2C%20Let%C3%ADcia%21%20Vim%20pelo%20seu%20cat%C3%A1logo%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener" aria-label="Encomendar pelo WhatsApp"><svg aria-hidden="true"><use href="#ico-zap"/></svg>Encomendar</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temMouse = matchMedia('(hover: hover)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // filtro da vitrine (sem JavaScript, tudo aparece e os botões ficam escondidos)
+  var filtros = $('#filtros');
+  if (filtros) {
+    filtros.hidden = false;
+    var botoes = $$('#filtros button'), bolos = $$('#grade .bolo');
+    botoes.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.dataset.f;
+        botoes.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        bolos.forEach(function (p) {
+          p.hidden = !(f === 'todos' || p.dataset.cat === f);
+          if (!p.hidden) p.classList.add('visivel');
+        });
+      });
+    });
+  }
+
+  // revelar ao entrar na tela
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  // efeito principal: a pilha de bolos se abre com a rolagem e acompanha o mouse
+  var fotos = $$('#pilha figure'), mx = 0, my = 0;
+  var giro = { p1: 0, p2: -6, p3: 7 };
+  if (!calmo && temMouse) addEventListener('pointermove', function (e) {
+    mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; agendar();
+  }, { passive: true });
+
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo || y > h * 1.5) return;
+    fotos.forEach(function (f) {
+      var p = parseFloat(f.dataset.prof) || 0, r = giro[f.className] || 0;
+      var abre = Math.min(y / h, 1) * 30 * p;
+      f.style.transform = 'translate3d(' + (mx * 22 * p + abre) + 'px,' + (my * 22 * p - y * 0.06 * p) + 'px,0) rotate(' + (r * (1 + y / h)) + 'deg)';
+    });
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>
