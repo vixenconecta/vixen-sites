@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Bruna Lopes · Reconstrução de sobrancelhas em Imbituba</title>
+<meta name="description" content="Há 9 anos recuperando a naturalidade das sobrancelhas. Diagnóstico preciso, tratamento personalizado e resultado natural, em Imbituba/SC.">
+<meta name="theme-color" content="#f6efe8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%236e1f2e'/%3E%3Ctext x='50' y='65' font-family='Didot,Georgia,serif' font-size='44' text-anchor='middle' fill='%23f6efe8'%3EBL%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Bruna Lopes · Reconstrução de sobrancelhas">
+<meta property="og:description" content="Resultados naturais que comunicam quem você é. Agende sua avaliação pelo WhatsApp.">
+<meta property="og:image" content="img/bruna-estudio.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · página de apresentação feita pela Vixen Conecta para a reunião com Bruna Lopes.
+  Fonte do conteúdo: prints do Instagram @brunalsobrancelhas e o lead no Super Admin.
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+/* ===== 1. TOKENS ===== */
+:root{
+  --fundo:#f6efe8; --marca:#efe2d6; --marca-2:#e7d2c2;
+  --acento:#6e1f2e; --acento-2:#b08a4e;
+  --texto:#241a17; --texto-2:rgba(36,26,23,.76); --texto-3:rgba(36,26,23,.66);
+  --borda:rgba(110,31,46,.14);
+  --display:"Bodoni Moda", Georgia, serif;
+  --corpo:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --raio:26px; --max:1160px;
+  --sombra:0 30px 60px -30px rgba(80,40,30,.35), 0 12px 26px -18px rgba(80,40,30,.25);
+}
+
+/* ===== 2. BASE ===== */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17.5px;font-weight:400;line-height:1.62;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.06;letter-spacing:-.015em}
+h1{font-size:clamp(42px,6.6vw,86px)}
+h2{font-size:clamp(32px,4.6vw,56px)}
+h3{font-size:clamp(22px,2.2vw,28px);line-height:1.15}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.olho::before{content:"";width:26px;height:1px;background:var(--acento-2)}
+section[id]{scroll-margin-top:90px}
+
+/* ===== 3. AMBIENTE ===== */
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 70% -10%,#fbf6f1 0%,var(--fundo) 45%,var(--marca) 100%)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:60vmax;height:60vmax;left:-24vmax;top:-10vmax;background:radial-gradient(circle,rgba(231,196,178,.75),transparent 62%)}
+.aurora.a2{width:50vmax;height:50vmax;right:-22vmax;top:38vh;background:radial-gradient(circle,rgba(176,138,78,.22),transparent 62%)}
+.aurora.a3{width:40vmax;height:40vmax;left:20vw;bottom:-22vmax;background:radial-gradient(circle,rgba(110,31,46,.10),transparent 62%)}
+.ambiente::after{content:"";position:absolute;inset:0;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+
+/* ===== 4. KIT ===== */
+.vidro{position:relative;border-radius:var(--raio);border:1px solid rgba(255,255,255,.75);background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);box-shadow:inset 0 1px 0 #fff,var(--sombra)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.vidro{background:rgba(251,246,241,.96)}}
+.reflexo{--mx:50%;--my:0%;overflow:hidden}
+.reflexo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(176,138,78,.16),transparent 45%);opacity:0;transition:opacity .35s}
+.reflexo:hover::before{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:99px;border:0;font-family:inherit;font-weight:500;font-size:16px;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:linear-gradient(135deg,rgba(255,255,255,.16),transparent),var(--acento);color:#fff8f2;box-shadow:0 14px 30px -14px rgba(110,31,46,.8)}
+.btn-acento:hover{transform:translateY(-2px);box-shadow:0 18px 34px -14px rgba(110,31,46,.9)}
+.btn-vidro{background:rgba(255,255,255,.5);color:var(--texto);border:1px solid var(--borda);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-vidro:hover{background:rgba(255,255,255,.8)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(84px,11vw,140px) 0}
+.cab{max-width:760px;margin-bottom:52px}
+.cab .olho{margin-bottom:18px}
+.cab p{margin-top:20px;color:var(--texto-2);font-size:18.5px}
+
+/* ===== 5. TOPO, WHATSAPP FLUTUANTE, RODAPÉ ===== */
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s,box-shadow .35s}
+.topo.solido .barra{background:rgba(251,246,241,.72);border-color:rgba(255,255,255,.8);box-shadow:0 10px 30px -18px rgba(80,40,30,.35);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%)}
+.marca{text-decoration:none;font-family:var(--display);font-size:21px;line-height:1;white-space:nowrap}
+.marca small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--texto-3);margin-top:4px}
+.menu{display:flex;align-items:center;gap:26px;font-size:15px}
+.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu a:not(.btn):hover{color:var(--acento)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+@media (max-width:380px){.menu .btn{padding:0 16px}.marca small{display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.zap.on{transform:none}
+.rodape{padding:46px 0 40px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}
+.credito a{color:var(--acento)}
+
+/* ===== 6. SEÇÕES DA BRUNA ===== */
+/* motivo: as linhas de mapeamento do design de sobrancelha (pontos e arcos finos dourados) */
+.mapa{position:absolute;pointer-events:none;overflow:visible}
+.mapa .l{fill:none;stroke:var(--acento-2);stroke-width:1.2;stroke-linecap:round}
+.mapa .arco{fill:none;stroke:var(--acento);stroke-width:2.4;stroke-linecap:round}
+.mapa .p{fill:var(--acento-2)}
+html.js .mapa .l,html.js .mapa .arco{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);animation:desenha 2.2s cubic-bezier(.6,.1,.2,1) forwards}
+html.js .mapa .p{opacity:0;animation:surge .6s ease forwards}
+@keyframes desenha{to{stroke-dashoffset:0}}
+@keyframes surge{to{opacity:1}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,70px);align-items:center;width:100%}
+.hero .olho{margin-bottom:24px}
+.hero h1{max-width:12ch}
+.hero .sub{margin-top:24px;max-width:34em;font-size:clamp(17.5px,1.6vw,19.5px);color:var(--texto-2)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.provas{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:15px;color:var(--texto-2)}
+.provas b{font-family:var(--display);font-weight:500;font-size:24px;color:var(--texto);margin-right:6px}
+.provas .estrelas{color:var(--acento-2);letter-spacing:2px;margin-left:4px}
+.retrato{position:relative;justify-self:center;width:min(100%,430px)}
+.retrato .moldura{position:relative;aspect-ratio:4/5;border-radius:999px 999px 30px 30px;overflow:hidden;box-shadow:var(--sombra);border:1px solid rgba(255,255,255,.8)}
+.retrato .moldura img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.retrato .mapa{inset:-6% -10% auto -10%;width:120%;height:auto}
+.ficha{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:18px;font-size:14.5px;line-height:1.25;will-change:transform}
+.ficha .n{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--acento)}
+.ficha strong{font-weight:500}
+.ficha.f1{left:-9%;top:30%}
+.ficha.f2{right:-7%;top:58%}
+.ficha.f3{left:4%;bottom:-4%}
+@media (max-width:900px){
+  .hero{min-height:0;padding:112px 0 60px}
+  .hero .wrap{grid-template-columns:1fr}
+  .retrato{width:min(86%,380px);margin-top:10px}
+  .ficha.f1{left:-6%}.ficha.f2{right:-6%}
+}
+@media (max-width:420px){.ficha{font-size:13px;padding:10px 12px}.ficha.f1{left:-4%}.ficha.f2{right:-4%}}
+
+/* faixa */
+.faixa{border-block:1px solid var(--borda);padding:18px 0;overflow:hidden;background:rgba(255,255,255,.35)}
+.faixa .trilho{display:flex;gap:42px;width:max-content;animation:corre 38s linear infinite;font-family:var(--display);font-style:italic;font-size:clamp(20px,2.4vw,28px);color:var(--acento);white-space:nowrap}
+.faixa span::after{content:"·";margin-left:42px;color:var(--acento-2);font-style:normal}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* pra você */
+.dores{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.dor{display:flex;gap:16px;align-items:flex-start;padding:22px 24px;border-radius:20px;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.8)}
+.dor svg{flex:none;width:30px;height:16px;margin-top:6px}
+.dor p{font-size:17.5px}
+@media (max-width:760px){.dores{grid-template-columns:1fr}}
+
+/* método */
+.metodo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pilar{padding:34px 30px 32px;display:flex;flex-direction:column;gap:14px}
+.pilar .num{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--acento)}
+.pilar p{color:var(--texto-2)}
+.pilar svg{width:100%;height:56px;margin-bottom:6px}
+.pilar.foto{padding:0;overflow:hidden;min-height:340px}
+.pilar.foto img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.pilar.foto .legenda{position:relative;margin-top:auto;padding:28px 28px 26px;background:linear-gradient(transparent,rgba(36,20,18,.72));color:#fff8f2}
+.pilar.foto .legenda .num{color:#f2d9b0}
+.pilar.foto .legenda p{color:rgba(255,248,242,.88)}
+@media (max-width:900px){.metodo{grid-template-columns:1fr}}
+
+/* como funciona */
+.funciona .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:start}
+.video{position:sticky;top:110px}
+.video .moldura{border-radius:30px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sombra)}
+.video img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.video p{margin-top:16px;font-size:15px;color:var(--texto-3)}
+.video p a{color:var(--acento)}
+.etapas{position:relative;list-style:none;display:grid;gap:22px;padding-left:46px}
+.etapas::before{content:"";position:absolute;left:14px;top:10px;bottom:10px;width:1px;background:var(--borda)}
+.etapas::after{content:"";position:absolute;left:14px;top:10px;width:1px;height:calc(100% - 20px);background:var(--acento);transform-origin:top;transform:scaleY(var(--prog,1))}
+html.js .etapas{--prog:0}
+.etapa{position:relative;padding:28px 28px 26px}
+.etapa::before{content:"";position:absolute;left:-39px;top:34px;width:15px;height:15px;border-radius:50%;background:var(--fundo);border:2px solid var(--acento)}
+.etapa .num{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--acento)}
+.etapa h3{margin:8px 0 10px}
+.etapa p{color:var(--texto-2)}
+@media (max-width:900px){.funciona .wrap{grid-template-columns:1fr}.video{position:relative;top:0;max-width:420px}}
+
+/* sobre */
+.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.duo{position:relative;min-height:520px}
+.duo .a,.duo .b{position:absolute;border-radius:26px;overflow:hidden;box-shadow:var(--sombra);border:6px solid #fffaf5}
+.duo .a{left:0;top:0;width:66%;aspect-ratio:242/265;transform:rotate(-3deg)}
+.duo .b{right:0;bottom:0;width:52%;aspect-ratio:244/300;transform:rotate(4deg)}
+.duo img{width:100%;height:100%;object-fit:cover}
+.sobre p{color:var(--texto-2);margin-top:18px}
+.numeros{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+.numeros .vidro{padding:22px 22px 20px}
+.numeros b{display:block;font-family:var(--display);font-weight:500;font-size:clamp(34px,4vw,46px);line-height:1;color:var(--acento)}
+.numeros span{display:block;margin-top:8px;font-size:15px;color:var(--texto-2)}
+.sobre .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width:900px){.sobre .wrap{grid-template-columns:1fr}.duo{min-height:0;height:min(120vw,520px);order:-1}}
+
+/* curso */
+.curso .caixa{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:clamp(30px,5vw,56px)}
+.curso p{color:var(--texto-2);margin-top:16px}
+.aulas{list-style:none;display:grid;gap:10px}
+.aulas li{display:flex;gap:14px;align-items:center;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.85);font-size:16px}
+.aulas li span{font-family:var(--mono);font-size:12px;color:var(--acento)}
+@media (max-width:860px){.curso .caixa{grid-template-columns:1fr}}
+
+/* dúvidas */
+.duvidas{max-width:820px}
+.duvidas details{border-bottom:1px solid var(--borda)}
+.duvidas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 4px;font-family:var(--display);font-size:clamp(20px,2.2vw,25px)}
+.duvidas summary::-webkit-details-marker{display:none}
+.duvidas summary::after{content:"+";font-family:var(--corpo);font-weight:300;font-size:30px;color:var(--acento);transition:transform .3s}
+.duvidas details[open] summary::after{transform:rotate(45deg)}
+.duvidas details p{padding:0 4px 26px;color:var(--texto-2);max-width:42em}
+
+/* final */
+.final .caixa{position:relative;text-align:center;padding:clamp(56px,9vw,100px) clamp(22px,5vw,60px);overflow:hidden}
+.final .mapa{left:50%;top:18px;width:min(560px,90%);transform:translateX(-50%);opacity:.7}
+.final h2{max-width:16ch;margin:0 auto}
+.final p{max-width:32em;margin:22px auto 0;color:var(--texto-2)}
+.final .acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
+
+/* ===== 7. MODO REVISÃO E MENOS MOVIMENTO ===== */
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed var(--borda);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#fffaf5;color:var(--acento);border:1px dashed var(--acento);font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .revela{opacity:1;transform:none}
+  html.js .mapa .l,html.js .mapa .arco{stroke-dashoffset:0}
+  html.js .mapa .p{opacity:1}
+  html.js .etapas{--prog:1}
+}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div><div class="aurora a3"></div></div>
+
+<header class="topo" id="topo">
+  <div class="barra">
+    <a class="marca" href="#inicio">Bruna Lopes<small>Sobrancelhas</small></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#metodo">Método</a>
+      <a href="#como-funciona">Primeiro atendimento</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="btn btn-acento" href="https://wa.me/5548996785708?text=Oi%20Bruna%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20das%20minhas%20sobrancelhas." target="_blank" rel="noopener">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <p class="olho">Reconstrução de sobrancelhas · Imbituba/SC</p>
+        <h1>Resultados naturais que <em>comunicam quem você é</em></h1>
+        <p class="sub">Há 9 anos recuperando a naturalidade das sobrancelhas. Antes de qualquer traço, um diagnóstico preciso. Depois, um tratamento pensado só para você.</p>
+        <div class="acoes">
+          <a class="btn btn-acento" href="https://wa.me/5548996785708?text=Oi%20Bruna%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20das%20minhas%20sobrancelhas." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+            Agendar avaliação
+          </a>
+          <a class="btn btn-vidro" href="#como-funciona">Como é o primeiro atendimento</a>
+        </div>
+        <div class="provas">
+          <span><b>5,0</b>no Google<span class="estrelas" aria-hidden="true">★★★★★</span></span>
+          <span><b>87</b>avaliações</span>
+          <span><b>9</b>anos de reconstrução</span>
+        </div>
+      </div>
+
+      <div class="retrato">
+        <div class="moldura"><img src="img/bruna-estudio.webp" alt="Bruna Lopes no estúdio, com o logo dourado na parede" width="242" height="265" fetchpriority="high"></div>
+        <svg class="mapa" viewBox="0 0 520 220" aria-hidden="true">
+          <path class="l" style="--len:240" d="M70 200 L170 10"/>
+          <path class="l" style="--len:240;animation-delay:.25s" d="M450 200 L350 10"/>
+          <path class="l" style="--len:420;animation-delay:.45s" d="M40 86 H480"/>
+          <path class="arco" style="--len:200;animation-delay:.9s" d="M96 120 C130 78 186 66 236 92"/>
+          <path class="arco" style="--len:200;animation-delay:1.05s" d="M424 120 C390 78 334 66 284 92"/>
+          <circle class="p" style="animation-delay:1.6s" cx="96" cy="120" r="4"/>
+          <circle class="p" style="animation-delay:1.7s" cx="236" cy="92" r="4"/>
+          <circle class="p" style="animation-delay:1.8s" cx="284" cy="92" r="4"/>
+          <circle class="p" style="animation-delay:1.9s" cx="424" cy="120" r="4"/>
+        </svg>
+        <div class="ficha vidro f1" data-prof="18"><span class="n">01</span><strong>Diagnóstico preciso</strong></div>
+        <div class="ficha vidro f2" data-prof="-14"><span class="n">02</span><strong>Tratamento<br>personalizado</strong></div>
+        <div class="ficha vidro f3" data-prof="10"><span class="n">03</span><strong>Resultado natural</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true">
+    <div class="trilho">
+      <span>Diagnóstico preciso</span><span>Tratamentos personalizados</span><span>Resultados naturais</span><span>Reconstrução de sobrancelhas</span><span>Design de sobrancelhas</span>
+      <span>Diagnóstico preciso</span><span>Tratamentos personalizados</span><span>Resultados naturais</span><span>Reconstrução de sobrancelhas</span><span>Design de sobrancelhas</span>
+    </div>
+  </div>
+
+  <section class="secao" id="pra-voce">
+    <div class="wrap">
+      <div class="cab revela">
+        <p class="olho">Talvez seja pra você</p>
+        <h2>Se a sua sobrancelha <em>não parece mais sua</em></h2>
+      </div>
+      <div class="dores">
+        <div class="dor revela"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M2 14 C8 4 18 2 28 8" fill="none" stroke="#6e1f2e" stroke-width="2" stroke-linecap="round"/></svg><p>Ficaram falhas ou fios que não cresceram de novo.</p></div>
+        <div class="dor revela"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M2 14 C8 4 18 2 28 8" fill="none" stroke="#6e1f2e" stroke-width="2" stroke-linecap="round"/></svg><p>O desenho de antes não combina mais com o seu rosto.</p></div>
+        <div class="dor revela"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M2 14 C8 4 18 2 28 8" fill="none" stroke="#6e1f2e" stroke-width="2" stroke-linecap="round"/></svg><p>Você quer uma mudança, mas tem medo de ficar artificial.</p></div>
+        <div class="dor revela"><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M2 14 C8 4 18 2 28 8" fill="none" stroke="#6e1f2e" stroke-width="2" stroke-linecap="round"/></svg><p>Você quer entender o que a sua sobrancelha precisa antes de decidir.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="metodo" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <p class="olho">O método</p>
+        <h2>Tudo começa por <em>entender</em> a sua sobrancelha</h2>
+        <p>Nada de modelo pronto. Cada atendimento segue três passos, do jeito que a Bruna trabalha há 9 anos.</p>
+      </div>
+      <div class="metodo">
+        <article class="pilar vidro reflexo revela">
+          <svg viewBox="0 0 240 56" aria-hidden="true"><path d="M20 50 L70 4 M220 50 L170 4 M10 28 H230" fill="none" stroke="#b08a4e" stroke-width="1.2" stroke-linecap="round"/><circle cx="70" cy="28" r="3.5" fill="#6e1f2e"/><circle cx="170" cy="28" r="3.5" fill="#6e1f2e"/></svg>
+          <span class="num">01</span>
+          <h3>Diagnóstico preciso</h3>
+          <p>Antes de desenhar, a Bruna olha a sua sobrancelha de perto: os fios, as falhas e a forma do seu rosto.</p>
+        </article>
+        <article class="pilar vidro reflexo revela">
+          <svg viewBox="0 0 240 56" aria-hidden="true"><path d="M30 44 C70 10 130 6 180 26" fill="none" stroke="#6e1f2e" stroke-width="2.4" stroke-linecap="round"/><path d="M30 44 C70 22 130 18 210 34" fill="none" stroke="#b08a4e" stroke-width="1.2" stroke-dasharray="4 6" stroke-linecap="round"/></svg>
+          <span class="num">02</span>
+          <h3>Tratamento personalizado</h3>
+          <p class="confirmar" data-nota="Confirmar quais tratamentos a Bruna faz (design, reconstrução, outros?) e se o plano é montado no primeiro atendimento.">Com o diagnóstico em mãos, ela indica o tratamento certo para você, seja um design ou uma reconstrução.</p>
+        </article>
+        <article class="pilar vidro foto revela">
+          <img class="confirmar" data-nota="Confirmar se a foto é de cliente e se ela autoriza o uso. Pedir fotos originais." src="img/bruna-olhar.webp" alt="Rosto de mulher em close, com sobrancelhas de aspecto natural" width="244" height="265" loading="lazy">
+          <div class="legenda">
+            <span class="num">03</span>
+            <h3>Resultado natural</h3>
+            <p>Sobrancelhas que parecem suas, porque são.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao funciona" id="como-funciona">
+    <div class="wrap">
+      <div class="video revela">
+        <div class="moldura"><img src="img/bruna-atendimento.webp" alt="Bruna Lopes explicando como funciona o primeiro atendimento" width="203" height="210" loading="lazy"></div>
+        <p>A Bruna explica o primeiro atendimento num vídeo fixado no <a href="https://www.instagram.com/brunalsobrancelhas/" target="_blank" rel="noopener">Instagram</a>.</p>
+      </div>
+      <div>
+        <div class="cab revela">
+          <p class="olho">Primeiro atendimento</p>
+          <h2>Como funciona o <em>nosso primeiro</em> atendimento</h2>
+        </div>
+        <ol class="etapas" id="etapas">
+          <li class="etapa vidro revela">
+            <span class="num">Etapa 1</span>
+            <h3>Você chama no WhatsApp</h3>
+            <p>Conta o que te incomoda na sua sobrancelha e combina o melhor dia para a avaliação.</p>
+          </li>
+          <li class="etapa vidro revela">
+            <span class="num">Etapa 2</span>
+            <h3>O diagnóstico</h3>
+            <p class="confirmar" data-nota="Confirmar como é o diagnóstico no primeiro atendimento (o que ela avalia, quanto tempo leva). Está no vídeo fixado do Instagram.">No estúdio, a Bruna avalia seus fios, as falhas e o desenho que valoriza o seu rosto, e explica tudo o que viu.</p>
+          </li>
+          <li class="etapa vidro revela">
+            <span class="num">Etapa 3</span>
+            <h3>O seu plano</h3>
+            <p class="confirmar" data-nota="Confirmar se o tratamento começa no mesmo dia ou é agendado depois, e se tem retorno.">Vocês decidem juntas o tratamento e os próximos passos, sem pressa e sem surpresa.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao sobre" id="sobre">
+    <div class="wrap">
+      <div class="duo revela">
+        <div class="a"><img src="img/bruna-estudio.webp" alt="Bruna Lopes no estúdio" width="242" height="265" loading="lazy"></div>
+        <div class="b"><img src="img/bruna-detalhe-marca.webp" alt="Porta-cartões creme com o logo dourado da Bruna Lopes" width="244" height="300" loading="lazy"></div>
+      </div>
+      <div>
+        <div class="revela">
+          <p class="olho">Quem cuida de você</p>
+          <h2>Prazer, <em>Bruna Lopes</em></h2>
+          <p>São 9 anos dedicados a recuperar a naturalidade das sobrancelhas. O trabalho da Bruna começa sempre pelo mesmo ponto: entender o que a sua sobrancelha precisa antes de mexer nela.</p>
+          <p class="confirmar" data-nota="Confirmar o endereço do estúdio em Imbituba (ou se prefere passar só no WhatsApp).">O atendimento é no estúdio dela, em Imbituba (SC). O endereço é passado no WhatsApp.</p>
+        </div>
+        <div class="numeros">
+          <div class="vidro revela"><b>5,0</b><span>de nota no Google</span></div>
+          <div class="vidro revela"><b>87</b><span>avaliações de clientes</span></div>
+        </div>
+        <div class="acoes revela">
+          <a class="btn btn-vidro" href="https://www.instagram.com/brunalsobrancelhas/" target="_blank" rel="noopener">Ver “Elas dizem” no Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao curso" id="curso" style="padding-top:0">
+    <div class="wrap">
+      <div class="caixa vidro revela">
+        <div>
+          <p class="olho">Para quem quer aprender</p>
+          <h2>O mundo <em>por trás</em> do design</h2>
+          <p class="confirmar" data-nota="Confirmar o formato do curso (online, gravado?), quantos módulos e aulas, e se está com inscrições abertas.">Além de atender, a Bruna ensina. No curso, ela mostra a teoria das sobrancelhas: da história do design às formas e partes da sobrancelha.</p>
+          <div class="acoes" style="display:flex;margin-top:26px">
+            <a class="btn btn-acento" href="https://wa.me/5548996785708?text=Oi%20Bruna%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20saber%20sobre%20o%20curso%20O%20mundo%20por%20tr%C3%A1s%20do%20design." target="_blank" rel="noopener">Quero saber do curso</a>
+          </div>
+        </div>
+        <ul class="aulas" aria-label="Algumas aulas do curso">
+          <li><span>01</span>Evolução da história das sobrancelhas</li>
+          <li><span>02</span>Viagem nas sobrancelhas</li>
+          <li><span>03</span>Partes da sobrancelha</li>
+          <li><span>04</span>Formas da sobrancelha</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="duvidas" style="padding-top:0">
+    <div class="wrap">
+      <div class="cab revela">
+        <p class="olho">Dúvidas</p>
+        <h2>Antes de <em>agendar</em></h2>
+      </div>
+      <div class="duvidas revela">
+        <details>
+          <summary>Quanto custa?</summary>
+          <p>Depende do que a sua sobrancelha precisa, e isso só aparece no diagnóstico. Os valores são passados no WhatsApp.</p>
+        </details>
+        <details>
+          <summary>Qual a diferença entre design e reconstrução?</summary>
+          <p class="confirmar" data-nota="Pedir para a Bruna explicar, com as palavras dela, a diferença entre design e reconstrução.">O design cuida do desenho e da forma. A reconstrução é para quem tem falhas ou perdeu fios e quer recuperar a sobrancelha. No diagnóstico, a Bruna diz qual é o seu caso.</p>
+        </details>
+        <details>
+          <summary>Onde é o atendimento?</summary>
+          <p>Em Imbituba (SC). O endereço e os horários livres são passados no WhatsApp.</p>
+        </details>
+        <details>
+          <summary>Vou ficar com a sobrancelha artificial?</summary>
+          <p>O foco do trabalho da Bruna é justamente a naturalidade: sobrancelhas que combinam com você e com o seu rosto.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao final" id="final" style="padding-top:0">
+    <div class="wrap">
+      <div class="caixa vidro revela">
+        <svg class="mapa" viewBox="0 0 520 120" aria-hidden="true">
+          <path class="arco" style="--len:200" d="M96 100 C130 58 186 46 236 72"/>
+          <path class="arco" style="--len:200;animation-delay:.15s" d="M424 100 C390 58 334 46 284 72"/>
+        </svg>
+        <p class="olho" style="margin-top:60px">Agende sua avaliação</p>
+        <h2 style="margin-top:18px">Sua sobrancelha, <em>do seu jeito</em></h2>
+        <p>Chame a Bruna no WhatsApp, conte o que te incomoda e combine o dia do seu diagnóstico.</p>
+        <div class="acoes">
+          <a class="btn btn-acento" href="https://wa.me/5548996785708?text=Oi%20Bruna%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20das%20minhas%20sobrancelhas." target="_blank" rel="noopener">Agendar avaliação no WhatsApp</a>
+          <a class="btn btn-vidro" href="https://www.instagram.com/brunalsobrancelhas/" target="_blank" rel="noopener">Ver o Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>Bruna Lopes · Reconstrução de sobrancelhas · Imbituba/SC<br><a href="https://www.instagram.com/brunalsobrancelhas/" target="_blank" rel="noopener">@brunalsobrancelhas</a></div>
+    <div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div>
+  </div>
+</footer>
+
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5548996785708?text=Oi%20Bruna%21%20Vim%20pela%20sua%20p%C3%A1gina%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20das%20minhas%20sobrancelhas." target="_blank" rel="noopener" aria-label="Agendar avaliação no WhatsApp">Agendar avaliação</a></div>
+
+<script>
+(function () {
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var temMouse = matchMedia('(hover: hover)').matches;
+  var temObs = 'IntersectionObserver' in window;
+  var $ = function (s) { return document.querySelector(s); };
+  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  // modo revisão: ?revisao no endereço marca o que falta confirmar
+  if (/[?&]revisao\b/.test(location.search)) {
+    document.body.classList.add('revisao');
+    var pendentes = $$('.confirmar');
+    pendentes.forEach(function (el) { el.title = el.dataset.nota || 'Confirmar com o cliente'; });
+    var aviso = document.createElement('div');
+    aviso.className = 'revisao-aviso';
+    aviso.textContent = 'Modo revisão · ' + pendentes.length + ' itens a confirmar (passe o mouse)';
+    document.body.appendChild(aviso);
+  }
+
+  // revelar ao entrar na tela
+  var obs = temObs && !calmo ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } });
+  }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' }) : null;
+  $$('.revela').forEach(function (el, i) {
+    if (!obs) { el.classList.add('visivel'); return; }
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    obs.observe(el);
+  });
+
+  // arcos do chamado final: só desenham quando aparecem
+  var mapaFinal = $('.final .mapa');
+  if (mapaFinal && obs) {
+    mapaFinal.style.animationPlayState = 'paused';
+    $$('.final .mapa .arco').forEach(function (a) { a.style.animationPlayState = 'paused'; });
+    var obsF = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { $$('.final .mapa .arco').forEach(function (a) { a.style.animationPlayState = 'running'; }); obsF.disconnect(); }
+    }, { threshold: 0.4 });
+    obsF.observe(mapaFinal);
+  }
+
+  // reflexo que segue o mouse
+  if (!calmo && temMouse) $$('.reflexo').forEach(function (c) {
+    c.addEventListener('pointermove', function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  // fichas do hero com profundidade (mouse e rolagem)
+  var fichas = $$('.ficha'), mx = 0, my = 0;
+  if (!calmo && temMouse) addEventListener('pointermove', function (e) {
+    mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; agendar();
+  }, { passive: true });
+
+  // rolagem: topo sólido, WhatsApp flutuante, fichas e linha das etapas
+  var topo = $('#topo'), zap = $('#zapFlutuante'), hero = $('#inicio'), final = $('#final'), etapas = $('#etapas'), pedido = false;
+  function quadro() {
+    pedido = false;
+    var y = scrollY, h = innerHeight;
+    topo.classList.toggle('solido', y > 40);
+    zap.classList.toggle('on', y > hero.offsetTop + hero.offsetHeight * 0.7 && final.getBoundingClientRect().top > h * 0.6);
+    if (calmo) return;
+    fichas.forEach(function (f) {
+      var p = parseFloat(f.dataset.prof) || 0;
+      f.style.transform = 'translate3d(' + (mx * p) + 'px,' + (my * p - y * p / 60) + 'px,0)';
+    });
+    var r = etapas.getBoundingClientRect();
+    var prog = Math.min(1, Math.max(0, (h * 0.7 - r.top) / r.height));
+    etapas.style.setProperty('--prog', prog.toFixed(3));
+  }
+  function agendar() { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }
+  addEventListener('scroll', agendar, { passive: true });
+  addEventListener('resize', agendar);
+  quadro();
+})();
+</script>
+</body>
+</html>
