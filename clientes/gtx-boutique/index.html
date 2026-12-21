@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>GTX Boutique · multimarcas feminina em Porto Belo/SC</title>
+<meta name="description" content="Lança Perfume, LP Easy e Adhara no Perequê, Porto Belo/SC. Atendimento pelo WhatsApp e envio para todo o Brasil.">
+<meta name="theme-color" content="#f6f2ea">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<!--
+  PROTÓTIPO · página de apresentação feita pela Vixen Conecta para GTX Boutique.
+  Fonte do conteúdo: Instagram @gtx.boutique e diagnóstico do lead. Fotos provisórias recortadas do Instagram.
+  Tudo que tem class="confirmar" ainda precisa ser validado. Abra com ?revisao para ver.
+-->
+<style>
+:root{--fundo:#f7f3ec;--marca:#efe6d6;--marca-2:#e3d3b4;--acento:#8a6a1e;--acento-2:#b08d3a;--btn-txt:#ffffff;--texto:#151210;--texto-2:rgba(21,18,16,.78);--texto-3:rgba(21,18,16,.64);--borda:rgba(21,18,16,.14);--v1:rgba(255,255,255,.82);--v2:rgba(255,255,255,.5);--display:"Cormorant Garamond",Georgia,serif;--corpo:"Jost",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace;--raio:22px;--max:1160px;--sombra:0 30px 60px -36px rgba(60,45,10,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fundo);color:var(--texto);font-family:var(--corpo);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;letter-spacing:-.01em}
+h1{font-size:clamp(40px,6.4vw,84px)}h2{font-size:clamp(32px,4.6vw,56px)}h3{font-size:clamp(22px,2.2vw,28px);line-height:1.15}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--acento)}
+.olho{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--acento)}
+.ambiente{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 85% at 50% -15%,var(--marca-2) 0%,var(--marca) 40%,var(--fundo) 78%)}
+.aurora{position:absolute;border-radius:50%}
+.aurora.a1{width:60vmax;height:60vmax;left:-22vmax;top:-6vmax;background:radial-gradient(circle,rgba(255,255,255,.7),transparent 62%)}
+.aurora.a2{width:48vmax;height:48vmax;right:-20vmax;top:30vh;background:radial-gradient(circle,rgba(201,154,82,.2),transparent 62%)}
+.vidro{position:relative;background:linear-gradient(145deg,var(--v1),var(--v2) 62%);border:1px solid var(--borda);border-radius:var(--raio);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);box-shadow:var(--sombra)}
+.reflexo{--mx:50%;--my:0%;overflow:hidden}
+.reflexo::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(201,154,82,.2),transparent 45%);opacity:0;transition:opacity .35s}
+.reflexo:hover::before{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:99px;border:0;font-family:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-acento{background:var(--acento);color:var(--btn-txt);box-shadow:0 14px 30px -14px var(--acento)}
+.btn-acento:hover{transform:translateY(-2px)}
+.btn-vidro{background:var(--v2);color:var(--texto);border:1px solid var(--borda)}
+.btn-vidro:hover{background:var(--v1)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+html.js .revela{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+html.js .revela.visivel{opacity:1;transform:none}
+.secao{position:relative;padding:clamp(70px,10vw,120px) 0}
+.cab{max-width:720px;margin-bottom:44px}.cab .olho{margin-bottom:16px}.cab p{margin-top:16px;color:var(--texto-2);font-size:18px}
+.topo{position:fixed;top:12px;left:0;right:0;z-index:50;padding:0 12px}
+.topo .barra{max-width:var(--max);margin:0 auto;height:62px;padding:0 8px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-radius:99px;border:1px solid transparent;transition:background .35s,border-color .35s}
+.topo.solido .barra{background:rgba(251,246,238,.86);border-color:var(--borda);-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+.menu{display:flex;align-items:center;gap:24px;font-size:14.5px}.menu a:not(.btn){text-decoration:none;color:var(--texto-2)}
+.menu .btn{min-height:46px;padding:0 20px;font-size:14.5px}
+@media (max-width:900px){.menu a:not(.btn){display:none}}
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(150%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}.zap.on{transform:none}
+.rodape{padding:42px 0 38px;border-top:1px solid var(--borda);color:var(--texto-3);font-size:14.5px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center}
+.rodape a{text-decoration:none;color:var(--texto-2)}.credito a{color:var(--acento)}
+/* hero */
+.hero{padding:clamp(120px,15vw,170px) 0 clamp(60px,8vw,100px)}
+.hero .grade{display:grid;gap:40px;align-items:center}
+@media (min-width:900px){.hero .grade{grid-template-columns:1.1fr .9fr}}
+.hero p.sub{margin-top:22px;font-size:clamp(17px,2vw,20px);color:var(--texto-2);max-width:560px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero h1{margin-top:18px}
+.moldura{border-radius:999px 999px 26px 26px;overflow:hidden;border:1px solid var(--borda);box-shadow:var(--sombra);aspect-ratio:4/5;background:var(--marca)}
+.moldura img{width:100%;height:100%;object-fit:cover}
+.heroB{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding:140px 0 70px;isolation:isolate}
+.heroB .fundo-foto{position:absolute;inset:0;z-index:-1}.heroB .fundo-foto img{width:100%;height:100%;object-fit:cover;object-position:center}
+.heroB .fundo-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),#000 88%)}
+.sinal{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.sinal span{padding:8px 16px;border-radius:99px;border:1px solid var(--borda);background:var(--v2);font-size:14px;color:var(--texto-2)}
+/* cartões */
+.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{padding:26px 24px}.card h3{margin-bottom:10px}.card p{color:var(--texto-2);font-size:16px}
+.card .n{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--acento);margin-bottom:12px;display:block}
+.tags{display:flex;flex-wrap:wrap;gap:10px}.tags span{padding:12px 20px;border-radius:99px;border:1px solid var(--borda);background:var(--v2);font-size:16px}
+/* galeria */
+.galeria{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media (min-width:800px){.galeria{grid-template-columns:repeat(3,1fr)}}
+.galeria figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--borda);aspect-ratio:4/5;background:var(--marca)}
+.galeria figure:nth-child(3n+2){aspect-ratio:1/1}
+.galeria img{width:100%;height:100%;object-fit:cover}
+/* sobre / endereço */
+.duas{display:grid;gap:36px;align-items:center}@media (min-width:900px){.duas{grid-template-columns:.85fr 1.15fr}}
+.duas p{color:var(--texto-2);margin-top:16px}
+.endereco{padding:30px;margin-top:8px}.endereco p{color:var(--texto-2);margin-top:8px}
+.prova{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.prova b{font-family:var(--display);font-size:clamp(48px,7vw,84px);font-weight:400;color:var(--acento);line-height:1}
+.final{text-align:center}.final .vidro{padding:clamp(40px,7vw,80px) 24px}.final p{color:var(--texto-2);max-width:560px;margin:18px auto 30px}
+.foto-aqui{display:grid;place-items:center;min-height:240px;aspect-ratio:4/5;border-radius:var(--raio);background:linear-gradient(160deg,var(--marca),var(--marca-2));border:1px dashed var(--borda);color:var(--texto-3);font:500 .78rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+body.revisao .confirmar{outline:1.5px dashed var(--acento);outline-offset:4px;border-radius:6px;cursor:help}
+.revisao-aviso{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:12px;background:#15110a;color:#e8c88f;border:1px dashed #e8c88f;font-family:var(--mono);font-size:12.5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.js .revela{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ambiente" aria-hidden="true"><div class="aurora a1"></div><div class="aurora a2"></div></div>
+<header class="topo" id="topo"><div class="barra"><a href="#inicio" style="text-decoration:none;display:flex;align-items:center;gap:10px;font-family:var(--display);font-size:22px;letter-spacing:.06em"><img src="img/logo.jpg" alt="" width="40" height="40" style="border-radius:50%">GTX Boutique</a><nav class="menu" aria-label="Seções"><a href="#marcas">Marcas</a><a href="#vitrine">Vitrine</a><a href="#onde">Loja</a><a class="btn btn-acento" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20Boutique%20e%20quero%20saber%20das%20pe%C3%A7as." target="_blank" rel="noopener">WhatsApp</a></nav></div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap grade"><div class="revela"><span class="olho">Multimarcas feminina · Porto Belo/SC</span><h1>As marcas que você ama, <em>no Perequê</em></h1><p class="sub">Lança Perfume, LP Easy e Adhara numa loja só, com atendimento pelo WhatsApp e envio para todo o Brasil.</p><div class="acoes"><a class="btn btn-acento" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20Boutique%20e%20quero%20saber%20das%20pe%C3%A7as." target="_blank" rel="noopener">Ver peças no WhatsApp</a><a class="btn btn-vidro" href="#vitrine">Ver a vitrine</a></div><div class="sinal"><span>Enviamos para todo o Brasil</span><span><span class="confirmar" data-nota="Nota e nº de avaliações do levantamento; conferir no Google">5,0 no Google</span></span><span>Perequê · Porto Belo</span></div></div>
+<div class="moldura revela"><img src="img/look-longo.jpg" alt="Modelo com vestido longo branco dentro da GTX Boutique"></div></div></section>
+<section class="secao" id="marcas"><div class="wrap"><div class="cab revela"><span class="olho">Marcas</span><h2>Escolha pela <em>marca</em></h2><p>Quem procura a marca pelo nome encontra tudo aqui, separado.</p></div><div class="tags revela"><span>Lança Perfume</span><span>LP Easy</span><span>Adhara</span></div></div></section>
+<section class="secao" id="vitrine"><div class="wrap"><div class="cab revela"><span class="olho">Vitrine de verão</span><h2>Looks da <em>temporada</em></h2><p><span class="confirmar" data-nota="Peças tiradas do feed; a GTX escolhe as da vitrine e informa marca e tamanhos">Gostou de algum? Toque em “Quero este” e a gente te responde com tamanhos e valor.</span></p></div><div class="cards"><div class="vidro card revela" style="padding:12px"><figure style="margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5"><img src="img/look-alfaiataria.jpg" alt="Modelo de conjunto branco com camisa e calça pantalona na loja" loading="lazy" style="width:100%;height:100%;object-fit:cover"></figure><h3 style="margin:14px 6px 4px;font-size:22px">Conjunto branco pantalona</h3><p style="margin:0 6px 12px;font-size:14.5px"><span class="confirmar" data-nota="Confirmar marca, tamanhos e se ainda tem">Tamanhos e marca: consulte</span></p><a class="btn btn-acento" style="width:100%;min-height:48px" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20e%20quero%20saber%20deste%20look%3A%20Conjunto%20branco%20pantalona." target="_blank" rel="noopener">Quero este</a></div><div class="vidro card revela" style="padding:12px"><figure style="margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5"><img src="img/look-longo.jpg" alt="Modelo de vestido longo branco com fenda na loja" loading="lazy" style="width:100%;height:100%;object-fit:cover"></figure><h3 style="margin:14px 6px 4px;font-size:22px">Vestido longo com fenda</h3><p style="margin:0 6px 12px;font-size:14.5px"><span class="confirmar" data-nota="Confirmar marca, tamanhos e se ainda tem">Tamanhos e marca: consulte</span></p><a class="btn btn-acento" style="width:100%;min-height:48px" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20e%20quero%20saber%20deste%20look%3A%20Vestido%20longo%20com%20fenda." target="_blank" rel="noopener">Quero este</a></div><div class="vidro card revela" style="padding:12px"><figure style="margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5"><img src="img/look-recorte.jpg" alt="Modelo de vestido curto branco com recorte na cintura" loading="lazy" style="width:100%;height:100%;object-fit:cover"></figure><h3 style="margin:14px 6px 4px;font-size:22px">Vestido curto com recorte</h3><p style="margin:0 6px 12px;font-size:14.5px"><span class="confirmar" data-nota="Confirmar marca, tamanhos e se ainda tem">Tamanhos e marca: consulte</span></p><a class="btn btn-acento" style="width:100%;min-height:48px" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20e%20quero%20saber%20deste%20look%3A%20Vestido%20curto%20com%20recorte." target="_blank" rel="noopener">Quero este</a></div><div class="vidro card revela" style="padding:12px"><figure style="margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5"><img src="img/look-vermelho-1.jpg" alt="Modelo de vestido vermelho curto de amarração no pescoço" loading="lazy" style="width:100%;height:100%;object-fit:cover"></figure><h3 style="margin:14px 6px 4px;font-size:22px">Vestido vermelho</h3><p style="margin:0 6px 12px;font-size:14.5px"><span class="confirmar" data-nota="Confirmar marca, tamanhos e se ainda tem">Tamanhos e marca: consulte</span></p><a class="btn btn-acento" style="width:100%;min-height:48px" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20e%20quero%20saber%20deste%20look%3A%20Vestido%20vermelho." target="_blank" rel="noopener">Quero este</a></div></div></div></section>
+<section class="secao" id="onde"><div class="wrap"><div class="vidro endereco revela"><span class="olho">Loja física</span><h3 style="margin-top:12px">GTX Boutique</h3><p>Av. Hironildo Conceição dos Santos, 601, sala 10, Perequê, Porto Belo/SC</p><p><span class="confirmar" data-nota="Horários no destaque do Instagram; confirmar">Horários: consulte pelo WhatsApp.</span></p><p style="margin-top:14px"><a class="btn btn-vidro" href="https://www.google.com/maps/search/?api=1&query=Av+Hironildo+Conceicao+dos+Santos+601+Porto+Belo" target="_blank" rel="noopener">Ver no mapa</a></p></div></div></section>
+<section class="secao final" id="final"><div class="wrap"><div class="vidro revela"><h2>Mora longe? A gente <em>envia</em>.</h2><p>Escolha a peça, fale com a gente no WhatsApp e receba pelos Correios.</p><a class="btn btn-acento" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20Boutique%20e%20quero%20saber%20das%20pe%C3%A7as." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></section>
+</main>
+<footer class="rodape"><div class="wrap"><div>GTX Boutique<br><a href="https://www.instagram.com/gtx.boutique/" target="_blank" rel="noopener">@gtx.boutique</a></div><div class="credito">Página criada pela <a href="https://vixenconecta.com.br" target="_blank" rel="noopener">Vixen Conecta</a></div></div></footer>
+<div class="zap" id="zapFlutuante"><a class="btn btn-acento" href="https://wa.me/5547997595529?text=Oi%21%20Vim%20pela%20p%C3%A1gina%20da%20GTX%20Boutique%20e%20quero%20saber%20das%20pe%C3%A7as." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">WhatsApp</a></div>
+<script>(function(){var calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;var temMouse=matchMedia('(hover: hover)').matches;var temObs='IntersectionObserver' in window;
+var $=function(s){return document.querySelector(s)};var $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+if(/[?&]revisao\b/.test(location.search)){document.body.classList.add('revisao');var p=$$('.confirmar');p.forEach(function(el){el.title=el.dataset.nota||'Confirmar com o cliente'});var a=document.createElement('div');a.className='revisao-aviso';a.textContent='Modo revisão · '+p.length+' itens a confirmar (passe o mouse)';document.body.appendChild(a)}
+var obs=temObs&&!calmo?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -5% 0px'}):null;
+$$('.revela').forEach(function(el,i){if(!obs){el.classList.add('visivel');return}el.style.transitionDelay=(i%4)*70+'ms';obs.observe(el)});
+if(!calmo&&temMouse)$$('.reflexo').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+var topo=$('#topo'),zap=$('#zapFlutuante'),hero=$('#inicio'),final=$('#final'),pedido=false;
+function quadro(){pedido=false;topo.classList.toggle('solido',scrollY>40);zap.classList.toggle('on',scrollY>hero.offsetTop+hero.offsetHeight*.7&&final.getBoundingClientRect().top>innerHeight*.6)}
+function agendar(){if(!pedido){pedido=true;requestAnimationFrame(quadro)}}
+addEventListener('scroll',agendar,{passive:true});addEventListener('resize',agendar);quadro()})();</script>
+</body>
+</html>
